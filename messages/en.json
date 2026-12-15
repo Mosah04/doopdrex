@@ -58,6 +58,11 @@
     "glossary": "Glossary",
     "home": "Home"
   },
+  "suggest": {
+    "text": "This page is also available in English.",
+    "switch": "View in English",
+    "stay": "Stay in French"
+  },
   "home": {
     "hero": {
       "intro": "DoopDrex is an independent studio that builds custom AI agents and custom software for English- and French-speaking small and mid-sized businesses, startups and organizations. We work remotely, in English or French.",

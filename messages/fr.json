@@ -58,6 +58,11 @@
     "glossary": "Glossaire",
     "home": "Accueil"
   },
+  "suggest": {
+    "text": "Cette page existe aussi en français.",
+    "switch": "Voir en français",
+    "stay": "Rester en anglais"
+  },
   "home": {
     "hero": {
       "intro": "DoopDrex est un studio indépendant qui conçoit des agents IA et des logiciels sur mesure pour les PME, startups et organisations francophones et anglophones. Nous travaillons à distance, en français ou en anglais.",

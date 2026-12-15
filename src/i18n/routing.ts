@@ -1,12 +1,15 @@
 import { defineRouting } from "next-intl/routing";
 
 export const routing = defineRouting({
-  locales: ["fr", "en"],
-  defaultLocale: "fr",
-  // French at the root ("/offres"), English under "/en" ("/en/services").
+  locales: ["en", "fr"],
+  defaultLocale: "en",
+  // English at the root ("/services"), French under "/fr" ("/fr/offres").
   localePrefix: "as-needed",
-  // Same URL, same language for every visitor and crawler: no redirect based on Accept-Language or cookie.
+  // Same URL, same language for every visitor and crawler: no redirect based on Accept-Language.
+  // The only exception is "/" for a visitor who explicitly chose French (see proxy.ts).
   localeDetection: false,
+  // The NEXT_LOCALE cookie is set only by an explicit choice (globe or suggestion banner), never by the middleware.
+  localeCookie: false,
   // hreflang lives in each page's <head>; the middleware's Link header cannot translate slugs.
   alternateLinks: false,
   pathnames: {

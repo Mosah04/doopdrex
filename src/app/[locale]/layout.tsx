@@ -7,11 +7,13 @@ import type { ReactNode } from "react";
 import { Ambient } from "@/components/layout/Ambient";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
+import { LanguageSuggest } from "@/components/layout/LanguageSuggest";
 import { ThemeScript } from "@/components/layout/ThemeScript";
 import { site } from "@/config/site";
 import { routing } from "@/i18n/routing";
 import { offerHref, offerIds } from "@/content/offers";
 import { graph, JsonLd, siteNodes } from "@/lib/jsonld";
+import { alternatePaths, otherLocale } from "@/lib/alternates";
 import { absoluteUrl } from "@/lib/metadata";
 import "@/styles/globals.css";
 
@@ -56,6 +58,9 @@ export default async function LocaleLayout({ children, params }: Props) {
   const t = await getTranslations({ locale, namespace: "nav" });
   const meta = await getTranslations({ locale, namespace: "meta.home" });
   const offerItems = (await getMessages({ locale })).offers.items;
+  // The suggestion speaks the visitor's language, i.e. the other one.
+  const target = otherLocale(locale);
+  const suggest = await getTranslations({ locale: target, namespace: "suggest" });
   const studio = siteNodes({
     description: meta("description"),
     contactUrl: absoluteUrl(locale, "/contact"),
@@ -79,6 +84,14 @@ export default async function LocaleLayout({ children, params }: Props) {
           <Header />
           <main id="main">{children}</main>
           <Footer />
+          <LanguageSuggest
+            target={target}
+            current={locale}
+            alternates={alternatePaths(locale)}
+            text={suggest("text")}
+            switchLabel={suggest("switch")}
+            stayLabel={suggest("stay")}
+          />
         </NextIntlClientProvider>
       </body>
     </html>

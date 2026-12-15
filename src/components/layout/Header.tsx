@@ -1,7 +1,6 @@
 import { useLocale, useTranslations } from "next-intl";
-import { allPages } from "@/content/pages";
 import type { Locale } from "@/i18n/routing";
-import { internalPath, localePath } from "@/lib/metadata";
+import { alternatePaths, otherLocale } from "@/lib/alternates";
 import { Link } from "@/i18n/navigation";
 import { HeaderShell } from "./HeaderShell";
 import { LocaleSwitch } from "./LocaleSwitch";
@@ -12,18 +11,8 @@ import styles from "./Header.module.css";
 export function Header() {
   const t = useTranslations("nav");
   const locale = useLocale() as Locale;
-  const target: Locale = locale === "fr" ? "en" : "fr";
-  // Current path -> same page in the other language, computed on the server for every page.
-  // Keyed by both the public and the internal path: the server sees the latter, the browser the former.
-  const alternates = Object.fromEntries(
-    allPages.flatMap((href) => {
-      const other = localePath(target, href);
-      return [
-        [localePath(locale, href), other],
-        [internalPath(locale, href), other],
-      ];
-    }),
-  );
+  const target = otherLocale(locale);
+  const alternates = alternatePaths(locale);
 
   return (
     <HeaderShell
