@@ -1,0 +1,41 @@
+/* Guides, glossary, about and use-case pages. */
+.h1 { font-size: clamp(44px, 6vw, 88px); line-height: 1; letter-spacing: -0.02em; max-width: 16em; text-wrap: balance; }
+.answer { font-size: clamp(19px, 1.6vw, 22px); line-height: 1.55; max-width: 760px; text-wrap: pretty; margin-top: 28px; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 26px; margin-top: 34px; }
+.meta { margin-top: 18px; font-size: 13px; color: var(--muted); }
+.takeaways { padding: 30px 34px; border-radius: 26px; }
+.takeaways h2 { font-size: 15px; font-weight: 500; margin-bottom: 14px; font-family: var(--font-sans); }
+.takeaways ul { list-style: none; display: grid; gap: 10px; }
+.takeaways li { position: relative; padding-left: 24px; text-wrap: pretty; }
+.takeaways li::before { content: "✓"; position: absolute; left: 0; color: var(--violet); }
+.prose { display: grid; gap: 16px; }
+.prose > p:first-child { font-size: 19px; color: var(--fg); }
+.prose p, .prose li { color: var(--muted); text-wrap: pretty; }
+.prose ul { list-style: none; display: grid; gap: 10px; }
+.prose li { position: relative; padding-left: 22px; }
+.prose li::before { content: "→"; position: absolute; left: 0; color: var(--violet); }
+.list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.cardLink { display: grid; gap: 12px; padding: 30px; border-radius: 24px; transition: transform 0.8s var(--ease); }
+.cardLink h2 { font-size: clamp(28px, 2.6vw, 38px); line-height: 1.05; transition: color 0.6s var(--ease); }
+.cardLink p { color: var(--muted); font-size: 15px; text-wrap: pretty; }
+@media (hover: hover) {
+  .cardLink:hover { transform: translateY(-6px); }
+  .cardLink:hover h2 { color: var(--violet); }
+}
+.terms { border-top: 1px solid var(--line); }
+.term { display: grid; grid-template-columns: 1fr 1.4fr; gap: 32px; padding: 30px 0; border-bottom: 1px solid var(--line); scroll-margin-top: 110px; }
+.term dt { font-size: clamp(26px, 2.6vw, 36px); line-height: 1.05; }
+.term dd { display: grid; gap: 10px; }
+.term dd p:first-child { color: var(--fg); font-size: 17px; }
+.term dd p { color: var(--muted); text-wrap: pretty; }
+@media (max-width: 900px) {
+  .list, .term { grid-template-columns: 1fr; gap: 12px; }
+}
+
+.split { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 48px; align-items: center; }
+.splitText .answer { margin-top: 24px; }
+.factGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.factGrid > div { padding: 22px 24px; border-radius: 20px; display: grid; gap: 6px; }
+.factGrid dt { font-size: 12.5px; color: var(--muted); }
+.factGrid dd { font-size: 17px; }
+@media (max-width: 900px) { .split { grid-template-columns: 1fr; } }

@@ -1,0 +1,22 @@
+.chooser { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.choice { display: grid; align-content: start; gap: 14px; padding: 30px; border-radius: 26px; transition: transform 0.8s var(--ease); }
+.choice:hover { transform: translateY(-6px); }
+.choice p { color: var(--muted); font-size: 14.5px; text-wrap: pretty; }
+.choice .question { color: var(--fg); font-size: 17px; font-weight: 500; }
+.choice :global(.serif) { margin-top: 6px; font-size: 28px; line-height: 1.05; transition: color 0.6s var(--ease); }
+.choice:hover :global(.serif) { color: var(--violet); }
+@media (max-width: 1000px) { .chooser { grid-template-columns: 1fr; } }
+
+/* Index hero: title and lead on the left, the flagship visuals stacked on the right. */
+.top { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 48px; align-items: center; margin-bottom: 64px; }
+.topText { display: grid; gap: 24px; }
+.topText h1 { font-size: clamp(48px, 6vw, 96px); line-height: 0.95; letter-spacing: -0.02em; text-wrap: balance; }
+.topText p { color: var(--muted); max-width: 420px; text-wrap: pretty; }
+.stack { display: grid; justify-items: end; }
+.stack > * { grid-area: 1 / 1; }
+.stack > :first-child { transform: translate(-48px, -28px); opacity: 0.7; filter: saturate(0.7); }
+.stack > :last-child { transform: translate(0, 28px); }
+@media (max-width: 900px) {
+  .top { grid-template-columns: 1fr; margin-bottom: 40px; }
+  .stack { display: none; }
+}

@@ -1,0 +1,12 @@
+/* Comparison table; the criteria column stays visible while it scrolls sideways on phones. */
+.wrap { border-radius: 24px; overflow-x: auto; }
+.table { width: 100%; min-width: 720px; border-collapse: collapse; font-size: 14px; }
+.table th, .table td { padding: 18px 20px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+.table tr:last-child > * { border-bottom: 0; }
+.table thead th { font-weight: 500; color: var(--muted); }
+.table tbody th { font-weight: 500; width: 24%; }
+.table td { color: var(--muted); }
+.table .us { color: var(--fg); background: color-mix(in srgb, var(--violet) 10%, transparent); }
+.table thead .us { color: var(--violet); }
+@media (max-width: 900px) {
+  .table tbody th, .table thead td { position: sticky; left: 0; z-index: 1; background: color-mix(in srgb, var(--bg) 94%, var(--violet)); } }

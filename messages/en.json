@@ -1,0 +1,2721 @@
+{
+  "meta": {
+    "siteName": "DoopDrex",
+    "home": {
+      "title": "Custom AI agents and software for SMBs",
+      "description": "DoopDrex is an independent studio building custom AI agents and software for English- and French-speaking SMBs. Book a free 30-minute discovery call."
+    },
+    "offers": {
+      "title": "AI agents, custom software and automation",
+      "description": "Custom AI agents, custom business software, process automation, bilingual websites and a Care Plan for SMBs. A fixed price, in writing, before you commit."
+    },
+    "work": {
+      "title": "Custom AI agent work and demos",
+      "description": "A platform delivered for a nonprofit, plus two demos you can try live during your call: an AI customer support agent and automated invoice data entry."
+    },
+    "contact": {
+      "title": "Book a free 30-minute discovery call",
+      "description": "Book a free 30-minute discovery call, in English or French, to find out what a custom AI agent or an automation could take off your team's plate."
+    },
+    "legal": {
+      "title": "Legal notice",
+      "description": "Legal notice for the DoopDrex website: publisher, publication director, hosting provider and intellectual property of the content published on this site."
+    },
+    "privacy": {
+      "title": "Privacy policy",
+      "description": "What the DoopDrex contact form collects, how it's used, how long it's kept and your rights. No analytics, no advertising cookies, one language cookie."
+    },
+    "notFound": {
+      "title": "Page not found"
+    },
+    "about": {
+      "title": "About our independent AI agent studio",
+      "description": "DoopDrex is an independent studio building custom AI agents and custom software for English- and French-speaking SMBs. Fully remote, in either language."
+    },
+    "guides": {
+      "title": "Guides to AI agents and business automation",
+      "description": "Practical guides for SMB leaders: AI agent or automation, how agents differ from chatbots, how long an AI agent takes to build and what drives its cost."
+    },
+    "glossary": {
+      "title": "AI agent and automation glossary",
+      "description": "Key terms in AI agents, business process automation and custom software, explained in plain language for small and mid-sized business leaders and teams."
+    }
+  },
+  "nav": {
+    "offers": "Services",
+    "work": "Work",
+    "method": "Process",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "cta": "Book a call",
+    "switchLanguage": "Version française",
+    "toggleTheme": "Toggle theme",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "skipToContent": "Skip to content",
+    "about": "About",
+    "guides": "Guides",
+    "glossary": "Glossary",
+    "home": "Home"
+  },
+  "home": {
+    "hero": {
+      "intro": "DoopDrex is an independent studio that builds custom AI agents and custom software for English- and French-speaking small and mid-sized businesses, startups and organizations. We work remotely, in English or French.",
+      "introLink": "Explore our services",
+      "titleStart": "Repetitive work, ",
+      "titleEmphasis": "handed off",
+      "titleEnd": " to software.",
+      "scroll": "Scroll",
+      "pillsWork": "See our work"
+    },
+    "manifesto": [
+      "Every week, your team retypes data,",
+      "sorts through emails and chases follow-ups.",
+      "We build the tools that do it for them,",
+      "and leave the decisions to the people who should make them."
+    ],
+    "offers": {
+      "title": "Five ways to give your team its time back.",
+      "lead": "Two flagship services for deep-rooted problems, three for quick wins. All built around how you work.",
+      "flagship": "Flagship",
+      "more": "See all services"
+    },
+    "work": {
+      "title": "What we build.",
+      "lead": "One delivered project, and two demos of what our tools actually do. You can try each demo live on your discovery call.",
+      "kindDelivered": "Delivered project",
+      "kindDemo": "Demo",
+      "more": "See our work"
+    },
+    "method": {
+      "title": "How a project runs.",
+      "lead": "One point of contact from the first call to launch, and a price fixed in writing before we start.",
+      "steps": [
+        {
+          "title": "Discovery call",
+          "text": "30 minutes to find what's costing you the most. You leave with concrete next steps, even if we go no further."
+        },
+        {
+          "title": "Written proposal",
+          "text": "Scope, price and delivery date, agreed before you commit to anything."
+        },
+        {
+          "title": "A new version every week",
+          "text": "Every week you test a tool that works. We fix things early, not at delivery."
+        },
+        {
+          "title": "Launch",
+          "text": "We train your team and stay on hand after go-live."
+        }
+      ]
+    },
+    "faq": {
+      "title": "What to know before you start.",
+      "items": [
+        {
+          "q": "What is DoopDrex?",
+          "a": "DoopDrex is an independent studio that builds custom AI agents and custom software for English- and French-speaking small and mid-sized businesses, startups and organizations. The studio also connects existing tools through automation, builds bilingual websites and looks after what it delivers. Everything happens remotely, in English or French, with a fixed price in writing before you commit.",
+          "link": {
+            "href": "offer",
+            "id": "agents-ia",
+            "label": "Explore our custom AI agents"
+          }
+        },
+        {
+          "q": "AI agent, automation or custom software: how do I choose?",
+          "a": "Choosing between an AI agent, automation and custom software depends on the kind of task you want to hand off. An AI agent fits when the same requests arrive in different forms and need to be read before they're handled. Automation is enough when identical information gets retyped from one tool to another under fixed rules. Custom software makes sense when your operations live in shared spreadsheets and back-and-forth emails.",
+          "link": {
+            "href": "guide",
+            "id": "agent-ia-ou-automatisation",
+            "label": "AI agent vs automation, compared"
+          }
+        },
+        {
+          "q": "I don't know what could be automated in my business. Where do I start?",
+          "a": "The best tasks to hand to software first are the ones that come back every week, always follow the same steps, and mostly involve moving information around: retyping, sorting, following up, summarizing. Anything that calls for delicate judgment stays with your team. The discovery call is there to go through your list.",
+          "link": {
+            "href": "offer",
+            "id": "automatisation",
+            "label": "Explore business process automation"
+          }
+        },
+        {
+          "q": "How much does it cost?",
+          "a": "The price of a DoopDrex project depends on its scope, which is why no rates are published. After the discovery call, you get a fixed price in writing, before any commitment. Payment comes in stages: a deposit to start, then payments tied to deliveries you've seen working.",
+          "link": {
+            "href": "guide",
+            "id": "prix-agent-ia",
+            "label": "What drives the cost of an AI agent"
+          }
+        },
+        {
+          "q": "Do we have to change the tools we already use?",
+          "a": "No, you don't need to change your tools: DoopDrex plugs into the ones you already use, such as your email, CRM, spreadsheets or accounting software. Your team keeps its habits, and the repetitive work goes away."
+        },
+        {
+          "q": "How soon will we see results?",
+          "a": "You'll see a first result within the first few weeks, as a working version you can test. A new version follows every week until launch, and the launch date is written into the proposal.",
+          "link": {
+            "href": "guide",
+            "id": "combien-de-temps-agent-ia",
+            "label": "The steps to build an AI agent"
+          }
+        },
+        {
+          "q": "Who owns what you deliver?",
+          "a": "Everything DoopDrex delivers belongs to the client: the tool, its code, the access and the data. You're free to keep building on it with us or with someone else."
+        },
+        {
+          "q": "We're not in the same country. Is that a problem?",
+          "a": "No, distance isn't a problem: DoopDrex works fully remotely with English- and French-speaking companies. We work in English or French, over video calls and in writing, with a version to test every week and a direct line to the person building your tool."
+        }
+      ]
+    },
+    "final": {
+      "titleStart": "Let's talk about your ",
+      "titleEmphasis": "lost hours.",
+      "text": "Half an hour to find what can be automated in your business and what it would free up. Free, with no commitment.",
+      "cta": "Book a discovery call"
+    }
+  },
+  "offers": {
+    "indexTitle": "AI agents, custom software, automation: five ways to win back your team's time.",
+    "indexLead": "Two flagship services for deep-rooted problems, three for quick wins. All built around how you work, all at a price fixed in writing before we start.",
+    "items": {
+      "agents-ia": {
+        "name": "Custom AI Agents",
+        "promise": "An agent that handles your repetitive requests and leaves the important calls to you.",
+        "summary": "Customer support, lead qualification, back-office tasks. Connected to your tools, tested on your real cases, supervised by your team.",
+        "meta": {
+          "title": "Custom AI agent development for SMBs",
+          "description": "Custom AI agents connected to your tools for customer support, lead qualification and back-office tasks. Human approval, fixed price, free call."
+        },
+        "hero": {
+          "title": "Custom AI agents that do the groundwork. Your team keeps the decisions.",
+          "lead": "Repetitive requests arrive sorted, with a reply already drafted from the information in your tools. Your team reviews, tweaks and approves, and keeps its time for the cases that truly need its judgment.",
+          "audience": "For small and mid-sized businesses whose teams spend hours every week on requests that all look alike.",
+          "assurances": [
+            "A person signs off on anything that commits you",
+            "Your data is never used to train public models",
+            "Fixed price, in writing, before we start"
+          ]
+        },
+        "symptoms": {
+          "title": "Sound familiar?",
+          "items": [
+            {
+              "title": "The inbox never empties",
+              "text": "The same questions come in every day, worded differently. Your team answers them one by one."
+            },
+            {
+              "title": "Leads are left waiting",
+              "text": "A request comes in Friday evening and the reply goes out Tuesday. By then, the prospect has had plenty of time to look elsewhere."
+            },
+            {
+              "title": "Back-office work keeps piling up",
+              "text": "Documents to read, details to copy over, files to complete. Nobody was hired for it, so everybody does it."
+            }
+          ]
+        },
+        "cost": {
+          "title": "What it really costs you",
+          "text": "The hours are only the visible part. Leads go cold while they wait for an answer. Know-how sits with one or two people, and everything slows down when they're out. The hire you keep putting off eventually becomes urgent.",
+          "hoursLabel": "Hours per week spent handling repetitive requests"
+        },
+        "outcomes": {
+          "title": "What changes for your team",
+          "items": [
+            {
+              "before": "Every request is read, researched and answered by hand.",
+              "after": "The agent prepares the reply with the right information. Your team reviews and approves it."
+            },
+            {
+              "before": "Requests that arrive overnight wait until morning to be sorted.",
+              "after": "They're sorted and prepared as soon as they arrive. Anything that needs approval is waiting for your team, ready to go."
+            },
+            {
+              "before": "The quality of a reply depends on who's available.",
+              "after": "The rules are written once and applied the same way to every request."
+            }
+          ],
+          "measure": "During scoping, we agree on the metric that will show whether the agent is doing its job, such as the share of replies approved without edits, or time to first response. We measure it while testing on your real cases."
+        },
+        "useCases": {
+          "title": "Where an agent pays off",
+          "items": [
+            {
+              "title": "Customer support",
+              "text": "It finds the order or account, drafts an accurate reply and sends it to your team for approval.",
+              "usecase": "support-client"
+            },
+            {
+              "title": "Lead qualification",
+              "text": "It reads every inbound inquiry, asks the right questions, updates the record in your CRM and flags the leads to call first."
+            },
+            {
+              "title": "Back-office tasks",
+              "text": "It sorts incoming email, pulls details out of documents and prepares the entries in your tools."
+            }
+          ]
+        },
+        "proof": {
+          "text": "Our demo shows a customer support agent working on a fictional online store, from the customer's message to your team's approval.",
+          "notice": [
+            "How the agent finds the order before it replies.",
+            "The drafted reply: specific and ready to review.",
+            "The point where the agent stops and waits for your approval."
+          ]
+        },
+        "deliverables": {
+          "title": "What you get",
+          "items": [
+            {
+              "title": "A written scoping document",
+              "text": "The job the agent will do, its rules, what it handles alone, what it sends for approval, and the success metric."
+            },
+            {
+              "title": "The agent, live",
+              "text": "Connected to your tools, with a space where your team approves or edits what it prepares."
+            },
+            {
+              "title": "An activity log",
+              "text": "Every request handled, every reply drafted, every case escalated, available at any time."
+            },
+            {
+              "title": "A test report",
+              "text": "How the agent performed on your real cases, measured against the metric agreed during scoping."
+            },
+            {
+              "title": "An operations guide and training",
+              "text": "Your team knows how to approve, correct and update the agent's rules."
+            },
+            {
+              "title": "Handover of code and access",
+              "text": "Everything we build belongs to you and is handed over to you."
+            }
+          ]
+        },
+        "process": {
+          "title": "How we build it",
+          "steps": [
+            {
+              "title": "Scoping",
+              "text": "Together we pick the job to hand off, the rules and the success metric. You get a written proposal with a fixed price.",
+              "youProvide": "Real examples of requests and how your team answered them."
+            },
+            {
+              "title": "Connection",
+              "text": "We connect the agent to your tools. Every week, you test a version that works.",
+              "youProvide": "Access to the tools involved."
+            },
+            {
+              "title": "Testing on your real cases",
+              "text": "The agent works through real cases from your history. We measure the metric agreed during scoping and adjust the rules.",
+              "youProvide": "One person to review the replies and give feedback."
+            },
+            {
+              "title": "Launch",
+              "text": "The agent goes live, with your team approving its work. We train the people involved and hand over the operations guide.",
+              "youProvide": "Time from the people who will approve the replies."
+            }
+          ]
+        },
+        "fit": {
+          "title": "Is this right for you?",
+          "forYouTitle": "It's a fit if",
+          "forYou": [
+            "The same task comes up constantly, in similar forms.",
+            "You have a history of requests and replies to work from.",
+            "You want to stay in control of what goes out under your company's name.",
+            "You want a tool that follows your rules, not a generic assistant."
+          ],
+          "notForYouTitle": "It's not a fit if",
+          "notForYou": [
+            "Every request is unique and calls for deep expertise.",
+            "You want an agent that acts alone, with no human sign-off at all.",
+            "The volume is too low to justify a dedicated tool. If so, we'll tell you."
+          ]
+        },
+        "comparison": {
+          "title": "Your other options, honestly",
+          "columns": [
+            "DoopDrex",
+            "Freelancer",
+            "Off-the-shelf tool",
+            "Agency"
+          ],
+          "rows": [
+            {
+              "criterion": "Connected to your tools and data",
+              "values": [
+                "Yes, that's the starting point",
+                "Depends on the person",
+                "Depends on available integrations",
+                "Yes"
+              ]
+            },
+            {
+              "criterion": "Tested on your real cases before launch",
+              "values": [
+                "Yes, it's a project step",
+                "Depends on the person",
+                "Up to you",
+                "Depends on the agency"
+              ]
+            },
+            {
+              "criterion": "Price known before you start",
+              "values": [
+                "Fixed, in writing",
+                "Varies",
+                "Subscription, often usage-based",
+                "Varies"
+              ]
+            },
+            {
+              "criterion": "Who you deal with",
+              "values": [
+                "The person building it",
+                "The person building it",
+                "The vendor's support team",
+                "A project manager"
+              ]
+            },
+            {
+              "criterion": "Ownership",
+              "values": [
+                "Code, access and data are yours",
+                "To be negotiated",
+                "License to use",
+                "To be negotiated"
+              ]
+            },
+            {
+              "criterion": "Getting started",
+              "values": [
+                "Scoping, then a new version every week",
+                "Varies",
+                "Immediate, if it fits your needs",
+                "Varies"
+              ]
+            }
+          ]
+        },
+        "riskReversal": {
+          "title": "What you're not risking",
+          "items": [
+            {
+              "title": "No surprises on price",
+              "text": "The price is fixed and in writing before you commit to anything. If the scope needs to change, we tell you first, with the impact on timeline and price."
+            },
+            {
+              "title": "You pay for what you've seen",
+              "text": "Payment comes in stages. After the deposit, each payment matches a delivery you've seen working."
+            },
+            {
+              "title": "Nothing goes out without you",
+              "text": "Anything that commits your business goes through a person first."
+            },
+            {
+              "title": "Your data stays yours",
+              "text": "It's never used to train public models. The code and access belong to you as well."
+            }
+          ]
+        },
+        "faq": {
+          "title": "Your questions about AI agents",
+          "items": [
+            {
+              "q": "What if the AI agent gets it wrong?",
+              "a": "An AI agent can make mistakes, which is why anything that commits your business goes through a person before it goes out. Its rules also spell out when it should hold back: when it isn't sure, it hands the case over instead of guessing. The activity log lets you spot a mistake and adjust the rules."
+            },
+            {
+              "q": "How long does it take to set up an AI agent?",
+              "a": "An AI agent's timeline is set after scoping and written into the proposal. It depends mainly on the tools to connect and the real examples available. You don't wait until the end to see results: there's a new version to test every week.",
+              "link": {
+                "href": "guide",
+                "id": "combien-de-temps-agent-ia",
+                "label": "The steps to build an AI agent"
+              }
+            },
+            {
+              "q": "How much does a custom AI agent cost?",
+              "a": "The price of a DoopDrex AI agent is fixed and in writing after the discovery call, before you commit. It depends on the task: tools to connect, rules, volume and languages. The monthly usage cost is quoted separately.",
+              "link": {
+                "href": "guide",
+                "id": "prix-agent-ia",
+                "label": "What drives the cost of an AI agent"
+              }
+            },
+            {
+              "q": "Are there usage costs after launch?",
+              "a": "An AI agent usually comes with a usage cost, because it relies on processing services billed by request volume. That cost is estimated during scoping and listed in the written proposal, separate from the project price. The monthly Care Plan is optional."
+            },
+            {
+              "q": "AI agent or automation: which should we choose?",
+              "a": "Automation is enough for a task with fixed rules; an AI agent is for requests that vary and need to be read and interpreted. On the discovery call, we sort your tasks into one category or the other.",
+              "link": {
+                "href": "guide",
+                "id": "agent-ia-ou-automatisation",
+                "label": "AI agent vs automation, compared"
+              }
+            },
+            {
+              "q": "How is this different from an off-the-shelf chatbot?",
+              "a": "A custom AI agent looks up information in your tools and sends its reply to your team, while an off-the-shelf chatbot mostly just converses. If a chatbot covers your needs, DoopDrex will tell you.",
+              "link": {
+                "href": "guide",
+                "id": "agent-ia-vs-chatbot",
+                "label": "AI agent vs chatbot: the differences"
+              }
+            },
+            {
+              "q": "Where is our data processed?",
+              "a": "Where and how your data is processed is decided during scoping, based on your obligations, and written into the scoping document. Either way, DoopDrex never uses your data to train public models."
+            },
+            {
+              "q": "What languages can the agent work in?",
+              "a": "A DoopDrex AI agent works in English and French, plus other languages if your business needs them. Each language is tested on real cases before launch."
+            },
+            {
+              "q": "Do you work with companies in other countries?",
+              "a": "Yes, DoopDrex works fully remotely with English- and French-speaking companies, wherever they're based. We work in English or French, in writing and over video calls, at times that suit your time zone. The contract mirrors the written proposal: scope, fixed price, payment stages and ownership of what we deliver."
+            },
+            {
+              "q": "What happens if we stop working together?",
+              "a": "You keep everything if you stop working with DoopDrex: the code, access and data belong to you. You also get the operations guide, so your team or another provider can take over the agent."
+            }
+          ]
+        },
+        "related": {
+          "title": "Works well with"
+        },
+        "cta": {
+          "title": "Which job would you hand to an agent first?",
+          "text": "Bring the requests your team handles most often. We'll tell you which one an agent can take on, how, and what it would involve.",
+          "button": "Talk about your first agent",
+          "microcopy": "30-min video call · free · in English or French"
+        },
+        "definition": {
+          "question": "What is a custom AI agent?",
+          "answer": "A custom AI agent is software that handles one specific business task: it reads incoming requests, checks the company's tools and prepares a reply or an action. Unlike a general-purpose assistant, it follows the company's own rules and sends anything binding to a person for approval. DoopDrex builds each agent to fit, tests it on your real cases, then puts it into service."
+        },
+        "serviceType": "Custom AI agent development",
+        "audienceType": "English- and French-speaking SMBs, startups and organizations"
+      },
+      "logiciels-sur-mesure": {
+        "name": "Custom Software",
+        "promise": "The exact tool your team needs, instead of five that almost do the job.",
+        "summary": "The internal platform that replaces your shared spreadsheets and patched-together workarounds.",
+        "meta": {
+          "title": "Custom business software development",
+          "description": "Custom business software that replaces shared spreadsheets: a working version every week, code handed over, fixed price in writing up front."
+        },
+        "hero": {
+          "title": "Custom business software: one up-to-date view of your whole operation.",
+          "lead": "No more hunting for the right version of the file. Every case has its record, status and owner, and the whole team sees the same thing at the same time.",
+          "audience": "For teams whose operations run on shared spreadsheets, forms and processes nobody ever really designed.",
+          "assurances": [
+            "A version to test every week",
+            "Code, access and data are yours",
+            "Fixed price, in writing, before we start"
+          ]
+        },
+        "symptoms": {
+          "title": "Sound familiar?",
+          "items": [
+            {
+              "title": "The spreadsheet that does everything",
+              "text": "It grew with the company, one tab at a time. Only one person still knows how to keep it running."
+            },
+            {
+              "title": "Three versions of the truth",
+              "text": "The same information lives in several tools. Before every decision, someone has to check which one is current."
+            },
+            {
+              "title": "Overlapping subscriptions",
+              "text": "Each tool covers part of the job. Your team fills the gaps by hand."
+            }
+          ]
+        },
+        "cost": {
+          "title": "What it really costs you",
+          "text": "Every piece of data copied by hand is a chance for error. When the person who understands the spreadsheet is out, everything slows down. New hires take a long time to learn how things actually work. And growth runs into a tool that was never built for it.",
+          "hoursLabel": "Hours per week spent keeping spreadsheets and shared files up to date"
+        },
+        "outcomes": {
+          "title": "What changes for your team",
+          "items": [
+            {
+              "before": "Information is scattered across files, email and chat.",
+              "after": "Every case has its record, status and history, all in one place."
+            },
+            {
+              "before": "Only one person knows how everything works.",
+              "after": "The steps live in the software. A new hire follows the built-in workflow."
+            },
+            {
+              "before": "The same information gets retyped in several places.",
+              "after": "It's entered once and shows up wherever it's needed."
+            }
+          ],
+          "measure": "During scoping, we agree on the metric that will show whether the tool is doing its job, such as how many files it replaces, or how long it takes to handle a case from start to finish."
+        },
+        "useCases": {
+          "title": "What we build",
+          "items": [
+            {
+              "title": "Event management",
+              "text": "Registrations, accommodation, badges and communications in a single tool."
+            },
+            {
+              "title": "Case tracking",
+              "text": "Every request, client or project with its status, owner and history, visible to the whole team."
+            },
+            {
+              "title": "Client portal",
+              "text": "Clients upload their documents and track progress themselves, instead of emailing you for updates."
+            }
+          ]
+        },
+        "proof": {
+          "text": "The platform we delivered for a nonprofit brings registrations, dorms, badges and emails for an annual gathering into a single tool.",
+          "notice": [
+            "How a single participant database feeds every step.",
+            "Dorm assignments, managed right inside the tool.",
+            "Badges and emails produced with no manual work."
+          ]
+        },
+        "deliverables": {
+          "title": "What you get",
+          "items": [
+            {
+              "title": "A written scoping document",
+              "text": "The scope, workflow, roles and success metric, approved before we start."
+            },
+            {
+              "title": "The platform, live",
+              "text": "Online and available to your team, with the access rights defined during scoping."
+            },
+            {
+              "title": "Your data, brought over",
+              "text": "Your existing spreadsheets and files, cleanly imported and checked with you."
+            },
+            {
+              "title": "An operations guide",
+              "text": "How to use, administer and extend the tool."
+            },
+            {
+              "title": "Team training",
+              "text": "Each role learns what it needs to do in the tool."
+            },
+            {
+              "title": "Handover of code and access",
+              "text": "Everything we build belongs to you and is handed over to you."
+            }
+          ]
+        },
+        "process": {
+          "title": "How we build it",
+          "steps": [
+            {
+              "title": "Scoping",
+              "text": "We look at how your team really works, then write down the scope. You get a proposal with a fixed price and a delivery date.",
+              "youProvide": "Your current files and someone who knows the process."
+            },
+            {
+              "title": "Weekly versions",
+              "text": "Every week, a working version your team tries on real cases.",
+              "youProvide": "Feedback on each version."
+            },
+            {
+              "title": "Data migration",
+              "text": "Your existing data is imported into the tool and checked with you.",
+              "youProvide": "Sign-off on the migrated data."
+            },
+            {
+              "title": "Launch",
+              "text": "The tool replaces the old files. We train your team and hand over the operations guide.",
+              "youProvide": "Your team's time for training."
+            }
+          ]
+        },
+        "fit": {
+          "title": "Is this right for you?",
+          "forYouTitle": "It's a fit if",
+          "forYou": [
+            "Your operations run on shared spreadsheets that have become hard to manage.",
+            "Several people work on the same cases.",
+            "Off-the-shelf software forces you to change the way you work.",
+            "You want to own the tool your business runs on."
+          ],
+          "notForYouTitle": "It's not a fit if",
+          "notForYou": [
+            "Off-the-shelf software already covers your needs. If so, we'll tell you.",
+            "The way you work still changes every month.",
+            "You need a tool within days, with no scoping."
+          ]
+        },
+        "comparison": {
+          "title": "Your other options, honestly",
+          "columns": [
+            "DoopDrex",
+            "Freelancer",
+            "Off-the-shelf tool",
+            "Agency"
+          ],
+          "rows": [
+            {
+              "criterion": "Built around the way you work",
+              "values": [
+                "Yes",
+                "Yes",
+                "You adapt to the tool",
+                "Yes"
+              ]
+            },
+            {
+              "criterion": "Getting started",
+              "values": [
+                "Scoping, then a new version every week",
+                "Varies",
+                "Immediate, if it fits your needs",
+                "Varies"
+              ]
+            },
+            {
+              "criterion": "Price known before you start",
+              "values": [
+                "Fixed, in writing",
+                "Varies",
+                "Subscription, often per user",
+                "Varies"
+              ]
+            },
+            {
+              "criterion": "Who you deal with",
+              "values": [
+                "The person building it",
+                "The person building it",
+                "The vendor's support team",
+                "A project manager"
+              ]
+            },
+            {
+              "criterion": "Ownership",
+              "values": [
+                "Code, access and data are yours",
+                "To be negotiated",
+                "License to use",
+                "To be negotiated"
+              ]
+            },
+            {
+              "criterion": "Future changes",
+              "values": [
+                "With us or any other provider",
+                "Depends on their availability",
+                "Depends on the vendor's roadmap",
+                "Depends on the contract"
+              ]
+            }
+          ]
+        },
+        "riskReversal": {
+          "title": "What you're not risking",
+          "items": [
+            {
+              "title": "No surprises on price",
+              "text": "The price is fixed and in writing before you commit to anything. If the scope needs to change, we tell you first, with the impact on timeline and price."
+            },
+            {
+              "title": "You pay for what you've seen",
+              "text": "Payment comes in stages. After the deposit, each payment matches a delivery you've seen working."
+            },
+            {
+              "title": "You watch it take shape",
+              "text": "A version to test every week. Anything off gets fixed early, not at delivery."
+            },
+            {
+              "title": "You own all of it",
+              "text": "Code, access and data are yours. You're free to keep working with us or with someone else."
+            }
+          ]
+        },
+        "faq": {
+          "title": "Your questions about custom software",
+          "items": [
+            {
+              "q": "Why custom rather than off-the-shelf?",
+              "a": "Off-the-shelf software is the right call when it covers your needs without forcing you to change how you work, and DoopDrex will tell you if that's the case. Custom makes sense when the way you work is what sets you apart, or when you're stacking subscriptions and spreadsheets just to hold it together."
+            },
+            {
+              "q": "How long does it take to build custom software?",
+              "a": "How long custom software takes to build depends on the number of workflow steps and roles to cover, the tools to connect and the amount of data to migrate. The delivery date is set in writing in the proposal, after scoping. During the build, your team tests a working version every week."
+            },
+            {
+              "q": "How much does custom software cost?",
+              "a": "The price of custom software depends on its scope: screens and workflow steps, roles and access rights, tools to connect, data to migrate. DoopDrex doesn't publish rates, because no two projects are alike. After the discovery call, you get a fixed price in writing before any commitment, and payment follows stages tied to deliveries."
+            },
+            {
+              "q": "What if our needs change along the way?",
+              "a": "Changing needs mid-project are expected: that's exactly what the weekly versions are for. If a change affects the scope, DoopDrex tells you first, with its impact on timeline and price. Nothing gets added to the bill without your approval."
+            },
+            {
+              "q": "Are there ongoing costs?",
+              "a": "Custom software comes with a monthly hosting fee, billed by the hosting provider and estimated in the written proposal. The hosting accounts belong to you, like everything else. The monthly Care Plan is optional."
+            },
+            {
+              "q": "How is our data protected?",
+              "a": "Access rights in your custom software are defined with you during scoping: who sees what, and who can change what. The data belongs to you. Security updates and backups can be covered by the Care Plan."
+            },
+            {
+              "q": "What if you're no longer available someday?",
+              "a": "You're not locked in to DoopDrex: you get the code, access and data, along with an operations guide. Another provider can take over the tool."
+            },
+            {
+              "q": "What happens after launch?",
+              "a": "After launch, DoopDrex trains your team on the tool. Small changes can go through the Care Plan. Bigger changes get a new written proposal at a fixed price."
+            },
+            {
+              "q": "Do you work with companies in other countries?",
+              "a": "Yes, DoopDrex works fully remotely with English- and French-speaking companies, wherever they're based. We work in English or French, in writing and over video calls, at times that suit your time zone. The contract mirrors the written proposal: scope, fixed price, payment stages and ownership of what we deliver."
+            }
+          ]
+        },
+        "related": {
+          "title": "Works well with"
+        },
+        "cta": {
+          "title": "Which file would you love to never open again?",
+          "text": "Show us the spreadsheet or process that's slowing you down. We'll tell you what a custom tool would change, and whether the investment makes sense.",
+          "button": "Talk about your tool",
+          "microcopy": "30-min video call · free · in English or French"
+        },
+        "definition": {
+          "question": "What is custom business software?",
+          "answer": "Custom business software is an application designed around the way one specific company works, rather than a standard product sold to everyone. It brings a team's data, workflow steps and approvals into a single tool, often replacing shared spreadsheets. DoopDrex builds it in weekly versions and hands over the code, the access and the data."
+        },
+        "serviceType": "Custom business software development",
+        "audienceType": "English- and French-speaking SMBs, startups and organizations"
+      },
+      "automatisation": {
+        "name": "Automation",
+        "promise": "Your tools finally talk to each other.",
+        "summary": "Forms, email, invoices and CRM share data without anyone retyping it.",
+        "meta": {
+          "title": "Business process automation for SMBs",
+          "description": "Business process automation for SMBs: forms, email, invoices and CRM connected with no retyping, using your current tools. Fixed price, in writing."
+        },
+        "hero": {
+          "title": "Business process automation: enter it once, never retype it again.",
+          "lead": "A form comes in: the client record is created and the right person is notified. An invoice arrives: it gets entered. Your team stops acting as the go-between for its own software.",
+          "audience": "For teams that retype the same information from one tool to another every week.",
+          "assurances": [
+            "Keep the tools you already use",
+            "Fixed price, in writing, before we start",
+            "Access and data are yours"
+          ]
+        },
+        "symptoms": {
+          "title": "Sound familiar?",
+          "items": [
+            {
+              "title": "Copy-paste, every day",
+              "text": "Every form submission gets retyped into the CRM, then into a spreadsheet."
+            },
+            {
+              "title": "Invoices waiting in the inbox",
+              "text": "They arrive by email and sit there until someone keys them into the accounting software."
+            },
+            {
+              "title": "Forgotten follow-ups",
+              "text": "Nobody followed up, because the information never reached the right place."
+            }
+          ]
+        },
+        "cost": {
+          "title": "What it really costs you",
+          "text": "Each bit of retyping takes a few minutes, and those minutes add up. A mistyped line becomes an error to fix at month-end. A contact that never gets logged is a lead going cold. And some of your best people's time goes into data entry.",
+          "hoursLabel": "Hours per week spent retyping data from one tool to another"
+        },
+        "outcomes": {
+          "title": "What changes for your team",
+          "items": [
+            {
+              "before": "Every form gets retyped into the CRM by hand.",
+              "after": "The record creates itself, and the right person is notified."
+            },
+            {
+              "before": "Invoices wait to be entered.",
+              "after": "They're read and prepared in your accounting software. Anything questionable is flagged for a person."
+            },
+            {
+              "before": "The weekly report is pulled together by hand.",
+              "after": "It's compiled and sent to the team on schedule."
+            }
+          ],
+          "measure": "During scoping, we agree on the metric that will show whether it worked, such as how many manual entries were eliminated, or the time between receiving an invoice and recording it."
+        },
+        "useCases": {
+          "title": "What drops off your to-do list",
+          "items": [
+            {
+              "title": "Supplier invoices",
+              "text": "PDFs received by email are read and turned into entries in your accounting software.",
+              "usecase": "factures-fournisseurs"
+            },
+            {
+              "title": "New leads",
+              "text": "An inquiry from your website creates the CRM record, alerts the right person and sends a first email."
+            },
+            {
+              "title": "Reporting",
+              "text": "The week's numbers are pulled together and sent to the team, without anyone building a spreadsheet."
+            }
+          ]
+        },
+        "proof": {
+          "text": "Our demo processes sample invoices, from the PDF arriving by email to the entry in the accounting software.",
+          "notice": [
+            "The details read from each invoice.",
+            "The entry created, with the invoice attached.",
+            "The invoice flagged “To review” when something doesn't match."
+          ]
+        },
+        "deliverables": {
+          "title": "What you get",
+          "items": [
+            {
+              "title": "A map of your manual work",
+              "text": "The manual tasks we found, and which ones are worth automating."
+            },
+            {
+              "title": "Automations, live",
+              "text": "Your tools connected, with a person alerted when something looks off."
+            },
+            {
+              "title": "A run log",
+              "text": "What ran, when, and with what result."
+            },
+            {
+              "title": "Plain-language documentation",
+              "text": "What's automated, when it runs, and how to change it."
+            },
+            {
+              "title": "Handover of access",
+              "text": "The accounts and access used belong to you and are handed over to you."
+            }
+          ]
+        },
+        "process": {
+          "title": "How we work",
+          "steps": [
+            {
+              "title": "Mapping",
+              "text": "We review your recurring data entry and choose with you what to automate. You get a written proposal at a fixed price.",
+              "youProvide": "A list of your repetitive tasks, with real examples."
+            },
+            {
+              "title": "Connection",
+              "text": "We connect your tools. Every week, you test a version that works.",
+              "youProvide": "Access to the tools involved."
+            },
+            {
+              "title": "Trial on real cases",
+              "text": "The automations run on your real data under close watch, and we fine-tune them.",
+              "youProvide": "One person to check the results."
+            },
+            {
+              "title": "Launch",
+              "text": "The automations replace manual entry. We hand over the documentation and access.",
+              "youProvide": "Final sign-off from your point person."
+            }
+          ]
+        },
+        "fit": {
+          "title": "Is this right for you?",
+          "forYouTitle": "It's a fit if",
+          "forYou": [
+            "You retype the same information across several tools every week.",
+            "Your tools work fine. It's the lack of connections between them that costs you.",
+            "Your tasks follow stable rules."
+          ],
+          "notForYouTitle": "It's not a fit if",
+          "notForYou": [
+            "Every case needs interpretation. An AI agent will be a better fit.",
+            "You switch tools every month.",
+            "The task only comes up a few times a year."
+          ]
+        },
+        "riskReversal": {
+          "title": "What you're not risking",
+          "items": [
+            {
+              "title": "No surprises on price",
+              "text": "The price is fixed and in writing before you commit to anything. If the scope needs to change, we tell you first, with the impact on timeline and price."
+            },
+            {
+              "title": "You pay for what you've seen",
+              "text": "Payment comes in stages. After the deposit, each payment matches a delivery you've seen working."
+            },
+            {
+              "title": "You watch it take shape",
+              "text": "A version to test every week. Anything off gets fixed early, not at delivery."
+            },
+            {
+              "title": "Your access stays yours",
+              "text": "The accounts and access used belong to you. You can take them back at any time."
+            }
+          ]
+        },
+        "faq": {
+          "title": "Your questions about automation",
+          "items": [
+            {
+              "q": "Can our tools actually be connected?",
+              "a": "Most common software can be connected, because it allows data to be exchanged. When a tool doesn't, there's often another route, such as a file export or reading an email. DoopDrex confirms feasibility during scoping, before you commit."
+            },
+            {
+              "q": "How is this different from an AI agent?",
+              "a": "Automation follows fixed rules, while an AI agent reads and interprets requests that vary. If your tasks always follow the same rules, automation is enough and costs less to run. The two can also work together in the same process.",
+              "link": {
+                "href": "guide",
+                "id": "agent-ia-ou-automatisation",
+                "label": "AI agent vs automation, compared"
+              }
+            },
+            {
+              "q": "How much does an automation cost?",
+              "a": "The price of an automation depends on the number of tools to connect, the number of rules and edge cases, and the volume of data processed. DoopDrex doesn't publish rates: after the discovery call, you get a fixed price in writing, before any commitment. Any volume-based services are estimated separately."
+            },
+            {
+              "q": "Are there ongoing costs?",
+              "a": "Some automations carry an ongoing cost, because they rely on services billed by volume. That cost is estimated in the written proposal, separate from the project price. The monthly Care Plan is optional."
+            },
+            {
+              "q": "What if one of our tools changes?",
+              "a": "When one of your tools changes, a connection can break, and a person gets an alert. The Care Plan covers updating connections. Without it, the update is quoted at a fixed price, in writing."
+            },
+            {
+              "q": "Do you work with companies in other countries?",
+              "a": "Yes, DoopDrex works fully remotely with English- and French-speaking companies, wherever they're based. We work in English or French, in writing and over video calls, at times that suit your time zone. The contract mirrors the written proposal: scope, fixed price, payment stages and ownership of what we deliver."
+            }
+          ]
+        },
+        "related": {
+          "title": "Works well with"
+        },
+        "cta": {
+          "title": "Which data entry would you love to never do again?",
+          "text": "Bring a list of what your team retypes every week. We'll tell you what can be automated, and what isn't worth it.",
+          "button": "Find what can be automated",
+          "microcopy": "30-min video call · free · in English or French"
+        },
+        "definition": {
+          "question": "What is business process automation?",
+          "answer": "Business process automation means connecting a company's software so information flows on its own, following fixed rules, with no manual retyping. It applies to forms, email, invoices and CRM records. Done well, it also alerts a person when something doesn't add up. DoopDrex automates repetitive work using the tools you already have, so your team stops copying data between them."
+        },
+        "serviceType": "Business process automation",
+        "audienceType": "English- and French-speaking SMBs, startups and organizations"
+      },
+      "sites-web": {
+        "name": "Websites",
+        "promise": "A website that brings you clients, not just visitors.",
+        "summary": "Fast, bilingual, and built to make your case in seconds.",
+        "meta": {
+          "title": "Bilingual English-French website design",
+          "description": "Bilingual English-French websites that load fast and turn visitors into inquiries. Copy written with you, and a fixed price in writing up front."
+        },
+        "hero": {
+          "title": "A bilingual website that turns visitors into inquiries.",
+          "lead": "Within seconds, visitors understand what you do, who it's for and why they should choose you, in their own language. Then every page leads them to the same next step: getting in touch.",
+          "audience": "For service businesses whose website isn't turning visitors into inquiries.",
+          "assurances": [
+            "Copy written with you, in two languages",
+            "Fixed price, in writing, before we start",
+            "Site, access and content are yours"
+          ]
+        },
+        "symptoms": {
+          "title": "Sound familiar?",
+          "items": [
+            {
+              "title": "A brochure, nothing more",
+              "text": "It describes the company, but never says clearly what you do, for whom, and why they should pick you."
+            },
+            {
+              "title": "Slow on mobile",
+              "text": "Visitors leave before the page loads."
+            },
+            {
+              "title": "One language, or a rough translation",
+              "text": "Clients abroad can tell right away the site wasn't written for them."
+            }
+          ]
+        },
+        "cost": {
+          "title": "What it really costs you",
+          "text": "A vague website doesn't drive visitors away loudly. They just leave without a word. You end up explaining your services one by one, by email or phone, to prospects who were never a fit, while the right ones never reach out.",
+          "hoursLabel": "Hours per week spent explaining your services to prospects, one by one"
+        },
+        "outcomes": {
+          "title": "What changes for your visitors",
+          "items": [
+            {
+              "before": "Visitors have to guess what you do.",
+              "after": "They get it in seconds, in their own language."
+            },
+            {
+              "before": "Inquiries arrive with no context.",
+              "after": "The form collects what you need to give a good answer."
+            },
+            {
+              "before": "The site works like a business card.",
+              "after": "Every page leads to one clear action."
+            }
+          ],
+          "measure": "During scoping, we agree on the metric that will show whether the site is doing its job, such as the number of inquiries, or the share that match what you offer."
+        },
+        "useCases": {
+          "title": "Who it's for, and what it does",
+          "items": [
+            {
+              "title": "Service businesses",
+              "text": "A site that explains your services and brings the right prospects all the way to a meeting."
+            },
+            {
+              "title": "Launching a new offer",
+              "text": "A dedicated page, quick to put live, to test a new service."
+            },
+            {
+              "title": "Going international",
+              "text": "A natural-sounding English or French version to reach clients abroad."
+            }
+          ]
+        },
+        "deliverables": {
+          "title": "What you get",
+          "items": [
+            {
+              "title": "A scoping document",
+              "text": "Your services, your audience, the visitor's path and the success metric."
+            },
+            {
+              "title": "Copy in English and French",
+              "text": "Written for each audience, and approved by you."
+            },
+            {
+              "title": "The site, live",
+              "text": "Fast, mobile-friendly, with a contact form."
+            },
+            {
+              "title": "Search engine basics",
+              "text": "Titles, descriptions and structure built for search engines, in both languages."
+            },
+            {
+              "title": "Handover of access",
+              "text": "Domain name, hosting and content belong to you."
+            }
+          ]
+        },
+        "process": {
+          "title": "How we work",
+          "steps": [
+            {
+              "title": "Scoping",
+              "text": "We clarify your services, your audience and what visitors should do. You get a written proposal at a fixed price.",
+              "youProvide": "Your current site and what you know about your clients."
+            },
+            {
+              "title": "Copy",
+              "text": "We write the copy with you, in both languages.",
+              "youProvide": "A review of each draft."
+            },
+            {
+              "title": "Build",
+              "text": "The site takes shape. Every week, you test a live version.",
+              "youProvide": "Your feedback, logo and images."
+            },
+            {
+              "title": "Launch",
+              "text": "The site goes live and we hand over the access.",
+              "youProvide": "Access to your domain name."
+            }
+          ]
+        },
+        "fit": {
+          "title": "Is this right for you?",
+          "forYouTitle": "It's a fit if",
+          "forYou": [
+            "You sell services to businesses, in one language or two.",
+            "Your current site doesn't bring in inquiries, or not the right ones.",
+            "You want a fast site built around one action."
+          ],
+          "notForYouTitle": "It's not a fit if",
+          "notForYou": [
+            "You need a full online store.",
+            "You want a new look without rethinking the message.",
+            "You need a site within days, with no scoping."
+          ]
+        },
+        "riskReversal": {
+          "title": "What you're not risking",
+          "items": [
+            {
+              "title": "No surprises on price",
+              "text": "The price is fixed and in writing before you commit to anything. If the scope needs to change, we tell you first, with the impact on timeline and price."
+            },
+            {
+              "title": "You pay for what you've seen",
+              "text": "Payment comes in stages. After the deposit, each payment matches a delivery you've seen working."
+            },
+            {
+              "title": "Nothing goes live without you",
+              "text": "You approve every piece of copy and every page before launch."
+            },
+            {
+              "title": "You own all of it",
+              "text": "Code, access and data are yours. You're free to keep working with us or with someone else."
+            }
+          ]
+        },
+        "faq": {
+          "title": "Your questions about your website",
+          "items": [
+            {
+              "q": "Can you rework our existing site?",
+              "a": "Yes, DoopDrex can rework your existing site: we keep what already works and rebuild what's holding your visitors back."
+            },
+            {
+              "q": "Will we be able to edit the site ourselves?",
+              "a": "Whether you can edit the site yourselves is decided at the start, based on your needs. Either you get a simple way to edit the copy, or DoopDrex makes changes for you under the Care Plan."
+            },
+            {
+              "q": "Do you write the copy?",
+              "a": "Yes, DoopDrex writes your website copy with you, in English and French. You know your business; we know how to say it simply. You approve every page before launch."
+            },
+            {
+              "q": "Do you guarantee good search rankings?",
+              "a": "No one can honestly guarantee search rankings. DoopDrex lays solid foundations: a fast site, a clear structure, and careful titles and descriptions in both languages. The rest depends on your content and your market over time."
+            },
+            {
+              "q": "How do we work together across time zones?",
+              "a": "Time zones are rarely an issue, because most of the work happens in writing and on live versions you can check whenever it suits you. Calls are scheduled at a time that works for you."
+            },
+            {
+              "q": "Do you work with companies in other countries?",
+              "a": "Yes, DoopDrex works fully remotely with English- and French-speaking companies, wherever they're based. We work in English or French, in writing and over video calls, at times that suit your time zone. The contract mirrors the written proposal: scope, fixed price, payment stages and ownership of what we deliver."
+            }
+          ]
+        },
+        "related": {
+          "title": "Works well with"
+        },
+        "cta": {
+          "title": "What should a visitor do when they land on your site?",
+          "text": "Send us your current site. We'll look at what's stopping visitors from reaching out, and what should change.",
+          "button": "Talk about your website",
+          "microcopy": "30-min video call · free · in English or French"
+        },
+        "definition": {
+          "question": "What is a bilingual website built to convert?",
+          "answer": "A bilingual website built to convert is a site written separately in English and French, where every page leads visitors toward one clear action, such as sending an inquiry. It differs from a brochure site through a clear message, fast loading and a path designed around that action. DoopDrex writes the copy with you in both languages, then builds the site."
+        },
+        "serviceType": "Bilingual website design and development",
+        "audienceType": "English- and French-speaking service businesses"
+      },
+      "suivi": {
+        "name": "Care Plan",
+        "promise": "Your tool stays fast, secure and up to date.",
+        "summary": "Updates, backups and small improvements, for a fixed monthly fee.",
+        "meta": {
+          "title": "Software maintenance Care Plan, fixed fee",
+          "description": "Maintenance for your software, automation or website: updates, tested backups and small changes. A fixed monthly fee in writing, no obligation."
+        },
+        "hero": {
+          "title": "Software maintenance that keeps your tool running, so you don't have to.",
+          "lead": "Shipping software isn't the end of the job. Every month, we keep your tool up to date, back up your data and make the small changes your team asks for.",
+          "audience": "For companies that rely on a tool, an automation or a website and would rather not have to look after it.",
+          "assurances": [
+            "Fixed monthly fee, in writing",
+            "Optional",
+            "Code, access and data stay yours"
+          ]
+        },
+        "symptoms": {
+          "title": "Sound familiar?",
+          "items": [
+            {
+              "title": "Updates keep slipping",
+              "text": "Nobody looks after them, until the day something breaks."
+            },
+            {
+              "title": "Backups you're not sure about",
+              "text": "You don't know whether your data is backed up, or how you'd get it back."
+            },
+            {
+              "title": "Every tweak turns into a project",
+              "text": "Adding a field means tracking down a contractor and negotiating a quote."
+            }
+          ]
+        },
+        "cost": {
+          "title": "What it really costs you",
+          "text": "A neglected tool doesn't fail right away. It falls behind on updates, slows down, and gives out at the worst possible moment. Your team goes back to spreadsheets, and the time you saved is gone.",
+          "hoursLabel": "Hours per week spent on updates, glitches and small requests"
+        },
+        "outcomes": {
+          "title": "What changes for you",
+          "items": [
+            {
+              "before": "Updates get put off.",
+              "after": "They're done regularly, without you having to ask."
+            },
+            {
+              "before": "You hope the backups work.",
+              "after": "They're done, and we check that they can be restored."
+            },
+            {
+              "before": "Every small request waits for a quote.",
+              "after": "It's handled under the plan, within the limit agreed in writing."
+            }
+          ],
+          "measure": "When the plan starts, we agree on what to monitor and the metric that will show your tool is healthy, such as how quickly small requests get done."
+        },
+        "useCases": {
+          "title": "Where the plan takes over",
+          "items": [
+            {
+              "title": "After custom software",
+              "text": "Your platform keeps evolving at your team's pace."
+            },
+            {
+              "title": "After an automation",
+              "text": "If one of your tools changes, we update the connection."
+            },
+            {
+              "title": "After a website",
+              "text": "Copy, pages and offers stay current, without you having to think about it."
+            }
+          ]
+        },
+        "proof": {
+          "text": "The platform we delivered for a nonprofit is exactly the kind of tool the Care Plan keeps in good shape.",
+          "notice": [
+            "The participant data that needs backing up.",
+            "The outgoing emails that have to keep working.",
+            "The small changes from one year's event to the next."
+          ]
+        },
+        "deliverables": {
+          "title": "What you get",
+          "items": [
+            {
+              "title": "A written Care Plan agreement",
+              "text": "What's covered, the limit on small changes, and the monthly fee."
+            },
+            {
+              "title": "Updates",
+              "text": "Your tool's components are kept current so it stays secure and compatible."
+            },
+            {
+              "title": "Tested backups",
+              "text": "Your data is backed up, and we check that it can be restored."
+            },
+            {
+              "title": "Small improvements",
+              "text": "A field to add, an email to reword, a report to tweak, within the agreed limit."
+            },
+            {
+              "title": "A progress report",
+              "text": "What was done, and what needs your attention."
+            }
+          ]
+        },
+        "process": {
+          "title": "How it works",
+          "steps": [
+            {
+              "title": "Review",
+              "text": "We go through your tool, its access and what needs monitoring.",
+              "youProvide": "Access to the tool and its hosting."
+            },
+            {
+              "title": "Written agreement",
+              "text": "The scope, the limit on small changes and the fixed monthly fee are put in writing.",
+              "youProvide": "Your sign-off."
+            },
+            {
+              "title": "Routine care",
+              "text": "Updates, backups and checks, without you having to ask.",
+              "youProvide": "Your OK when an update requires it."
+            },
+            {
+              "title": "Improvements",
+              "text": "You send your requests and we handle them within the agreed limit. Beyond that, you get a written fixed-price proposal first.",
+              "youProvide": "Your requests, in writing."
+            }
+          ]
+        },
+        "fit": {
+          "title": "Is this right for you?",
+          "forYouTitle": "It's a fit if",
+          "forYou": [
+            "Your business depends on a tool, an automation or a website.",
+            "You have no one in-house to look after it.",
+            "You want a predictable monthly cost."
+          ],
+          "notForYouTitle": "It's not a fit if",
+          "notForYou": [
+            "Your own tech team already handles it.",
+            "You need someone on call around the clock.",
+            "You're planning to rebuild the tool. A new project will be a better fit."
+          ]
+        },
+        "riskReversal": {
+          "title": "What you're not risking",
+          "items": [
+            {
+              "title": "A fee that doesn't move",
+              "text": "The monthly fee is fixed and in writing. It doesn't change without your approval."
+            },
+            {
+              "title": "No obligation",
+              "text": "The plan is optional. What we delivered works and belongs to you, with or without it."
+            },
+            {
+              "title": "No surprises on bigger changes",
+              "text": "Beyond the agreed limit, you get a written fixed-price proposal before any work starts."
+            },
+            {
+              "title": "You own all of it",
+              "text": "Code, access and data are yours. You're free to keep working with us or with someone else."
+            }
+          ]
+        },
+        "faq": {
+          "title": "Your questions about the Care Plan",
+          "items": [
+            {
+              "q": "Is the Care Plan required?",
+              "a": "No, the DoopDrex Care Plan is optional. What we deliver belongs to you, and you can hand it to anyone. The plan is for teams who'd rather not think about it."
+            },
+            {
+              "q": "Can you look after a tool you didn't build?",
+              "a": "DoopDrex can look after a tool it didn't build, after a review of what's there. We'll tell you plainly what we can take on, and what we can't."
+            },
+            {
+              "q": "How is the monthly fee set?",
+              "a": "The monthly Care Plan fee depends on your tool and the volume of changes you expect. It's agreed in writing and doesn't change from month to month without your approval."
+            },
+            {
+              "q": "What happens if we cancel the plan?",
+              "a": "If you cancel the Care Plan, you keep everything: code, access, data and documentation. The terms for ending the plan are written into the agreement."
+            },
+            {
+              "q": "When are requests handled?",
+              "a": "The DoopDrex Care Plan doesn't include round-the-clock support. The days and hours when requests are handled are set in your agreement, based on your time zone."
+            },
+            {
+              "q": "Do you work with companies in other countries?",
+              "a": "Yes, DoopDrex works fully remotely with English- and French-speaking companies, wherever they're based. We work in English or French, in writing and over video calls, at times that suit your time zone. The contract mirrors the written proposal: scope, fixed price, payment stages and ownership of what we deliver."
+            }
+          ]
+        },
+        "related": {
+          "title": "Works well with"
+        },
+        "cta": {
+          "title": "Who looks after your tool when everything's running fine?",
+          "text": "Tell us about the tool, automation or website you rely on. We'll tell you what needs watching, and what a Care Plan would cover.",
+          "button": "Ask about the Care Plan",
+          "microcopy": "30-min video call · free · in English or French"
+        },
+        "definition": {
+          "question": "What does a software Care Plan include?",
+          "answer": "A software Care Plan, or maintenance plan, covers the updates, backups and small improvements that keep a tool secure and useful after launch. Without one, software falls behind on updates and tends to fail at the worst moment. DoopDrex offers an optional monthly Care Plan for a fixed fee agreed in writing, delivered by the person who knows your tool."
+        },
+        "serviceType": "Software maintenance and support",
+        "audienceType": "Companies running custom software, an automation or a website"
+      }
+    },
+    "common": {
+      "primaryCta": "Book a discovery call",
+      "proofDelivered": "See the project",
+      "proofDemo": "See the demo",
+      "demoLabel": "Demo with sample data",
+      "midCtaTitle": "Sound like your team?",
+      "midCtaButton": "Talk it through in 30 minutes",
+      "relatedLink": "See the service",
+      "estimator": {
+        "title": "How many hours does that add up to?",
+        "people": "People involved",
+        "resultLabel": "hours a year spent on this task",
+        "note": "A ballpark figure based on your numbers."
+      }
+    },
+    "chooser": {
+      "title": "Agent, automation or software: which one do you need?",
+      "lead": "Three common situations, and the service that fits each. Still not sure? The discovery call is also there to help you decide.",
+      "items": [
+        {
+          "question": "The same requests come in every day, worded a little differently each time.",
+          "answer": "An AI agent reads them, understands them and prepares the reply. Your team approves it.",
+          "slug": "agents-ia"
+        },
+        {
+          "question": "You retype identical information from one tool to another.",
+          "answer": "Automation connects your tools. Information moves on its own, following fixed rules.",
+          "slug": "automatisation"
+        },
+        {
+          "question": "Your operations live in shared spreadsheets and back-and-forth emails.",
+          "answer": "Custom software brings your data and your workflow together in one tool.",
+          "slug": "logiciels-sur-mesure"
+        }
+      ]
+    },
+    "complementsTitle": "Round it out",
+    "visuals": {
+      "agents-ia": {
+        "title": "Incoming requests",
+        "meta": "sorted just now",
+        "rows": [
+          {
+            "quote": "Where's my delivery?",
+            "tag": "Order status",
+            "status": "Reply ready"
+          },
+          {
+            "quote": "Can I move my appointment?",
+            "tag": "Scheduling",
+            "status": "Reply ready"
+          },
+          {
+            "quote": "Quote for 40 units, Company A",
+            "tag": "Sales",
+            "status": "Sent to your team"
+          },
+          {
+            "quote": "I was invoiced twice",
+            "tag": "Billing",
+            "status": "Needs approval"
+          }
+        ],
+        "draftLabel": "Drafted reply",
+        "draft": "Hi, we've voided the duplicate.",
+        "approve": "Approve and send",
+        "edit": "Edit",
+        "note": "Nothing goes out without your OK"
+      },
+      "logiciels-sur-mesure": {
+        "sources": [
+          "sales_v7_FINAL spreadsheet",
+          "Registration form",
+          "Team emails"
+        ],
+        "title": "Your operations",
+        "meta": "up to date · just now",
+        "kpis": [
+          {
+            "value": "128",
+            "label": "Open orders"
+          },
+          {
+            "value": "3",
+            "label": "Overdue"
+          },
+          {
+            "value": "17",
+            "label": "To handle today"
+          }
+        ],
+        "chartLabel": "This week's activity",
+        "days": [
+          "M",
+          "T",
+          "W",
+          "T",
+          "F"
+        ],
+        "foot": "One version, shared by the whole team"
+      },
+      "automatisation": {
+        "file": "Purchase order received.pdf",
+        "title": "Recorded in your tools",
+        "fields": [
+          [
+            "Client",
+            "Company A"
+          ],
+          [
+            "Reference",
+            "PO-0415"
+          ],
+          [
+            "Amount",
+            "2,015.00"
+          ],
+          [
+            "Due",
+            "Net 30"
+          ]
+        ],
+        "status": "Entered automatically",
+        "foot": "Zero retyping"
+      },
+      "sites-web": {
+        "url": "your-company.com",
+        "langs": [
+          "EN",
+          "FR"
+        ],
+        "headlines": [
+          "Your expertise, clearly explained.",
+          "Votre savoir-faire, enfin clair."
+        ],
+        "ctas": [
+          "Let's talk about your project",
+          "Parlons de votre projet"
+        ],
+        "toastTitle": "New inquiry",
+        "toastMeta": "from the French version",
+        "badge": "Fast on mobile"
+      },
+      "suivi": {
+        "title": "Your tool's health",
+        "status": "Everything's running",
+        "uptimeLabel": "Last 30 days",
+        "log": [
+          [
+            "Today",
+            "Backup verified"
+          ],
+          [
+            "Tuesday",
+            "Security update applied"
+          ],
+          [
+            "Monday",
+            "Small fix shipped"
+          ],
+          [
+            "1st of the month",
+            "Progress report sent"
+          ]
+        ],
+        "foot": "You didn't have to lift a finger"
+      }
+    }
+  },
+  "work": {
+    "indexTitle": "Our work: custom AI agents and software in action.",
+    "indexLead": "One delivered project, and two demos of what our tools actually do. You can try each demo live on your discovery call.",
+    "demoCta": "Try it live",
+    "items": {
+      "plateforme-evenement": {
+        "kind": "Delivered project · Nonprofit",
+        "title": "A whole gathering, without a single spreadsheet",
+        "summary": "Registrations, dorms, badges and emails, brought together in one tool for a nonprofit.",
+        "context": {
+          "title": "The context",
+          "text": "A nonprofit holds a gathering every year. Each edition means handling registrations, dorm accommodation, badges and emails to participants."
+        },
+        "challenge": {
+          "title": "The challenge",
+          "points": [
+            "Collect registrations and keep a reliable participant list right up to the last day.",
+            "Assign dorm beds with no clashes and no duplicates.",
+            "Produce a badge for every participant.",
+            "Tell everyone about their registration and accommodation, without sending emails by hand."
+          ]
+        },
+        "solution": {
+          "title": "What we built",
+          "points": [
+            "An online registration form feeding a single participant database.",
+            "Dorm assignments, managed directly in the tool.",
+            "Badges generated automatically from registrations.",
+            "Emails sent to participants straight from the tool."
+          ]
+        },
+        "result": {
+          "title": "The outcome",
+          "points": [
+            "Registrations, dorms, badges and emails, all managed from one place.",
+            "A single, up-to-date participant list shared by the organizing team.",
+            "Badges and emails produced from registrations, with no manual data entry."
+          ]
+        },
+        "facts": [
+          {
+            "label": "Client",
+            "value": "Nonprofit (anonymized)"
+          },
+          {
+            "label": "Project type",
+            "value": "Custom software"
+          },
+          {
+            "label": "Scope",
+            "value": "Registrations, dorms, badges, emails"
+          }
+        ],
+        "cta": {
+          "title": "Is your operation still running on spreadsheets?",
+          "text": "Tell us how your team gets organized today. Together, we'll see what a tool like this would change.",
+          "button": "Talk about your operation"
+        },
+        "metaDescription": "A custom platform bringing registrations, dorms, badges and emails for a nonprofit's annual gathering into one tool. Let's talk about yours on a free call."
+      },
+      "agent-support": {
+        "kind": "Demo",
+        "title": "An agent that handles customer support",
+        "summary": "A demo built on a fictional online store. The agent finds the order, drafts the reply and sends it to your team for approval before it goes out.",
+        "steps": [
+          "A customer writes: \"I still haven't received my order.\"",
+          "The agent identifies the customer and finds their order.",
+          "It checks the delivery status.",
+          "It drafts an accurate reply, with the tracking link.",
+          "Someone on your team reads it, edits if needed, and approves it."
+        ],
+        "cta": {
+          "title": "What about your own requests?",
+          "text": "On the call, we run the demo in front of you and look at which of your support requests an agent could take on.",
+          "button": "Book a live demo"
+        },
+        "metaDescription": "Demo with sample data: an AI support agent finds the order, drafts the reply and waits for your approval. Try it live on a free discovery call."
+      },
+      "factures": {
+        "kind": "Demo",
+        "title": "Invoices entered without retyping",
+        "summary": "A demo built on sample invoices. PDFs received by email become clean entries in your accounting software.",
+        "steps": [
+          "An invoice arrives as a PDF in a dedicated inbox.",
+          "The document is read: supplier, date, number, amounts, tax.",
+          "An entry is created in the accounting software, with the invoice attached.",
+          "If something is missing or doesn't match, the invoice is flagged \"To review\" for a person to check."
+        ],
+        "cta": {
+          "title": "How many invoices do you key in each month?",
+          "text": "On the call, we run the demo in front of you and look at how it would connect to your accounting software.",
+          "button": "Book a live demo"
+        },
+        "metaDescription": "Demo with sample data: PDF invoices received by email become accounting entries with no retyping. Try it live on a free discovery call with us."
+      }
+    },
+    "visuals": {
+      "event": {
+        "title": "Attendees",
+        "rows": [
+          [
+            "Attendee 1",
+            "Bldg B · 12",
+            "Sent"
+          ],
+          [
+            "Attendee 2",
+            "Bldg A · 4",
+            "Sent"
+          ],
+          [
+            "Attendee 3",
+            "Bldg B · 7",
+            "To review"
+          ],
+          [
+            "Attendee 4",
+            "Bldg C · 2",
+            "Sent"
+          ]
+        ]
+      },
+      "support": {
+        "title": "Support · ticket #4821",
+        "time": "12s ago",
+        "message": "“I still haven't received my order.”",
+        "done": [
+          "Order found · parcel delayed",
+          "Reply drafted with tracking link"
+        ],
+        "pending": "Waiting for approval"
+      },
+      "invoices": {
+        "title": "Incoming invoices",
+        "time": "today",
+        "rows": [
+          [
+            "Invoice_0412.pdf",
+            "1,240.00",
+            "Entered"
+          ],
+          [
+            "Invoice_0413.pdf",
+            "386.50",
+            "Entered"
+          ],
+          [
+            "Invoice_0414.pdf",
+            "2,015.00",
+            "Entered"
+          ],
+          [
+            "Invoice_0415.pdf",
+            "—",
+            "To review"
+          ]
+        ]
+      }
+    },
+    "relatedOffer": "Related service"
+  },
+  "contact": {
+    "title": "Let's talk about your lost hours.",
+    "lead": "Book a free 30-minute discovery call, with no commitment. Tell us in a few lines what's eating your team's time, and we'll prepare the call around your message.",
+    "expect": {
+      "title": "What happens next",
+      "points": [
+        "We read your message and get back to you to set a time.",
+        "Over a 30-minute video call, we go through the tasks that come back every week for your team.",
+        "You leave with concrete next steps, even if we don't end up working together.",
+        "If a project makes sense, you get a written proposal: scope, fixed price and delivery date, before any commitment."
+      ]
+    },
+    "form": {
+      "name": "Your name",
+      "email": "Work email",
+      "company": "Company",
+      "message": "What's eating your team's time",
+      "messagePlaceholder": "For example: we retype every order from our web form into a spreadsheet, then into invoicing.",
+      "submit": "Request my discovery call",
+      "sending": "Sending…",
+      "success": "Thank you. Your message has arrived. We'll be in touch to schedule the call.",
+      "error": "Your message didn't go through. Please check your connection and try again in a moment.",
+      "required": "This field is required.",
+      "invalidEmail": "This email address doesn't look valid.",
+      "offer": "Service you're interested in",
+      "offerUnsure": "Not sure yet",
+      "country": "Country and time zone",
+      "language": "Language for the call",
+      "optional": "optional",
+      "privacy": "We only use your information to reply to your inquiry. See our <link>privacy policy</link>."
+    },
+    "alternative": "Prefer email? Write to us at <mail>{email}</mail>.",
+    "booking": {
+      "title": "Rather pick a time yourself?",
+      "text": "Book a 30-minute call straight from our calendar.",
+      "button": "Pick a time"
+    }
+  },
+  "footer": {
+    "tagline": "Independent studio for custom AI agents and software. Fully remote, in English and French.",
+    "rights": "All rights reserved.",
+    "legal": "Legal notice",
+    "privacy": "Privacy",
+    "offersTitle": "Services",
+    "resourcesTitle": "Resources",
+    "studioTitle": "The studio"
+  },
+  "notFound": {
+    "title": "This page doesn't exist.",
+    "text": "The link may be out of date, or the address mistyped. The rest of the site is right where you left it.",
+    "back": "Back to home"
+  },
+  "legal": {
+    "noticeTitle": "Legal notice",
+    "notice": [
+      {
+        "title": "Publisher",
+        "text": "The DoopDrex website is published by [À COMPLÉTER : company or trading name], [À COMPLÉTER : legal form], with its registered office at [À COMPLÉTER : address]. Registration number: [À COMPLÉTER : registration number]. Contact: [À COMPLÉTER : contact email address]."
+      },
+      {
+        "title": "Publication director",
+        "text": "[À COMPLÉTER : publication director's name]."
+      },
+      {
+        "title": "Hosting",
+        "text": "The site is hosted by [À COMPLÉTER : hosting provider's name], [À COMPLÉTER : hosting provider's address]."
+      },
+      {
+        "title": "Intellectual property",
+        "text": "Unless otherwise stated, the text, images, logos and graphics on this site belong to DoopDrex. Any full or partial reproduction without prior written permission is prohibited."
+      }
+    ],
+    "privacyTitle": "Privacy policy",
+    "privacy": [
+      {
+        "title": "Data controller",
+        "text": "Data collected on this site is processed by [À COMPLÉTER : company or trading name], the site's publisher. Contact: [À COMPLÉTER : contact email address]."
+      },
+      {
+        "title": "What we collect",
+        "text": "We only collect what you enter in the contact form: your name, email address, company name, message, the service you're interested in, your country and time zone, and your preferred language for the call. Some of these fields are optional."
+      },
+      {
+        "title": "How we use it",
+        "text": "We use this information only to reply to your inquiry and set up the discovery call. It is never sold, rented or used for advertising."
+      },
+      {
+        "title": "Legal basis",
+        "text": "Processing is based on your request: it's needed to respond to you before any potential contract."
+      },
+      {
+        "title": "Who receives it",
+        "text": "The form contents are sent to us by email through an email delivery provider: [À COMPLÉTER : provider name and country of processing]. They are not shared with any other third party."
+      },
+      {
+        "title": "How long we keep it",
+        "text": "Messages received through the form are kept for [À COMPLÉTER : retention period for inquiries that don't lead to a project]. If a project goes ahead, our exchanges are kept for [À COMPLÉTER : retention period for clients]."
+      },
+      {
+        "title": "Cookies and local storage",
+        "text": "This site uses no analytics and no advertising cookies. It sets a single technical cookie that remembers your language. Your light or dark theme choice is stored locally in your browser and never sent to us."
+      },
+      {
+        "title": "Your rights",
+        "text": "You can ask to access, correct or delete your data, restrict its processing or receive a copy of it, and you can object to its processing. Email us at [À COMPLÉTER : contact email address]. You can also file a complaint with [À COMPLÉTER : competent data protection authority]."
+      }
+    ],
+    "updated": "Last updated: {date}"
+  },
+  "llms": {
+    "summary": "DoopDrex is an independent studio that builds custom AI agents and custom software for English- and French-speaking small and mid-sized businesses, startups and organizations, fully remote. Every project starts with a free 30-minute discovery call.",
+    "facts": [
+      "Services: custom AI agents, custom software, automation, bilingual websites, monthly Care Plan.",
+      "Anything that commits the client goes through human approval first.",
+      "Clients receive the code, access and data for everything delivered.",
+      "Fixed price in writing before any commitment; no public rates.",
+      "A working version to test every week during the project.",
+      "Client data is never used to train public models.",
+      "Fully remote, in English or French."
+    ]
+  },
+  "about": {
+    "title": "DoopDrex, an independent studio for custom AI agents and software",
+    "lead": "A studio that builds the tools small and mid-sized businesses, startups and organizations use to hand repetitive work to software. Fully remote, in English or French.",
+    "definition": {
+      "question": "What is DoopDrex?",
+      "answer": "DoopDrex is an independent studio that builds custom AI agents and custom software for English- and French-speaking small and mid-sized businesses, startups and organizations. The studio also connects existing tools through automation, builds bilingual websites and offers a monthly Care Plan. Every project starts with a free discovery call, followed by a fixed price in writing. The work is fully remote, in English or French, with a version to test every week."
+    },
+    "facts": [
+      {
+        "label": "Languages",
+        "value": "English, French"
+      },
+      {
+        "label": "How we work",
+        "value": "Fully remote"
+      },
+      {
+        "label": "Clients",
+        "value": "SMBs, startups, organizations"
+      },
+      {
+        "label": "Your contact",
+        "value": "The person building your tool"
+      }
+    ],
+    "story": {
+      "title": "Why does DoopDrex exist?",
+      "paragraphs": [
+        "DoopDrex exists because too many teams spend their weeks retyping, sorting and chasing follow-ups. That work never shows up in a budget, but it costs hours, leads and energy from people who were hired to do something else.",
+        "General-purpose tools promise to fix it, but they often force you to change the way you work. DoopDrex takes the opposite approach: start from how your team really works, then build the exact tool it's missing.",
+        "The studio is independent by choice. You talk to the person building your tool, from the first call to launch, with no one in between."
+      ]
+    },
+    "principles": {
+      "title": "How DoopDrex works",
+      "items": [
+        {
+          "title": "A fixed price, in writing, before we start",
+          "text": "Scope, price and delivery date are written down before you commit. Any change in scope is flagged first, with its impact."
+        },
+        {
+          "title": "A version to test every week",
+          "text": "You watch the tool take shape and test it on real cases. Anything off gets fixed early, not at delivery."
+        },
+        {
+          "title": "People keep the decisions",
+          "text": "Anything that commits your business goes through a person first. The tools prepare; your team decides."
+        },
+        {
+          "title": "You own all of it",
+          "text": "Code, access and data are yours. Your data is never used to train public models."
+        }
+      ]
+    },
+    "faq": {
+      "title": "Questions about the studio",
+      "items": [
+        {
+          "q": "Where are you based?",
+          "a": "DoopDrex works fully remotely, with English- and French-speaking clients. Calls happen over video and project follow-up in writing, at times that suit your time zone."
+        },
+        {
+          "q": "Which countries do you work with?",
+          "a": "DoopDrex works with companies in any country, as long as we can work together in English or French. The contract mirrors the written proposal: scope, fixed price, payment stages and ownership of what we deliver."
+        },
+        {
+          "q": "Who builds the tools?",
+          "a": "DoopDrex tools are built by the person you deal with, from the first call to launch. There's no one in between you and the work."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Let's talk about what's eating your team's time.",
+      "text": "A free, no-commitment 30-minute call to find what could be handed to software in your business.",
+      "button": "Book a discovery call"
+    }
+  },
+  "guides": {
+    "indexTitle": "Practical guides to AI agents and business automation",
+    "indexLead": "Clear answers to the questions business leaders ask before handing a task to an AI agent, an automation or custom software.",
+    "common": {
+      "updated": "Updated {date}",
+      "byline": "By DoopDrex",
+      "takeawaysTitle": "Key takeaways",
+      "relatedTitle": "Related service",
+      "moreTitle": "Further reading",
+      "faqTitle": "Frequently asked questions",
+      "readMore": "Read the guide",
+      "relatedGuidesTitle": "Further reading"
+    },
+    "items": {
+      "agent-ia-ou-automatisation": {
+        "meta": {
+          "title": "AI agent vs automation: which do you need?",
+          "description": "AI agent or automation? Definitions, key differences, costs and examples to help you pick the right option for the task you want to hand off."
+        },
+        "title": "AI agent vs automation: which one is right for your business?",
+        "answer": "Automation fits tasks that always follow the same rules, such as copying an invoice into accounting software. An AI agent fits requests that vary and need to be read before they're handled, such as customer messages. The two often work together in the same process, each doing the part it's suited for.",
+        "takeaways": [
+          "Automation applies fixed rules: when this happens, do that.",
+          "An AI agent reads a request, interprets it and prepares a reply or an action.",
+          "Automation usually costs less to run than an AI agent.",
+          "An AI agent should send anything binding to a person for approval.",
+          "The right starting point is the task, not the technology."
+        ],
+        "sections": [
+          {
+            "title": "What is automation?",
+            "answer": "Automation is a chain of fixed rules that moves information from one tool to another without human intervention.",
+            "paragraphs": [
+              "A form submission creates a CRM record. An invoice that arrives by email becomes an entry in the accounting software. A report is compiled every Monday and sent to the team. In each case, the trigger is clear, the steps are known in advance and the expected result never varies.",
+              "That's its strength: automation is predictable, fast and cheap to run. It's also its limit: as soon as a case falls outside the rules, it stops or gets it wrong. That's why a good automation alerts a person when data is missing or doesn't match."
+            ]
+          },
+          {
+            "title": "What is an AI agent?",
+            "answer": "An AI agent is software that reads a freely worded request, understands what the person wants and prepares a reply or an action using the company's tools.",
+            "paragraphs": [
+              "Where automation expects a precise format, an AI agent handles variety. One customer writes \"my order never arrived,\" another \"still nothing since Monday.\" The agent understands both are the same request, finds the order and drafts a fitting reply.",
+              "That flexibility comes with a trade-off: an agent can make mistakes, just like a person. A well-designed custom AI agent therefore follows written rules, knows when to hold back and sends anything binding to a person for approval before it goes out."
+            ]
+          },
+          {
+            "title": "How do you know which one fits a task?",
+            "answer": "To choose, ask whether the task requires reading and interpreting, or simply moving information according to known rules.",
+            "paragraphs": [
+              "If you can describe the task with sentences like \"when X happens, do Y,\" automation is enough. If the task starts with \"read the message and work out what the person wants,\" an AI agent is the better fit. A few common examples:"
+            ],
+            "list": [
+              "Copying a form submission into the CRM: automation.",
+              "Entering invoices in a known format: automation.",
+              "Answering customer questions about their orders: AI agent.",
+              "Qualifying freely worded inquiries from prospects: AI agent.",
+              "Sorting emails by content: AI agent, often followed by an automation."
+            ]
+          },
+          {
+            "title": "Can you combine an AI agent and automation?",
+            "answer": "Yes, an AI agent and automation often work together in the same process, each handling the part it's best at.",
+            "paragraphs": [
+              "For example, an AI agent reads incoming inquiries, spots the serious prospects and prepares a summary. An automation then creates the record in the CRM, alerts the right salesperson and schedules a follow-up. The agent handles what varies; the automation handles what doesn't.",
+              "This combination keeps usage costs under control, since the agent only steps in where reading is genuinely needed. It also makes the process easier to follow: every step has a clear role and a record you can check."
+            ]
+          },
+          {
+            "title": "What does each option cost?",
+            "answer": "Automation usually costs less to run than an AI agent, because it doesn't consume processing on every request.",
+            "paragraphs": [
+              "In both cases, the build cost depends on the number of tools to connect, the number of rules and the edge cases. An AI agent adds a usage cost tied to request volume, which should be estimated before you commit.",
+              "At DoopDrex, both costs are listed separately in the written proposal, with a fixed project price set after the discovery call. You know what the build costs, and what usage will cost each month."
+            ]
+          }
+        ],
+        "table": {
+          "title": "AI agent and automation, side by side",
+          "columns": [
+            "AI agent",
+            "Automation"
+          ],
+          "rows": [
+            {
+              "criterion": "Type of task",
+              "values": [
+                "Varied requests to interpret",
+                "Fixed rules, known format"
+              ]
+            },
+            {
+              "criterion": "Example",
+              "values": [
+                "Reply to a customer about their order",
+                "Invoice copied into accounting software"
+              ]
+            },
+            {
+              "criterion": "Predictability",
+              "values": [
+                "High, with human approval",
+                "Very high"
+              ]
+            },
+            {
+              "criterion": "Usage cost",
+              "values": [
+                "Tied to request volume",
+                "Usually low"
+              ]
+            },
+            {
+              "criterion": "When a case is unusual",
+              "values": [
+                "The case goes to a person",
+                "A person gets an alert"
+              ]
+            }
+          ]
+        },
+        "faq": [
+          {
+            "q": "Can an AI agent replace all our automations?",
+            "a": "An AI agent shouldn't replace an automation that works. For a task with fixed rules, automation is more predictable and cheaper to run. An AI agent adds value where reading and interpretation are needed, and that's where it belongs."
+          },
+          {
+            "q": "Do we need new tools to use automation or an AI agent?",
+            "a": "Neither automation nor an AI agent requires new tools. Both plug into the software you already use, such as your email, CRM or accounting software. DoopDrex checks during scoping that each tool can be connected, before any proposal."
+          },
+          {
+            "q": "Where should we start?",
+            "a": "The best starting point is the repetitive task that costs your team the most time each week. If it follows fixed rules, automate it first. If it involves reading messages, an AI agent is the better fit. The discovery call is there to sort this out with you."
+          },
+          {
+            "q": "Can automation handle exceptions?",
+            "a": "Automation handles the exceptions written into its rules well, but not the ones nobody anticipated. For those, the best practice is an alert that notifies a person, rather than processing blindly. If exceptions are frequent and varied, that's a sign an AI agent would be a better fit."
+          }
+        ],
+        "cta": {
+          "title": "Agent or automation: let's decide on your real tasks.",
+          "text": "Bring a list of what your team does on repeat. In half an hour, we'll tell you what calls for automation, what calls for an agent, and what needs neither.",
+          "button": "Sort it out with us"
+        }
+      },
+      "combien-de-temps-agent-ia": {
+        "meta": {
+          "title": "How long does it take to build an AI agent?",
+          "description": "The steps to build an AI agent, what speeds up or slows down the project, and how a realistic delivery date gets set once scoping is complete."
+        },
+        "title": "How long does it take to build an AI agent?",
+        "answer": "How long it takes to build an AI agent depends mainly on three factors: the number of tools to connect, how complex the business rules are and how many real examples are available. A well-scoped project follows four steps: scoping, connection, testing on real cases and launch. The delivery date is set after scoping.",
+        "takeaways": [
+          "The timeline depends on the tools to connect, the rules and the examples available.",
+          "Scoping defines the task, the rules and the success metric.",
+          "A working version every week lets you fix things early.",
+          "Testing on real cases is the step you shouldn't cut short.",
+          "At DoopDrex, the delivery date is written into the proposal."
+        ],
+        "sections": [
+          {
+            "title": "What are the steps to build an AI agent?",
+            "answer": "Building an AI agent takes four steps: scoping, connecting it to your tools, testing it on real cases and launching it.",
+            "paragraphs": [
+              "Each step has its own duration, and together they make up the total timeline. At DoopDrex, the client's team tests a working version every week during connection and testing, which avoids surprises at delivery."
+            ],
+            "list": [
+              "Scoping: choose the task, write the rules, set the success metric.",
+              "Connection: connect the agent to the tools and data it needs.",
+              "Testing: have the agent work through real cases from your history, then measure and adjust.",
+              "Launch: go live with human approval in place, and train the team."
+            ]
+          },
+          {
+            "title": "What slows down an AI agent project?",
+            "answer": "An AI agent project slows down mainly when tools are hard to connect, rules are unclear or real examples are missing.",
+            "paragraphs": [
+              "A tool that doesn't allow data exchange means finding another route, such as reading emails or exporting files. Rules nobody has ever written down take time to clarify with the team.",
+              "A lack of real examples is a major obstacle. Without a history of requests and replies, the agent can't be properly tested before launch. The most common factors:"
+            ],
+            "list": [
+              "Several tools to connect, or a closed tool.",
+              "Unwritten business rules that only one person knows.",
+              "Several languages to cover.",
+              "Few real examples of requests and replies.",
+              "An internal approval process with many stakeholders."
+            ]
+          },
+          {
+            "title": "What helps a project move faster?",
+            "answer": "An AI agent project moves faster when the task is specific, the examples are ready and someone is available to review the agent's replies.",
+            "paragraphs": [
+              "Starting with one well-defined task, rather than an agent that does everything, shortens both scoping and testing. Preparing a set of real requests and your team's replies in advance avoids back-and-forth.",
+              "Having a reviewer available matters as much as the technical work. That person judges whether the agent's replies are good, and every week of delayed feedback pushes back the launch.",
+              "A clear decision-maker helps too: when one person can sign off on the rules and the replies, the project doesn't stall waiting for consensus."
+            ]
+          },
+          {
+            "title": "Why is testing on real cases essential?",
+            "answer": "Testing on real cases shows how the AI agent handles your company's actual requests, before any customer sees its work.",
+            "paragraphs": [
+              "An agent that does well on made-up examples can stumble on a real message, with its typos, implied meaning and edge cases. Testing measures the metric agreed during scoping, such as the share of replies approved without edits.",
+              "Cutting this step short saves time on paper, and often costs more time after launch. It's the step that gives your team the confidence to rely on the agent day to day."
+            ]
+          },
+          {
+            "title": "How does DoopDrex set the delivery date?",
+            "answer": "DoopDrex sets an AI agent's delivery date after scoping, and writes it into the proposal along with the scope and a fixed price.",
+            "paragraphs": [
+              "The date depends on what scoping uncovered: tools, rules, languages, available examples. If a change in scope affects it along the way, you're told first, with the impact on timeline and price.",
+              "Throughout the project, a working version every week shows you where the agent stands. You don't wait until the end to see the result."
+            ]
+          }
+        ],
+        "faq": [
+          {
+            "q": "Can we see the agent take shape before the project ends?",
+            "a": "Yes, a DoopDrex AI agent can be tested every week while it's being built. Payment follows stages tied to deliveries you've seen working: after the deposit, you pay as the agent progresses. The demos shown during the discovery call also give you a concrete idea of the result."
+          },
+          {
+            "q": "What does our team need to provide during the project?",
+            "a": "Your team provides three things: real examples of requests and replies, access to the tools involved, and one person to review the agent's replies during testing. At launch, the people who will approve replies are trained."
+          },
+          {
+            "q": "Does the timeline change if the agent needs several languages?",
+            "a": "Yes, each additional language lengthens an AI agent project, because it has to be tested on real cases before launch. An agent working in English and French needs examples in both languages. The number of languages is set during scoping."
+          },
+          {
+            "q": "Can we start small and expand later?",
+            "a": "Yes, starting with a single task and expanding the AI agent later is often the best approach. The first task validates the rules, the access and your team's confidence. Later tasks build on that foundation and get their own written proposal at a fixed price."
+          }
+        ],
+        "cta": {
+          "title": "When could your agent be up and running?",
+          "text": "Tell us about the task and your tools. After scoping, you get a delivery date in writing, along with a fixed price.",
+          "button": "Get a date for your project"
+        }
+      },
+      "agent-ia-vs-chatbot": {
+        "meta": {
+          "title": "AI agent vs chatbot: what's the difference?",
+          "description": "Custom AI agent or chatbot? Their roles, access to your tools, rules and human approval compared, and when an off-the-shelf chatbot is enough."
+        },
+        "title": "AI agent vs chatbot: what's the difference for a business?",
+        "answer": "A chatbot answers questions in a chat window, using whatever information it's been given. A custom AI agent goes further: it checks the company's tools, follows its rules and prepares a reply or an action that the team approves before it goes out. A chatbot holds a conversation; an agent gets the request handled.",
+        "takeaways": [
+          "A chatbot converses; a custom AI agent handles a task from start to finish.",
+          "The agent checks your tools: orders, case files, CRM.",
+          "The agent follows written rules and knows when to hold back.",
+          "Human approval keeps people in control of anything binding.",
+          "Sometimes an off-the-shelf chatbot is enough, and then it's the right choice."
+        ],
+        "sections": [
+          {
+            "title": "What is a chatbot?",
+            "answer": "A chatbot is a program that replies to a user's messages in a chat window, usually on a website or a messaging app.",
+            "paragraphs": [
+              "Early chatbots followed predefined question trees. Recent chatbots use AI and phrase their answers more naturally, drawing on a knowledge base: help pages, terms of sale, frequently asked questions.",
+              "Their role usually ends with the conversation. A general-purpose chatbot can't see a specific customer's order or an open case, and it doesn't trigger actions in your tools."
+            ]
+          },
+          {
+            "title": "What is a custom AI agent?",
+            "answer": "A custom AI agent is software that handles one specific business task by reading the request, checking the company's tools and preparing a reply or an action.",
+            "paragraphs": [
+              "Faced with \"I never got my order,\" a custom AI agent identifies the customer, finds the order, checks the delivery status and drafts a reply with the tracking link. It doesn't just say where the information is: it goes and gets it.",
+              "It follows rules written with the company: what it handles alone, what it sends for approval and what it hands to a person. And it keeps a record of every action in a log you can check."
+            ]
+          },
+          {
+            "title": "What are the practical differences?",
+            "answer": "The differences between a chatbot and a custom AI agent come down to access to your tools, the rules applied, human approval and the result produced.",
+            "paragraphs": [
+              "A chatbot produces an answer in a conversation. An agent produces work: a prepared and checked reply, a completed record, a sorted case. The table below sums up the main differences."
+            ]
+          },
+          {
+            "title": "When is an off-the-shelf chatbot enough?",
+            "answer": "An off-the-shelf chatbot is enough when questions are general and the answers already live in your help pages.",
+            "paragraphs": [
+              "Opening hours, standard delivery times, return policies: for questions like these, a ready-made tool is quick to set up and inexpensive to start. Building a custom agent for that would be a mistake, and DoopDrex will tell you if that's your situation.",
+              "A good test: if most incoming questions can be answered by pointing to an existing page, start with a chatbot. If they require looking something up in your tools, think agent."
+            ]
+          },
+          {
+            "title": "When do you need a custom AI agent?",
+            "answer": "A custom AI agent becomes necessary when the answer depends on information specific to each customer or case, stored in your tools.",
+            "paragraphs": [
+              "Order status, case progress, a prospect's history, the contents of a document you received: as soon as information has to be looked up in your systems, a general-purpose chatbot falls short.",
+              "The same goes for situations where a mistake would be costly. A custom agent sends its replies to your team before they go out, which a public chatbot answering live generally doesn't do."
+            ]
+          }
+        ],
+        "table": {
+          "title": "Custom AI agent and chatbot, side by side",
+          "columns": [
+            "Custom AI agent",
+            "Chatbot"
+          ],
+          "rows": [
+            {
+              "criterion": "Role",
+              "values": [
+                "Handle a task from start to finish",
+                "Converse with the user"
+              ]
+            },
+            {
+              "criterion": "Access to your tools",
+              "values": [
+                "Yes: orders, case files, CRM",
+                "Usually limited"
+              ]
+            },
+            {
+              "criterion": "Rules applied",
+              "values": [
+                "Yours, written during scoping",
+                "Vendor settings"
+              ]
+            },
+            {
+              "criterion": "Human approval",
+              "values": [
+                "Yes, for anything binding",
+                "Rare, replies go out live"
+              ]
+            },
+            {
+              "criterion": "Record of actions",
+              "values": [
+                "A log of every action",
+                "Conversation history"
+              ]
+            },
+            {
+              "criterion": "Setup",
+              "values": [
+                "Scoping, connection, testing",
+                "Fast, if it fits your needs"
+              ]
+            }
+          ]
+        },
+        "faq": [
+          {
+            "q": "Can an AI agent also reply live, like a chatbot?",
+            "a": "An AI agent can reply live to low-risk requests, if your company decides so during scoping. Anything that commits your business still goes through human approval. Where that line sits is written into the agent's rules and can evolve with experience."
+          },
+          {
+            "q": "Can we turn our current chatbot into an AI agent?",
+            "a": "An existing chatbot can sometimes act as the front door for a custom AI agent, which takes over the requests that need your tools. Whether that works depends on the tool you have. DoopDrex looks into it during scoping, before any proposal."
+          },
+          {
+            "q": "Does an AI agent use our data for training?",
+            "a": "No, a DoopDrex AI agent never uses your data to train public models. Your data is used only to run your agent. Where and how it's processed is decided during scoping and written into the scoping document."
+          },
+          {
+            "q": "Can an AI agent take requests from our website chat?",
+            "a": "A custom AI agent can take requests from your website chat, just as it can from email or a help desk. The difference is what it does next: it checks your tools and prepares a verified reply. Replies that commit your business go through your team."
+          }
+        ],
+        "cta": {
+          "title": "Chatbot or agent: let's look at what your customers ask.",
+          "text": "On the discovery call, we run our support agent demo and look at which of your customers' requests justify an agent.",
+          "button": "Book a live demo"
+        }
+      },
+      "prix-agent-ia": {
+        "meta": {
+          "title": "AI agent cost: what drives the price?",
+          "description": "What drives the cost of a custom AI agent: tools, rules, volume, languages and usage costs, and why a fixed price in writing protects your budget."
+        },
+        "title": "What drives the cost of an AI agent?",
+        "answer": "The cost of a custom AI agent depends on four main factors: the number of tools to connect, how complex the business rules are, the volume of requests and the number of languages. On top of that comes a monthly usage cost tied to volume. At DoopDrex, the project price is fixed and in writing before you commit.",
+        "takeaways": [
+          "An AI agent's cost depends on the task, not the technology.",
+          "Tools, rules, volume and languages are the four main factors.",
+          "A monthly usage cost comes on top of the build price.",
+          "A fixed price in writing protects you from overruns.",
+          "Starting with one specific task limits both cost and risk."
+        ],
+        "sections": [
+          {
+            "title": "Why is there no standard price for an AI agent?",
+            "answer": "There's no standard price for an AI agent because each one is built for a specific company's task, tools and rules.",
+            "paragraphs": [
+              "An agent that answers delivery questions for a single online store has little in common with one that qualifies prospects in three languages and updates a CRM. A published rate would be either too high for the first or misleading for the second.",
+              "That's why DoopDrex doesn't publish prices. The price is set after the discovery call, once the task is understood, then written into a proposal before you commit.",
+              "The discovery call is free and comes with no obligation, so getting a real price costs you only half an hour."
+            ]
+          },
+          {
+            "title": "What factors affect the cost of an AI agent?",
+            "answer": "The cost of an AI agent varies with the number of tools to connect, the complexity of the rules, request volume, the number of languages and the level of approval required.",
+            "paragraphs": [
+              "None of these factors depends on trendy technology. They all describe the task to be done, which is why good scoping is the best way to get a fair price."
+            ],
+            "list": [
+              "Tools: each tool to connect, such as email, a CRM or an order database, takes integration work.",
+              "Rules: the more edge cases there are, the longer scoping and testing take.",
+              "Volume: it mostly affects the monthly usage cost.",
+              "Languages: each language has to be tested on real cases.",
+              "Approval: an approval workspace built for your team takes more than a simple notification."
+            ]
+          },
+          {
+            "title": "What is an AI agent's usage cost?",
+            "answer": "An AI agent's usage cost is the recurring expense for the processing services it uses on each request, on top of the build price.",
+            "paragraphs": [
+              "This cost grows with request volume and the length of the text processed. It's usually billed monthly by the providers of those services.",
+              "It should be estimated before you commit. At DoopDrex, it's calculated during scoping from your volumes and listed in the written proposal, separate from the project price. The monthly Care Plan, which covers upkeep of the agent, is optional."
+            ]
+          },
+          {
+            "title": "How do you avoid budget surprises?",
+            "answer": "The best way to avoid budget surprises on an AI agent is a fixed price in writing, a precise scope and staged payments.",
+            "paragraphs": [
+              "An hourly quote puts the risk of overruns on the client. A fixed price forces the provider to scope the work properly before committing.",
+              "At DoopDrex, scope, price and date are written down before you commit. Any change in scope is flagged first, with its impact. After the deposit, each payment matches a delivery you've seen working."
+            ]
+          },
+          {
+            "title": "How do you know whether an AI agent will pay off?",
+            "answer": "An AI agent pays off when the time it frees up is worth more than its price and usage cost, over a period you consider reasonable.",
+            "paragraphs": [
+              "The math starts with one simple number: the hours your team spends each week on the target task. Multiply by the number of people involved and the weeks in a year, and you have a ballpark figure.",
+              "Then come the gains that are harder to put a number on: prospects who hear back sooner, know-how that no longer depends on one person, a hire you can put off. The success metric agreed during scoping lets you check the result."
+            ]
+          }
+        ],
+        "faq": [
+          {
+            "q": "Why doesn't DoopDrex publish prices?",
+            "a": "DoopDrex doesn't publish prices because each AI agent is built for a different task and set of tools, so a generic rate would be misleading. After the discovery call, you get a fixed price in writing, before any commitment. The call is free and comes with no obligation."
+          },
+          {
+            "q": "Can the price go up during the project?",
+            "a": "The price of a DoopDrex project doesn't change without your approval. If you ask for a change in scope, its impact on price and timeline is shared with you before any work begins. You then decide whether to include it."
+          },
+          {
+            "q": "How does payment work?",
+            "a": "Payment for a DoopDrex project comes in stages: a deposit to start, then payments tied to deliveries you've seen working. You test a new version every week, so you can follow exactly what you're paying for."
+          },
+          {
+            "q": "Can usage costs spiral if volume grows?",
+            "a": "An AI agent's usage cost grows with volume, but it stays predictable when it's estimated from your real volumes. The estimate is included in the written proposal. Keeping the agent for requests that genuinely need reading keeps that cost under control."
+          }
+        ],
+        "cta": {
+          "title": "What would your agent cost?",
+          "text": "Tell us about the task, your tools and your volumes. After the discovery call, you get a fixed price in writing, before any commitment.",
+          "button": "Request a fixed price"
+        }
+      }
+    }
+  },
+  "glossary": {
+    "title": "Glossary of AI agent and automation terms",
+    "lead": "The terms you'll come across when talking about AI agents, automation and custom software, explained in plain language.",
+    "offerLink": "See the service",
+    "terms": [
+      {
+        "id": "ai-agent",
+        "term": "AI agent",
+        "definition": "An AI agent is software that reads a request, understands what's being asked and prepares a reply or an action on its own.",
+        "text": "An AI agent relies on a language model to interpret free-form text. What sets it apart from conventional software is its ability to handle requests that don't follow a fixed format. In a business setting, it works within written rules and under human approval.",
+        "offer": "agents-ia"
+      },
+      {
+        "id": "custom-ai-agent",
+        "term": "Custom AI agent",
+        "definition": "A custom AI agent is an AI agent built for one specific business task, connected to the company's tools and bound by its rules.",
+        "text": "Unlike a general-purpose assistant, a custom AI agent checks the company's tools, such as its CRM or order database, and follows rules written during scoping. It sends anything binding to a person for approval and keeps a record of every action.",
+        "offer": "agents-ia"
+      },
+      {
+        "id": "human-approval",
+        "term": "Human approval",
+        "definition": "Human approval is the step where a person reviews and signs off on a tool's work before it takes effect, such as sending an email.",
+        "text": "It's also called human-in-the-loop. With a custom AI agent, it covers anything that commits the business: replies to customers, commercial commitments, significant changes. It limits the risk of errors and keeps decisions with the people responsible for them.",
+        "offer": "agents-ia"
+      },
+      {
+        "id": "chatbot",
+        "term": "Chatbot",
+        "definition": "A chatbot is a program that replies to a user's messages in a chat window, drawing on a base of information.",
+        "text": "A general-purpose chatbot holds conversations but rarely takes action in the company's tools. It suits general questions whose answers already live in help pages. For a request that depends on a specific case, a custom AI agent is a better fit.",
+        "offer": "agents-ia"
+      },
+      {
+        "id": "hallucination",
+        "term": "Hallucination",
+        "definition": "A hallucination is an answer made up by an AI model and stated with confidence, even though it's false or unfounded.",
+        "text": "Hallucinations come from how language models work: they produce the most likely text rather than verified facts. A custom AI agent limits them by relying on the company's own data, holding back when it isn't sure and sending its replies for human approval.",
+        "offer": "agents-ia"
+      },
+      {
+        "id": "lead-qualification",
+        "term": "Lead qualification",
+        "definition": "Lead qualification means assessing each incoming inquiry to decide whether it fits your offer and deserves priority follow-up.",
+        "text": "It comes down to a few questions: need, company size, timing, budget, decision-maker. An AI agent can read each inquiry, ask the missing questions, complete the CRM record and flag priority leads to the sales team.",
+        "offer": "agents-ia"
+      },
+      {
+        "id": "activity-log",
+        "term": "Activity log",
+        "definition": "An activity log is a searchable record of everything an AI agent or automation has done, drafted or passed on.",
+        "text": "It lets you check the tool's work, spot a mistake and adjust the rules. It also makes the tool understandable to your team, instead of turning it into a black box.",
+        "offer": "agents-ia"
+      },
+      {
+        "id": "back-office",
+        "term": "Back-office tasks",
+        "definition": "Back-office tasks are the administrative work that keeps a business running without direct customer contact: data entry, filing, checks, case follow-up.",
+        "text": "These tasks are often repetitive and spread across several people. They're well suited to automation when they follow fixed rules, and to an AI agent when they involve reading documents or emails.",
+        "offer": "automatisation"
+      },
+      {
+        "id": "business-process-automation",
+        "term": "Business process automation",
+        "definition": "Business process automation means having software carry out repetitive tasks that used to be done by hand, following fixed rules.",
+        "text": "It connects a company's tools so information entered once flows wherever it's needed. Examples include a form that creates a CRM record, or an invoice received by email that becomes an accounting entry.",
+        "offer": "automatisation"
+      },
+      {
+        "id": "integration",
+        "term": "Integration (connector)",
+        "definition": "An integration is a technical link that lets two software tools exchange data automatically.",
+        "text": "It's also called a connector. Most common software offers a way to exchange data. When it doesn't, there are often other routes, such as file exports or reading emails. A well-built integration alerts a person when it fails.",
+        "offer": "automatisation"
+      },
+      {
+        "id": "custom-software",
+        "term": "Custom software",
+        "definition": "Custom software is an application designed around the way one specific company works, rather than a standard product sold to everyone.",
+        "text": "It brings a team's data, workflow steps and approvals into a single tool. It makes sense when off-the-shelf software forces you to change how you work or stack subscriptions. At DoopDrex, the client receives the code, access and data.",
+        "offer": "logiciels-sur-mesure"
+      },
+      {
+        "id": "off-the-shelf-software",
+        "term": "Off-the-shelf software (SaaS)",
+        "definition": "Off-the-shelf software is a standard product, often sold as an online subscription, that many companies use with the same features.",
+        "text": "It's often called SaaS, short for software as a service. It's quick to set up and inexpensive to start. In return, the company adapts to the tool, depends on the vendor's choices and usually pays per user.",
+        "offer": "logiciels-sur-mesure"
+      },
+      {
+        "id": "internal-platform",
+        "term": "Internal platform",
+        "definition": "An internal platform is a tool reserved for a company's team that brings its data and processes together in one place.",
+        "text": "It often replaces shared spreadsheets, forms and email threads. Each person accesses it according to their role. When it's well designed, it becomes the single up-to-date source of information for the whole team.",
+        "offer": "logiciels-sur-mesure"
+      },
+      {
+        "id": "client-portal",
+        "term": "Client portal",
+        "definition": "A client portal is an online space where a company's clients upload documents, track their cases and find information without contacting support.",
+        "text": "It cuts down on \"where does my case stand?\" requests. It's often built as an extension of an internal platform, with access rights specific to each client.",
+        "offer": "logiciels-sur-mesure"
+      },
+      {
+        "id": "bilingual-website",
+        "term": "Bilingual website",
+        "definition": "A bilingual website is a site available in two languages, with each version written for its audience rather than translated word for word.",
+        "text": "A well-made bilingual website adapts the message, examples and tone to each audience. For search engines, each language has its own URLs and titles, linked to each other.",
+        "offer": "sites-web"
+      },
+      {
+        "id": "corrective-evolutive-maintenance",
+        "term": "Corrective and evolutive maintenance",
+        "definition": "Corrective maintenance fixes what has stopped working; evolutive maintenance adds or changes features to keep up with your needs.",
+        "text": "On top of both comes routine upkeep: updates and backups. A monthly maintenance plan often covers all three, with a limit on changes agreed in writing.",
+        "offer": "suivi"
+      },
+      {
+        "id": "scoping",
+        "term": "Scoping",
+        "definition": "Scoping is the start of a project, when the scope, rules, price, delivery date and success metric are defined in writing.",
+        "text": "Good scoping prevents most misunderstandings. At DoopDrex, it results in a scoping document and a written fixed-price proposal, before you commit. It also spells out what the client provides: examples, access and a point person.",
+        "offer": null
+      },
+      {
+        "id": "success-metric",
+        "term": "Success metric",
+        "definition": "A success metric is the measure, chosen before the project starts, that will show whether the delivered tool is doing its job.",
+        "text": "For an AI agent, it might be the share of replies approved without edits. For an automation, the number of manual entries eliminated. For a website, the number of inquiries. Set during scoping, it keeps results from being judged on gut feeling.",
+        "offer": null
+      },
+      {
+        "id": "proof-of-concept",
+        "term": "Proof of concept",
+        "definition": "A proof of concept is a limited first version that checks whether an idea works before investing in a full project.",
+        "text": "It answers one precise question: can this task be handed to an AI agent or an automation? Working versions delivered every week play a similar role, because they show early on what works.",
+        "offer": null
+      },
+      {
+        "id": "working-version",
+        "term": "Working version",
+        "definition": "A working version is a version of the tool that already works, delivered mid-project so it can be tried on real cases.",
+        "text": "Delivering a working version every week lets the client watch the tool take shape, give feedback early and correct course before delivery. It's the opposite of a project delivered in one block at the end.",
+        "offer": null
+      },
+      {
+        "id": "go-live",
+        "term": "Go-live",
+        "definition": "Go-live is the moment a tool moves from testing to real use by the team or by customers.",
+        "text": "It comes with training, an operations guide and, for an AI agent, human approval in place from day one. The old files or processes are replaced at that point.",
+        "offer": null
+      }
+    ]
+  },
+  "useCasePages": {
+    "common": {
+      "proofLink": "See the demo"
+    },
+    "support-client": {
+      "meta": {
+        "title": "AI agent for customer support",
+        "description": "An AI customer support agent that finds the order, drafts the reply and sends it to your team for approval. See the demo live during your discovery call."
+      },
+      "title": "AI agent for customer support, with human approval",
+      "answer": "An AI agent for customer support reads each message, finds the order or account in your tools and drafts an accurate reply. Your team reviews it, edits if needed and approves it. The agent handles the repetitive groundwork; decisions and the customer relationship stay with people.",
+      "situation": {
+        "title": "Requests it handles",
+        "items": [
+          {
+            "title": "Where's my order?",
+            "text": "The agent finds the order, checks the delivery status and drafts a reply with the tracking link."
+          },
+          {
+            "title": "Changing an order or account",
+            "text": "It identifies the customer, checks what's possible under your rules and prepares the reply or the action."
+          },
+          {
+            "title": "Questions about your policies",
+            "text": "Returns, delivery times, warranties: it answers from your own rules, not from generic information."
+          }
+        ]
+      },
+      "howItWorks": {
+        "title": "How does an AI customer support agent work?",
+        "steps": [
+          "A customer writes in, by email or through your help desk.",
+          "The agent identifies the customer and finds their order or account.",
+          "It checks the relevant details, such as the delivery status.",
+          "It drafts an accurate reply in the customer's language.",
+          "Someone on your team reviews it, edits if needed and approves it.",
+          "The action is recorded in the activity log."
+        ]
+      },
+      "staysHuman": {
+        "title": "What stays in your team's hands",
+        "text": "Your team approves every reply that commits your business before it goes out. Sensitive cases, such as a heated complaint or a goodwill gesture, go straight to a person. The agent's rules are written with you, and you can change them as you go."
+      },
+      "prerequisites": {
+        "title": "What you need to get started",
+        "items": [
+          "A history of customer requests and your team's replies.",
+          "Access to your help desk or email.",
+          "Access to your order or account database.",
+          "One person to review replies during testing."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Does the AI agent reply to customers directly?",
+          "a": "By default, the AI support agent prepares the reply and your team approves it before it goes out. If you decide so during scoping, some low-risk replies can go out without review. Anything that commits your business still goes through human approval."
+        },
+        {
+          "q": "Can we see the agent in action before committing?",
+          "a": "Yes, the DoopDrex customer support agent demo runs live during the discovery call, on a fictional online store. During the project, you then test a new version every week on your own requests."
+        },
+        {
+          "q": "What languages does the agent reply in?",
+          "a": "The support agent replies in English and French, plus other languages if your customers need them. Each language is tested on real cases before launch."
+        }
+      ],
+      "cta": {
+        "title": "Which requests does your support team answer on repeat?",
+        "text": "On the call, we run the demo in front of you and look at which of your requests an agent could prepare.",
+        "button": "Book a live demo"
+      }
+    },
+    "factures-fournisseurs": {
+      "meta": {
+        "title": "Automate supplier invoice data entry",
+        "description": "Supplier invoices received as PDFs by email become entries in your accounting software, with no retyping. Anything unclear goes to a person."
+      },
+      "title": "Automate supplier invoice data entry",
+      "answer": "Automating supplier invoice data entry turns PDFs received by email into entries in your accounting software, with no retyping. Supplier, date, invoice number, amounts and tax are read from each invoice. When something is missing or doesn't match, the invoice is flagged for a person to check.",
+      "situation": {
+        "title": "Problems it solves",
+        "items": [
+          {
+            "title": "Invoices scattered across inboxes",
+            "text": "They land with several people and wait to be forwarded to accounting."
+          },
+          {
+            "title": "Line-by-line data entry",
+            "text": "Every invoice is retyped by hand into the accounting software, with all the risk of error that comes with it."
+          },
+          {
+            "title": "Documents you can't find",
+            "text": "At review time, someone has to dig up the PDF behind an entry made weeks earlier."
+          }
+        ]
+      },
+      "howItWorks": {
+        "title": "How does automated invoice data entry work?",
+        "steps": [
+          "Invoices arrive as PDFs in a dedicated inbox.",
+          "Each document is read: supplier, date, number, amounts, tax.",
+          "The details are checked against your rules.",
+          "An entry is created in the accounting software, with the invoice attached.",
+          "If something is missing or doesn't match, the invoice is flagged \"To review.\""
+        ]
+      },
+      "staysHuman": {
+        "title": "What stays in your team's hands",
+        "text": "Your team checks the invoices flagged \"To review\" and stays in control of accounting approval and payments. The automation prepares the entries; it doesn't pay anything or make decisions for you."
+      },
+      "prerequisites": {
+        "title": "What you need to get started",
+        "items": [
+          "Accounting software that accepts imported or automatically created entries.",
+          "An email address where incoming invoices can be centralized.",
+          "Sample invoices from your main suppliers.",
+          "Your checking rules: accounts, tax rates, review thresholds."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Can scanned or poorly formatted invoices be read?",
+          "a": "Scanned or unusually formatted invoices can be read, though with a higher risk of error than a clean PDF. That's why any invoice with missing or mismatched details is flagged for a person. Reading quality is measured during scoping, on your own invoices."
+        },
+        {
+          "q": "Do we need to change accounting software?",
+          "a": "No, automated invoice data entry plugs into your current accounting software. DoopDrex checks during scoping that it allows entries to be created automatically. If it doesn't, there are often other routes, such as an import file."
+        },
+        {
+          "q": "Can we see the demo?",
+          "a": "Yes, the DoopDrex invoice processing demo runs live during the discovery call, on sample invoices. It shows the PDF being read, the entry created and the flagging of invoices that need review."
+        }
+      ],
+      "cta": {
+        "title": "How many invoices do you key in each month?",
+        "text": "On the call, we run the demo in front of you and look at how it would connect to your accounting software.",
+        "button": "Book a live demo"
+      }
+    }
+  }
+}

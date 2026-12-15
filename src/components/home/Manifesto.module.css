@@ -1,0 +1,3 @@
+.manifesto { font-size: clamp(32px, 4.2vw, 64px); line-height: 1.12; letter-spacing: -0.015em; max-width: 1180px; }
+.manifesto span { color: var(--muted); transition: color 0.8s var(--ease); }
+.manifesto span.lit { color: var(--fg); }

@@ -1,0 +1,69 @@
+.header {
+  position: fixed; inset: 0 0 auto; z-index: 30;
+  display: grid; grid-template-columns: 1fr auto 1fr; align-items: center;
+  padding: 22px var(--gutter); font-size: 13px;
+  border-bottom: 1px solid transparent;
+  transition: background-color 0.4s, padding 0.4s var(--ease), border-color 0.4s;
+}
+.scrolled {
+  padding-block: 14px;
+  background: var(--glass);
+  -webkit-backdrop-filter: blur(22px) saturate(150%);
+  backdrop-filter: blur(22px) saturate(150%);
+  border-bottom-color: var(--glass-border);
+  box-shadow: inset 0 -1px 0 var(--glass-hi);
+}
+
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 500; font-size: 15px; justify-self: start; }
+
+.nav {
+  display: flex; gap: 4px; padding: 4px; border-radius: 999px;
+  background: color-mix(in srgb, var(--bg) 60%, transparent);
+  backdrop-filter: blur(12px); border: 1px solid var(--line);
+  transition: background-color 0.4s, border-color 0.4s;
+}
+.scrolled .nav { background: none; border-color: transparent; backdrop-filter: none; }
+.nav a {
+  padding: 7px 14px; border-radius: 999px; color: var(--muted);
+  transition: color 0.5s var(--ease), background-color 0.5s var(--ease);
+}
+.nav a:not(.navCta):hover { color: var(--fg); background: var(--pill); }
+
+.tools { justify-self: end; display: flex; align-items: center; gap: 4px; }
+.tools .cta { margin-left: 8px; }
+.nav .navCta { display: none; }
+
+.iconButton {
+  width: 36px; height: 36px; border: 0; border-radius: 999px; background: none; cursor: pointer;
+  display: grid; place-items: center; color: var(--muted);
+  transition: color 0.5s var(--ease), background-color 0.5s var(--ease);
+}
+.iconButton:hover { color: var(--fg); background: var(--pill); }
+.iconButton svg {
+  width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.6;
+  stroke-linecap: round; stroke-linejoin: round;
+}
+.sun { display: none; }
+:global([data-theme="dark"]) .sun { display: block; }
+:global([data-theme="dark"]) .moon { display: none; }
+.menuButton { display: none; }
+
+@media (max-width: 900px) {
+  .header { grid-template-columns: 1fr auto; }
+  .tools .cta { display: none; }
+  .nav .navCta { display: flex; justify-content: center; margin-top: 8px; padding: 14px 16px; color: var(--bg); background: var(--fg); }
+  .nav .navCta, .nav .navCta:hover { color: var(--bg); background: var(--fg); }
+  .menuButton { display: grid; }
+  .nav {
+    position: absolute; top: 100%; left: var(--gutter); right: var(--gutter); margin-top: 8px;
+    flex-direction: column; padding: 10px; border-radius: 22px;
+    background: color-mix(in srgb, var(--bg) 94%, var(--violet)); border-color: var(--glass-border);
+    -webkit-backdrop-filter: blur(22px) saturate(150%); backdrop-filter: blur(22px) saturate(150%);
+    box-shadow: inset 0 1px 0 var(--glass-hi), var(--glass-shadow);
+    opacity: 0; visibility: hidden; transform: translateY(-8px);
+    transition: opacity 0.5s var(--ease), transform 0.5s var(--ease), visibility 0.5s;
+  }
+  .scrolled .nav { background: color-mix(in srgb, var(--bg) 94%, var(--violet)); border-color: var(--glass-border); }
+  .open .nav { opacity: 1; visibility: visible; transform: none; }
+  .nav a { padding: 12px 16px; font-size: 15px; color: var(--fg); }
+}

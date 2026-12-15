@@ -1,0 +1,12 @@
+.ambient { position: fixed; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; }
+/* Radial gradients instead of filter: blur(): same glow, far cheaper to paint on phones. */
+.ambient i {
+  position: absolute; border-radius: 50%; opacity: var(--blob); will-change: transform;
+  background: radial-gradient(circle, var(--c) 0%, transparent 70%);
+  animation: drift 26s ease-in-out infinite alternate;
+}
+.ambient i:nth-child(1) { width: 70vw; height: 70vw; left: -24vw; top: 8vh; --c: #4b1590; }
+.ambient i:nth-child(2) { width: 60vw; height: 60vw; right: -21vw; top: 34vh; --c: #5a24a8; animation-delay: -9s; }
+.ambient i:nth-child(3) { width: 50vw; height: 50vw; left: 25vw; bottom: -24vh; --c: #3a1a8a; animation-delay: -17s; }
+@keyframes drift { to { transform: translate(6vw, -8vh) scale(1.12); } }
+@media (prefers-reduced-motion: reduce) { .ambient i { animation: none; } }

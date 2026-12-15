@@ -1,0 +1,2721 @@
+{
+  "meta": {
+    "siteName": "DoopDrex",
+    "home": {
+      "title": "Agents IA et logiciels sur mesure pour PME",
+      "description": "DoopDrex, studio indépendant, conçoit des agents IA et des logiciels sur mesure pour PME francophones et anglophones. Appel découverte gratuit de 30 min."
+    },
+    "offers": {
+      "title": "Agents IA, logiciels sur mesure, automatisation",
+      "description": "Agents IA métier, logiciels sur mesure, automatisation des processus, sites bilingues et suivi pour PME. Prix fixe écrit avant tout engagement."
+    },
+    "work": {
+      "title": "Réalisations et démos d'agents IA",
+      "description": "Une plateforme livrée pour une association et deux démos à tester en direct pendant l'appel : un agent IA de support client et la saisie des factures."
+    },
+    "contact": {
+      "title": "Appel découverte gratuit de 30 minutes",
+      "description": "Réservez un appel découverte gratuit de 30 minutes, en français ou en anglais, pour repérer ce qu'un agent IA ou une automatisation ferait chez vous."
+    },
+    "legal": {
+      "title": "Mentions légales",
+      "description": "Mentions légales du site DoopDrex : éditeur, responsable de la publication, hébergeur et propriété intellectuelle des contenus publiés sur le site."
+    },
+    "privacy": {
+      "title": "Politique de confidentialité",
+      "description": "Données collectées par le formulaire de contact DoopDrex, usage, durée de conservation et vos droits. Aucune mesure d'audience, aucun cookie publicitaire."
+    },
+    "notFound": {
+      "title": "Page introuvable"
+    },
+    "about": {
+      "title": "À propos : studio indépendant d'agents IA",
+      "description": "DoopDrex est un studio indépendant d'agents IA et de logiciels sur mesure pour PME francophones et anglophones. À distance, en français ou en anglais."
+    },
+    "guides": {
+      "title": "Guides sur les agents IA et l'automatisation",
+      "description": "Guides pratiques pour dirigeants de PME : agent IA ou automatisation, différence avec un chatbot, délai de création et facteurs de prix d'un agent IA."
+    },
+    "glossary": {
+      "title": "Glossaire agents IA et automatisation",
+      "description": "Les termes clés des agents IA, de l'automatisation et du logiciel sur mesure, définis simplement pour les dirigeants de PME et leurs équipes."
+    }
+  },
+  "nav": {
+    "offers": "Offres",
+    "work": "Réalisations",
+    "method": "Méthode",
+    "faq": "Questions",
+    "contact": "Contact",
+    "cta": "Réserver un appel",
+    "switchLanguage": "English version",
+    "toggleTheme": "Changer de thème",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "skipToContent": "Aller au contenu",
+    "about": "À propos",
+    "guides": "Guides",
+    "glossary": "Glossaire",
+    "home": "Accueil"
+  },
+  "home": {
+    "hero": {
+      "intro": "DoopDrex est un studio indépendant qui conçoit des agents IA et des logiciels sur mesure pour les PME, startups et organisations francophones et anglophones. Nous travaillons à distance, en français ou en anglais.",
+      "introLink": "Découvrir les offres",
+      "titleStart": "Le travail répétitif, ",
+      "titleEmphasis": "confié",
+      "titleEnd": " au logiciel.",
+      "scroll": "Défiler",
+      "pillsWork": "Voir les réalisations"
+    },
+    "manifesto": [
+      "Chaque semaine, vos équipes recopient des données,",
+      "trient des e-mails et relancent des dossiers.",
+      "Nous construisons les outils qui le font à leur place,",
+      "et nous laissons les décisions à ceux qui doivent les prendre."
+    ],
+    "offers": {
+      "title": "Cinq façons de rendre du temps à vos équipes.",
+      "lead": "Deux offres phares pour les problèmes de fond, trois pour aller vite. Toutes construites sur mesure.",
+      "flagship": "Offre phare",
+      "more": "Voir les offres en détail"
+    },
+    "work": {
+      "title": "Ce que nous construisons.",
+      "lead": "Un projet livré, et deux démonstrations de ce que nos outils font concrètement. Chaque démo se teste en direct pendant l'appel découverte.",
+      "kindDelivered": "Projet livré",
+      "kindDemo": "Démo",
+      "more": "Voir les réalisations"
+    },
+    "method": {
+      "title": "Comment se passe un projet.",
+      "lead": "Un seul interlocuteur du premier appel à la mise en service, et un prix fixé par écrit avant de commencer.",
+      "steps": [
+        {
+          "title": "Appel découverte",
+          "text": "30 minutes pour repérer ce qui vous coûte le plus. Vous repartez avec des pistes concrètes, même sans suite."
+        },
+        {
+          "title": "Proposition écrite",
+          "text": "Un périmètre, un prix et une date de livraison, fixés avant tout engagement."
+        },
+        {
+          "title": "Une version par semaine",
+          "text": "Chaque semaine, vous testez un outil qui fonctionne. On corrige tôt, pas à la livraison."
+        },
+        {
+          "title": "Mise en service",
+          "text": "Nous formons votre équipe et restons disponibles après le lancement."
+        }
+      ]
+    },
+    "faq": {
+      "title": "Tout savoir avant de vous lancer.",
+      "items": [
+        {
+          "q": "Qu'est-ce que DoopDrex ?",
+          "a": "DoopDrex est un studio indépendant qui conçoit des agents IA et des logiciels sur mesure pour les PME, startups et organisations francophones et anglophones. Le studio automatise aussi les échanges entre outils, crée des sites bilingues et assure le suivi de ce qu'il livre. Tout se fait à distance, en français ou en anglais, avec un prix fixe écrit avant tout engagement.",
+          "link": {
+            "href": "offer",
+            "id": "agents-ia",
+            "label": "Découvrir nos agents IA sur mesure"
+          }
+        },
+        {
+          "q": "Agent IA, automatisation ou logiciel sur mesure : comment choisir ?",
+          "a": "Le choix entre agent IA, automatisation et logiciel sur mesure dépend de la nature de la tâche à traiter. Un agent IA convient quand les mêmes demandes arrivent sous des formes différentes et doivent être lues avant d'être traitées. Une automatisation suffit quand des informations identiques sont recopiées d'un outil à l'autre selon des règles fixes. Un logiciel sur mesure s'impose quand votre activité tient dans des tableurs partagés et des allers-retours d'e-mails.",
+          "link": {
+            "href": "guide",
+            "id": "agent-ia-ou-automatisation",
+            "label": "Agent IA ou automatisation : le comparatif"
+          }
+        },
+        {
+          "q": "Je ne sais pas ce qui peut être automatisé chez moi. Par où commencer ?",
+          "a": "Les meilleures tâches à confier au logiciel en premier sont celles qui reviennent chaque semaine, suivent toujours les mêmes étapes et consistent à déplacer de l'information : recopier, trier, relancer, résumer. Celles qui demandent un jugement délicat restent à votre équipe. L'appel découverte sert à passer votre liste en revue.",
+          "link": {
+            "href": "offer",
+            "id": "automatisation",
+            "label": "Découvrir l'automatisation des processus"
+          }
+        },
+        {
+          "q": "Combien cela coûte-t-il ?",
+          "a": "Le prix d'un projet DoopDrex dépend de son périmètre, c'est pourquoi aucun tarif n'est affiché. Après l'appel découverte, vous recevez un prix fixe, par écrit, avant tout engagement. Le paiement se fait par étapes : un acompte au démarrage, puis des paiements liés aux livraisons que vous avez vues fonctionner.",
+          "link": {
+            "href": "guide",
+            "id": "prix-agent-ia",
+            "label": "De quoi dépend le prix d'un agent IA"
+          }
+        },
+        {
+          "q": "Faut-il changer les outils que nous utilisons déjà ?",
+          "a": "Non, il n'est pas nécessaire de changer vos outils : DoopDrex se branche sur ceux que vous utilisez déjà, comme votre messagerie, votre CRM, vos tableurs ou votre logiciel comptable. Votre équipe garde ses habitudes, et le travail répétitif disparaît."
+        },
+        {
+          "q": "Au bout de combien de temps voit-on un résultat ?",
+          "a": "Un premier résultat est visible dès les premières semaines, sous la forme d'une version qui fonctionne et que vous testez. Une nouvelle version suit chaque semaine jusqu'à la mise en service, dont la date est écrite dans la proposition.",
+          "link": {
+            "href": "guide",
+            "id": "combien-de-temps-agent-ia",
+            "label": "Les étapes pour créer un agent IA"
+          }
+        },
+        {
+          "q": "À qui appartient ce qui est livré ?",
+          "a": "Tout ce que DoopDrex livre appartient au client : l'outil, son code, les accès et les données. Vous restez libre de le faire évoluer avec nous ou avec quelqu'un d'autre."
+        },
+        {
+          "q": "Nous ne sommes pas dans le même pays. Est-ce un problème ?",
+          "a": "Non, la distance n'est pas un problème : DoopDrex travaille entièrement à distance avec des entreprises francophones et anglophones. Les échanges se font en français ou en anglais, en visio et par écrit, avec une version à tester chaque semaine et un accès direct à la personne qui construit votre outil."
+        }
+      ]
+    },
+    "final": {
+      "titleStart": "Parlons de vos ",
+      "titleEmphasis": "heures perdues.",
+      "text": "Une demi-heure pour repérer ce qui peut être automatisé chez vous et ce que cela vous ferait gagner. Gratuit, sans engagement.",
+      "cta": "Réserver un appel découverte"
+    }
+  },
+  "offers": {
+    "indexTitle": "Agents IA, logiciels sur mesure, automatisation : cinq façons de rendre du temps.",
+    "indexLead": "Deux offres phares pour les problèmes de fond, trois pour aller vite. Toutes construites sur mesure, toutes à un prix fixé par écrit avant de commencer.",
+    "items": {
+      "agents-ia": {
+        "name": "Agents IA métier",
+        "promise": "Un agent qui traite vos demandes répétitives et vous laisse valider l'essentiel.",
+        "summary": "Support client, qualification des prospects, back-office. Branché sur vos outils, testé sur vos vrais dossiers, supervisé par votre équipe.",
+        "meta": {
+          "title": "Agents IA sur mesure pour PME",
+          "description": "Agents IA sur mesure branchés sur vos outils : support client, prospects, back-office. Validation humaine et prix fixe écrit. Appel découverte gratuit."
+        },
+        "hero": {
+          "title": "Des agents IA sur mesure qui préparent le travail. Votre équipe garde les décisions.",
+          "lead": "Les demandes répétitives arrivent triées, avec une réponse déjà préparée à partir de vos outils. Votre équipe relit, ajuste et valide, et garde son temps pour les cas qui demandent vraiment son jugement.",
+          "audience": "Pour les PME et organisations dont l'équipe passe chaque semaine des heures sur des demandes qui se ressemblent.",
+          "assurances": [
+            "Validation humaine de tout ce qui vous engage",
+            "Données jamais utilisées pour entraîner des modèles publics",
+            "Prix fixe écrit avant de commencer"
+          ]
+        },
+        "symptoms": {
+          "title": "Vous vous reconnaissez ?",
+          "items": [
+            {
+              "title": "La boîte de réception ne désemplit pas",
+              "text": "Les mêmes questions reviennent chaque jour, formulées différemment. Votre équipe y répond une par une."
+            },
+            {
+              "title": "Les prospects attendent",
+              "text": "Une demande arrive le vendredi soir, la réponse part le mardi. Entre-temps, le prospect a eu le temps de regarder ailleurs."
+            },
+            {
+              "title": "Le back-office déborde",
+              "text": "Des documents à lire, des informations à reporter, des dossiers à compléter. Personne n'a été recruté pour ça, tout le monde s'en occupe."
+            }
+          ]
+        },
+        "cost": {
+          "title": "Ce que cela coûte vraiment",
+          "text": "Le temps passé n'est que la partie visible. Les prospects refroidissent pendant qu'ils attendent une réponse. Le savoir-faire repose sur une ou deux personnes, et tout ralentit quand elles sont absentes. Le recrutement que vous repoussez finit par devenir urgent.",
+          "hoursLabel": "Heures par semaine passées à traiter des demandes répétitives"
+        },
+        "outcomes": {
+          "title": "Ce qui change pour votre équipe",
+          "items": [
+            {
+              "before": "Chaque demande est lue, recherchée et rédigée à la main.",
+              "after": "L'agent prépare la réponse avec les bonnes informations. Votre équipe relit et valide."
+            },
+            {
+              "before": "Les demandes arrivées le soir attendent le lendemain pour être triées.",
+              "after": "Elles sont triées et préparées dès leur arrivée. Celles qui demandent une validation attendent votre équipe, prêtes à partir."
+            },
+            {
+              "before": "La qualité des réponses dépend de qui est disponible.",
+              "after": "Les règles sont écrites une fois et appliquées de la même façon à chaque demande."
+            }
+          ],
+          "measure": "Au cadrage, nous fixons ensemble l'indicateur qui dira si l'agent fait son travail : par exemple la part de réponses validées sans modification, ou le délai de première réponse. Il est mesuré pendant les tests sur vos vrais dossiers."
+        },
+        "useCases": {
+          "title": "Où un agent fait la différence",
+          "items": [
+            {
+              "title": "Support client",
+              "text": "Il retrouve la commande ou le dossier, rédige une réponse précise et la soumet à votre équipe avant l'envoi.",
+              "usecase": "support-client"
+            },
+            {
+              "title": "Qualification des prospects",
+              "text": "Il lit chaque demande entrante, pose les bonnes questions, complète la fiche dans votre CRM et signale les contacts prioritaires."
+            },
+            {
+              "title": "Back-office",
+              "text": "Il trie les e-mails, extrait les informations des documents reçus et prépare les saisies dans vos outils."
+            }
+          ]
+        },
+        "proof": {
+          "text": "Notre démo montre un agent de support client sur une boutique en ligne fictive, du message du client jusqu'à la validation par l'équipe.",
+          "notice": [
+            "Comment l'agent retrouve la commande avant de répondre.",
+            "La réponse rédigée, précise et prête à relire.",
+            "Le moment où l'agent s'arrête et attend votre validation."
+          ]
+        },
+        "deliverables": {
+          "title": "Ce que vous recevez",
+          "items": [
+            {
+              "title": "Une note de cadrage écrite",
+              "text": "La tâche confiée à l'agent, ses règles, ce qu'il fait seul, ce qu'il soumet à validation et l'indicateur de réussite."
+            },
+            {
+              "title": "L'agent en production",
+              "text": "Branché sur vos outils, avec un espace où votre équipe valide ou corrige ce qu'il prépare."
+            },
+            {
+              "title": "Un journal d'actions",
+              "text": "Chaque demande traitée, chaque réponse proposée, chaque dossier transmis, consultable à tout moment."
+            },
+            {
+              "title": "Le compte rendu des tests",
+              "text": "Les résultats de l'agent sur vos vrais dossiers, mesurés avec l'indicateur fixé au cadrage."
+            },
+            {
+              "title": "Un guide d'exploitation et une formation",
+              "text": "Votre équipe sait valider, corriger et faire évoluer les règles de l'agent."
+            },
+            {
+              "title": "La remise du code et des accès",
+              "text": "Tout ce qui a été construit vous appartient et vous est remis."
+            }
+          ]
+        },
+        "process": {
+          "title": "Comment nous le construisons",
+          "steps": [
+            {
+              "title": "Cadrage",
+              "text": "Nous choisissons ensemble la tâche à confier, les règles et l'indicateur de réussite. Vous recevez une proposition écrite à prix fixe.",
+              "youProvide": "Des exemples réels de demandes et les réponses de votre équipe."
+            },
+            {
+              "title": "Branchement",
+              "text": "Nous connectons l'agent à vos outils. Chaque semaine, vous testez une version qui fonctionne.",
+              "youProvide": "Les accès aux outils concernés."
+            },
+            {
+              "title": "Tests sur vos vrais dossiers",
+              "text": "L'agent traite des cas réels tirés de votre historique. Nous mesurons l'indicateur fixé au cadrage et ajustons les règles.",
+              "youProvide": "Un référent qui relit les réponses et donne son avis."
+            },
+            {
+              "title": "Mise en service",
+              "text": "L'agent passe en production, sous la validation de votre équipe. Nous formons les personnes concernées et remettons le guide d'exploitation.",
+              "youProvide": "La disponibilité des personnes qui valideront les réponses."
+            }
+          ]
+        },
+        "fit": {
+          "title": "Est-ce fait pour vous ?",
+          "forYouTitle": "C'est pour vous si",
+          "forYou": [
+            "Une même tâche revient très souvent, sous des formes proches.",
+            "Vous disposez d'un historique de demandes et de réponses.",
+            "Vous voulez garder la main sur ce qui part au nom de votre entreprise.",
+            "Vous cherchez un outil qui applique vos règles, pas un assistant générique."
+          ],
+          "notForYouTitle": "Ce n'est pas pour vous si",
+          "notForYou": [
+            "Chaque demande est unique et exige une expertise pointue.",
+            "Vous voulez un agent qui agit seul, sans aucune validation humaine.",
+            "Le volume est trop faible pour justifier un outil dédié. Dans ce cas, nous vous le dirons."
+          ]
+        },
+        "comparison": {
+          "title": "Les autres options, honnêtement",
+          "columns": [
+            "DoopDrex",
+            "Freelance",
+            "Outil prêt à l'emploi",
+            "Agence"
+          ],
+          "rows": [
+            {
+              "criterion": "Branché sur vos outils et vos données",
+              "values": [
+                "Oui, c'est le point de départ",
+                "Selon le profil",
+                "Selon les connecteurs proposés",
+                "Oui"
+              ]
+            },
+            {
+              "criterion": "Testé sur vos vrais dossiers avant la mise en service",
+              "values": [
+                "Oui, c'est une étape du projet",
+                "Selon le profil",
+                "À faire de votre côté",
+                "Selon l'agence"
+              ]
+            },
+            {
+              "criterion": "Prix connu avant de commencer",
+              "values": [
+                "Fixe et écrit",
+                "Variable",
+                "Abonnement, souvent lié à l'usage",
+                "Variable"
+              ]
+            },
+            {
+              "criterion": "Votre interlocuteur",
+              "values": [
+                "La personne qui construit",
+                "La personne qui construit",
+                "Le support de l'éditeur",
+                "Un chef de projet"
+              ]
+            },
+            {
+              "criterion": "Propriété",
+              "values": [
+                "Code, accès et données à vous",
+                "À négocier",
+                "Licence d'utilisation",
+                "À négocier"
+              ]
+            },
+            {
+              "criterion": "Mise en route",
+              "values": [
+                "Après cadrage, une version par semaine",
+                "Variable",
+                "Immédiate si l'outil couvre le besoin",
+                "Variable"
+              ]
+            }
+          ]
+        },
+        "riskReversal": {
+          "title": "Ce que vous ne risquez pas",
+          "items": [
+            {
+              "title": "Pas de surprise sur le prix",
+              "text": "Le prix est fixe et écrit avant tout engagement. Si le périmètre doit changer, nous vous le disons avant, avec son impact sur le délai et le prix."
+            },
+            {
+              "title": "Vous payez ce que vous avez vu",
+              "text": "Le paiement se fait par étapes. Après l'acompte, chaque paiement correspond à une livraison que vous avez vue fonctionner."
+            },
+            {
+              "title": "Rien ne part sans vous",
+              "text": "Tout ce qui engage votre entreprise passe par une validation humaine."
+            },
+            {
+              "title": "Vos données restent les vôtres",
+              "text": "Elles ne servent pas à entraîner des modèles publics. Le code et les accès vous appartiennent aussi."
+            }
+          ]
+        },
+        "faq": {
+          "title": "Vos questions sur les agents IA",
+          "items": [
+            {
+              "q": "Et si l'agent IA se trompe ?",
+              "a": "Un agent IA peut se tromper, c'est pourquoi tout ce qui engage votre entreprise passe par une validation humaine avant de partir. Ses règles prévoient aussi les cas où il doit s'abstenir : quand il n'est pas sûr, il transmet le dossier au lieu d'inventer. Le journal d'actions permet de repérer une erreur et d'ajuster les règles."
+            },
+            {
+              "q": "Combien de temps faut-il pour mettre en place un agent IA ?",
+              "a": "Le délai d'un agent IA se fixe après le cadrage et figure, par écrit, dans la proposition. Il dépend surtout des outils à connecter et des exemples réels disponibles. Vous n'attendez pas la fin pour voir le résultat : une version se teste chaque semaine.",
+              "link": {
+                "href": "guide",
+                "id": "combien-de-temps-agent-ia",
+                "label": "Les étapes pour créer un agent IA"
+              }
+            },
+            {
+              "q": "Combien coûte un agent IA sur mesure ?",
+              "a": "Le prix d'un agent IA DoopDrex est fixe et écrit après l'appel découverte, avant tout engagement. Il dépend de la tâche : outils à relier, règles, volume et langues. Le coût d'usage mensuel est chiffré à part.",
+              "link": {
+                "href": "guide",
+                "id": "prix-agent-ia",
+                "label": "Ce qui fait varier le prix d'un agent IA"
+              }
+            },
+            {
+              "q": "Y a-t-il un coût d'usage après la livraison ?",
+              "a": "Un agent IA entraîne généralement un coût d'usage, car il s'appuie sur des services de traitement facturés selon le volume de demandes. Ce coût est estimé au cadrage et figure dans la proposition écrite, à part du prix du projet. Le suivi mensuel reste facultatif."
+            },
+            {
+              "q": "Agent IA ou automatisation : que choisir ?",
+              "a": "Une automatisation suffit pour une tâche à règles fixes ; un agent IA sert quand il faut lire et interpréter des demandes qui varient. Pendant l'appel découverte, nous classons vos tâches dans l'une ou l'autre catégorie.",
+              "link": {
+                "href": "guide",
+                "id": "agent-ia-ou-automatisation",
+                "label": "Agent IA ou automatisation : le comparatif"
+              }
+            },
+            {
+              "q": "Quelle différence avec un chatbot du marché ?",
+              "a": "Un agent IA métier va chercher l'information dans vos outils et soumet sa réponse à votre équipe, là où un chatbot du marché se contente de converser. Si un chatbot suffit à votre besoin, DoopDrex vous le dira.",
+              "link": {
+                "href": "guide",
+                "id": "agent-ia-vs-chatbot",
+                "label": "Agent IA et chatbot : les différences"
+              }
+            },
+            {
+              "q": "Où sont traitées nos données ?",
+              "a": "Le lieu et les conditions de traitement de vos données sont choisis au cadrage, selon vos obligations, puis écrits dans la note de cadrage. Dans tous les cas, DoopDrex n'utilise pas vos données pour entraîner des modèles publics."
+            },
+            {
+              "q": "Dans quelles langues l'agent travaille-t-il ?",
+              "a": "Un agent IA DoopDrex travaille en français et en anglais, et dans d'autres langues si votre activité le demande. Chaque langue retenue est testée sur des cas réels avant la mise en service."
+            },
+            {
+              "q": "Travaillez-vous avec des entreprises à l'étranger ?",
+              "a": "Oui, DoopDrex travaille entièrement à distance avec des entreprises francophones et anglophones, quel que soit leur pays. Les échanges se font en français ou en anglais, par écrit et en visio, sur des créneaux compatibles avec votre fuseau horaire. Le contrat reprend la proposition écrite : périmètre, prix fixe, étapes de paiement et propriété de ce qui est livré."
+            },
+            {
+              "q": "Que se passe-t-il si nous arrêtons de travailler ensemble ?",
+              "a": "Vous gardez tout si vous arrêtez de travailler avec DoopDrex : le code, les accès et les données vous appartiennent. Le guide d'exploitation vous est remis, pour que votre équipe ou un autre prestataire puisse reprendre l'agent."
+            }
+          ]
+        },
+        "related": {
+          "title": "À associer avec"
+        },
+        "cta": {
+          "title": "Quelle tâche confieriez-vous à un agent en premier ?",
+          "text": "Venez avec les demandes qui reviennent le plus souvent. Nous vous dirons laquelle un agent peut prendre en charge, comment, et ce que cela demanderait.",
+          "button": "Parler de votre premier agent",
+          "microcopy": "30 min en visio · gratuit · en français ou en anglais"
+        },
+        "definition": {
+          "question": "Qu'est-ce qu'un agent IA métier ?",
+          "answer": "Un agent IA métier est un logiciel qui traite une tâche précise d'une entreprise en lisant les demandes, en consultant ses outils et en préparant une réponse ou une action. Contrairement à un assistant généraliste, il applique les règles de l'entreprise et soumet ce qui l'engage à une validation humaine. DoopDrex conçoit chaque agent sur mesure, le teste sur vos vrais dossiers, puis le met en service."
+        },
+        "serviceType": "Développement d'agents IA sur mesure",
+        "audienceType": "PME, startups et organisations francophones et anglophones"
+      },
+      "logiciels-sur-mesure": {
+        "name": "Logiciels sur mesure",
+        "promise": "L'outil exact dont votre équipe a besoin, au lieu de cinq qui font presque l'affaire.",
+        "summary": "La plateforme interne qui remplace vos tableurs partagés et vos processus bricolés.",
+        "meta": {
+          "title": "Logiciel métier sur mesure pour PME",
+          "description": "Un logiciel métier sur mesure qui remplace vos tableurs partagés : une version testable chaque semaine, code remis, prix fixe écrit avant engagement."
+        },
+        "hero": {
+          "title": "Un logiciel métier sur mesure : une seule version à jour de votre activité.",
+          "lead": "Fini de chercher la bonne version du fichier. Chaque dossier a sa fiche, son statut et son responsable, et toute l'équipe voit la même chose au même moment.",
+          "audience": "Pour les équipes dont l'activité repose sur des tableurs partagés, des formulaires et des processus que personne n'a vraiment conçus.",
+          "assurances": [
+            "Une version à tester chaque semaine",
+            "Code, accès et données à vous",
+            "Prix fixe écrit avant de commencer"
+          ]
+        },
+        "symptoms": {
+          "title": "Vous vous reconnaissez ?",
+          "items": [
+            {
+              "title": "Le tableur qui fait tout",
+              "text": "Il a grandi avec l'entreprise, onglet après onglet. Une seule personne sait encore le faire fonctionner."
+            },
+            {
+              "title": "Trois versions de la vérité",
+              "text": "La même information vit dans plusieurs outils. Avant chaque décision, il faut vérifier laquelle est à jour."
+            },
+            {
+              "title": "Des abonnements qui se chevauchent",
+              "text": "Chaque outil couvre une partie du besoin. Votre équipe comble les trous à la main."
+            }
+          ]
+        },
+        "cost": {
+          "title": "Ce que cela coûte vraiment",
+          "text": "Chaque information recopiée est une erreur possible. Quand la personne qui maîtrise le tableur s'absente, tout ralentit. Chaque nouvelle recrue met longtemps à comprendre comment les choses se passent. Et la croissance bute sur un outil qui n'a jamais été conçu pour elle.",
+          "hoursLabel": "Heures par semaine passées à tenir à jour vos tableurs et fichiers partagés"
+        },
+        "outcomes": {
+          "title": "Ce qui change pour votre équipe",
+          "items": [
+            {
+              "before": "Les informations sont dispersées entre fichiers, e-mails et messageries.",
+              "after": "Chaque dossier a sa fiche, son statut et son historique, au même endroit."
+            },
+            {
+              "before": "Une seule personne sait comment tout fonctionne.",
+              "after": "Les étapes sont dans le logiciel. Une nouvelle recrue suit le parcours prévu."
+            },
+            {
+              "before": "La même information est recopiée à plusieurs endroits.",
+              "after": "Elle est saisie une fois et apparaît partout où elle sert."
+            }
+          ],
+          "measure": "Au cadrage, nous fixons ensemble l'indicateur qui dira si l'outil remplit son rôle : par exemple le nombre de fichiers qu'il remplace, ou le temps nécessaire pour traiter un dossier de bout en bout."
+        },
+        "useCases": {
+          "title": "Ce que nous construisons",
+          "items": [
+            {
+              "title": "Gestion d'événements",
+              "text": "Inscriptions, hébergement, badges et communications réunis dans un seul outil."
+            },
+            {
+              "title": "Suivi de dossiers",
+              "text": "Chaque demande, client ou chantier avec son statut, son responsable et son historique, visible par toute l'équipe."
+            },
+            {
+              "title": "Portail client",
+              "text": "Vos clients déposent leurs documents et suivent l'avancement eux-mêmes, au lieu de vous écrire pour savoir où en est leur dossier."
+            }
+          ]
+        },
+        "proof": {
+          "text": "La plateforme livrée pour une association réunit dans un seul outil les inscriptions, les dortoirs, les badges et les e-mails d'un rassemblement annuel.",
+          "notice": [
+            "Comment une seule base de participants alimente toutes les étapes.",
+            "L'attribution des dortoirs, gérée directement dans l'outil.",
+            "Les badges et les e-mails produits sans travail manuel."
+          ]
+        },
+        "deliverables": {
+          "title": "Ce que vous recevez",
+          "items": [
+            {
+              "title": "Une note de cadrage écrite",
+              "text": "Le périmètre, les étapes de travail, les rôles et l'indicateur de réussite, validés avant de commencer."
+            },
+            {
+              "title": "La plateforme en production",
+              "text": "En ligne, accessible à votre équipe, avec les droits d'accès définis au cadrage."
+            },
+            {
+              "title": "La reprise de vos données",
+              "text": "Vos tableurs et fichiers existants, importés proprement et vérifiés avec vous."
+            },
+            {
+              "title": "Un guide d'exploitation",
+              "text": "Comment utiliser, administrer et faire évoluer l'outil."
+            },
+            {
+              "title": "La formation de votre équipe",
+              "text": "Chaque rôle apprend ce qu'il a à faire dans l'outil."
+            },
+            {
+              "title": "La remise du code et des accès",
+              "text": "Tout ce qui a été construit vous appartient et vous est remis."
+            }
+          ]
+        },
+        "process": {
+          "title": "Comment nous le construisons",
+          "steps": [
+            {
+              "title": "Cadrage",
+              "text": "Nous regardons comment votre équipe travaille vraiment, puis nous écrivons le périmètre. Vous recevez une proposition avec un prix fixe et une date de livraison.",
+              "youProvide": "Vos fichiers actuels et une personne qui connaît le processus."
+            },
+            {
+              "title": "Versions hebdomadaires",
+              "text": "Chaque semaine, une version qui fonctionne, que votre équipe essaie sur de vrais cas.",
+              "youProvide": "Un retour sur chaque version."
+            },
+            {
+              "title": "Reprise des données",
+              "text": "Vos données existantes sont importées dans l'outil et vérifiées avec vous.",
+              "youProvide": "La validation des données reprises."
+            },
+            {
+              "title": "Mise en service",
+              "text": "L'outil remplace les anciens fichiers. Nous formons votre équipe et remettons le guide d'exploitation.",
+              "youProvide": "La disponibilité de l'équipe pour la formation."
+            }
+          ]
+        },
+        "fit": {
+          "title": "Est-ce fait pour vous ?",
+          "forYouTitle": "C'est pour vous si",
+          "forYou": [
+            "Votre activité repose sur des tableurs partagés devenus difficiles à tenir.",
+            "Plusieurs personnes interviennent sur les mêmes dossiers.",
+            "Les logiciels du marché vous obligent à changer votre façon de travailler.",
+            "Vous voulez être propriétaire de l'outil qui fait tourner votre activité."
+          ],
+          "notForYouTitle": "Ce n'est pas pour vous si",
+          "notForYou": [
+            "Un logiciel du marché couvre déjà votre besoin. Dans ce cas, nous vous le dirons.",
+            "Votre façon de travailler change encore chaque mois.",
+            "Vous avez besoin d'un outil en quelques jours, sans cadrage."
+          ]
+        },
+        "comparison": {
+          "title": "Les autres options, honnêtement",
+          "columns": [
+            "DoopDrex",
+            "Freelance",
+            "Outil prêt à l'emploi",
+            "Agence"
+          ],
+          "rows": [
+            {
+              "criterion": "Conçu autour de votre façon de travailler",
+              "values": [
+                "Oui",
+                "Oui",
+                "Vous vous adaptez à l'outil",
+                "Oui"
+              ]
+            },
+            {
+              "criterion": "Mise en route",
+              "values": [
+                "Après cadrage, une version par semaine",
+                "Variable",
+                "Immédiate si l'outil couvre le besoin",
+                "Variable"
+              ]
+            },
+            {
+              "criterion": "Prix connu avant de commencer",
+              "values": [
+                "Fixe et écrit",
+                "Variable",
+                "Abonnement, souvent par utilisateur",
+                "Variable"
+              ]
+            },
+            {
+              "criterion": "Votre interlocuteur",
+              "values": [
+                "La personne qui construit",
+                "La personne qui construit",
+                "Le support de l'éditeur",
+                "Un chef de projet"
+              ]
+            },
+            {
+              "criterion": "Propriété",
+              "values": [
+                "Code, accès et données à vous",
+                "À négocier",
+                "Licence d'utilisation",
+                "À négocier"
+              ]
+            },
+            {
+              "criterion": "Évolutions",
+              "values": [
+                "Avec nous ou avec un autre prestataire",
+                "Selon sa disponibilité",
+                "Selon les choix de l'éditeur",
+                "Selon le contrat"
+              ]
+            }
+          ]
+        },
+        "riskReversal": {
+          "title": "Ce que vous ne risquez pas",
+          "items": [
+            {
+              "title": "Pas de surprise sur le prix",
+              "text": "Le prix est fixe et écrit avant tout engagement. Si le périmètre doit changer, nous vous le disons avant, avec son impact sur le délai et le prix."
+            },
+            {
+              "title": "Vous payez ce que vous avez vu",
+              "text": "Le paiement se fait par étapes. Après l'acompte, chaque paiement correspond à une livraison que vous avez vue fonctionner."
+            },
+            {
+              "title": "Vous voyez l'outil avancer",
+              "text": "Chaque semaine, une version testable. Un écart se corrige tôt, pas à la livraison."
+            },
+            {
+              "title": "Tout vous appartient",
+              "text": "Le code, les accès et les données sont à vous. Vous restez libre de travailler avec nous ou avec quelqu'un d'autre."
+            }
+          ]
+        },
+        "faq": {
+          "title": "Vos questions sur le logiciel sur mesure",
+          "items": [
+            {
+              "q": "Pourquoi du sur mesure plutôt qu'un logiciel du marché ?",
+              "a": "Un logiciel du marché est le bon choix quand il couvre votre besoin sans vous obliger à changer votre façon de travailler, et DoopDrex vous le dira si c'est le cas. Le sur mesure se justifie quand votre façon de travailler fait votre différence, ou quand vous empilez abonnements et tableurs pour la faire tenir."
+            },
+            {
+              "q": "Combien de temps faut-il pour créer un logiciel sur mesure ?",
+              "a": "Le délai de création d'un logiciel sur mesure dépend du nombre d'étapes et de rôles à couvrir, des outils à relier et du volume de données à reprendre. La date de livraison est fixée par écrit dans la proposition, après le cadrage. Pendant la construction, votre équipe teste chaque semaine une version qui fonctionne."
+            },
+            {
+              "q": "Combien coûte un logiciel sur mesure ?",
+              "a": "Le prix d'un logiciel sur mesure dépend de son périmètre : nombre d'écrans et d'étapes, rôles et droits d'accès, outils à connecter, données à reprendre. DoopDrex n'affiche pas de tarif, car deux projets se ressemblent rarement. Après l'appel découverte, vous recevez un prix fixe, écrit avant tout engagement, et le paiement suit des étapes liées aux livraisons."
+            },
+            {
+              "q": "Et si nos besoins changent en cours de route ?",
+              "a": "Un changement de besoin en cours de projet est prévu : les versions hebdomadaires servent justement à ajuster le cap. Si un changement modifie le périmètre, DoopDrex vous le dit avant, avec son impact sur le délai et le prix. Rien n'est ajouté à la facture sans votre accord."
+            },
+            {
+              "q": "Y a-t-il des coûts récurrents ?",
+              "a": "Un logiciel sur mesure entraîne un coût d'hébergement mensuel, facturé par l'hébergeur et estimé dans la proposition écrite. Les accès d'hébergement vous appartiennent, comme le reste. Le suivi mensuel est facultatif."
+            },
+            {
+              "q": "Comment nos données sont-elles protégées ?",
+              "a": "Les droits d'accès d'un logiciel sur mesure sont définis avec vous au cadrage : qui voit quoi, qui modifie quoi. Les données vous appartiennent. Les mises à jour de sécurité et les sauvegardes peuvent être confiées au suivi mensuel."
+            },
+            {
+              "q": "Et si vous n'êtes plus disponible un jour ?",
+              "a": "Vous n'êtes pas lié à DoopDrex : le code, les accès et les données vous sont remis avec un guide d'exploitation. Un autre prestataire peut reprendre l'outil."
+            },
+            {
+              "q": "Que se passe-t-il après la livraison ?",
+              "a": "Après la livraison, DoopDrex forme votre équipe à l'outil. Les petites évolutions peuvent passer par le suivi mensuel. Les évolutions plus importantes font l'objet d'une nouvelle proposition écrite, à prix fixe."
+            },
+            {
+              "q": "Travaillez-vous avec des entreprises à l'étranger ?",
+              "a": "Oui, DoopDrex travaille entièrement à distance avec des entreprises francophones et anglophones, quel que soit leur pays. Les échanges se font en français ou en anglais, par écrit et en visio, sur des créneaux compatibles avec votre fuseau horaire. Le contrat reprend la proposition écrite : périmètre, prix fixe, étapes de paiement et propriété de ce qui est livré."
+            }
+          ]
+        },
+        "related": {
+          "title": "À associer avec"
+        },
+        "cta": {
+          "title": "Quel fichier aimeriez-vous ne plus jamais ouvrir ?",
+          "text": "Montrez-nous le tableur ou le processus qui vous ralentit. Nous vous dirons ce qu'un outil sur mesure changerait, et si l'investissement se justifie.",
+          "button": "Parler de votre outil",
+          "microcopy": "30 min en visio · gratuit · en français ou en anglais"
+        },
+        "definition": {
+          "question": "Qu'est-ce qu'un logiciel métier sur mesure ?",
+          "answer": "Un logiciel métier sur mesure est une application conçue pour la façon de travailler d'une entreprise précise, au lieu d'un produit standard vendu à tous. Il réunit les données, les étapes et les validations d'une activité dans un seul outil, souvent à la place de tableurs partagés. DoopDrex le construit par versions hebdomadaires et vous en remet le code, les accès et les données."
+        },
+        "serviceType": "Développement de logiciels métier sur mesure",
+        "audienceType": "PME, startups et organisations francophones et anglophones"
+      },
+      "automatisation": {
+        "name": "Automatisation",
+        "promise": "Vos outils se parlent enfin.",
+        "summary": "Formulaires, e-mails, factures et CRM échangent leurs données sans que personne ne les recopie.",
+        "meta": {
+          "title": "Automatisation des processus pour PME",
+          "description": "Automatisation des processus pour PME : formulaires, e-mails, factures et CRM reliés sans recopie, avec vos outils actuels. Prix fixe écrit."
+        },
+        "hero": {
+          "title": "L'automatisation des processus : une information saisie une fois, jamais recopiée.",
+          "lead": "Un formulaire arrive : la fiche client se crée et la bonne personne est prévenue. Une facture arrive : elle est saisie. Votre équipe cesse de servir d'intermédiaire entre ses propres logiciels.",
+          "audience": "Pour les équipes qui recopient chaque semaine les mêmes informations d'un outil à l'autre.",
+          "assurances": [
+            "Vous gardez vos outils actuels",
+            "Prix fixe écrit avant de commencer",
+            "Accès et données à vous"
+          ]
+        },
+        "symptoms": {
+          "title": "Vous vous reconnaissez ?",
+          "items": [
+            {
+              "title": "Le copier-coller quotidien",
+              "text": "Chaque formulaire reçu est recopié dans le CRM, puis dans un tableur."
+            },
+            {
+              "title": "Les factures en attente",
+              "text": "Elles arrivent par e-mail et attendent que quelqu'un les saisisse dans l'outil comptable."
+            },
+            {
+              "title": "Les relances oubliées",
+              "text": "Personne n'a relancé, parce que l'information n'est jamais arrivée au bon endroit."
+            }
+          ]
+        },
+        "cost": {
+          "title": "Ce que cela coûte vraiment",
+          "text": "Chaque recopie prend quelques minutes, et ces minutes s'additionnent. Une ligne mal saisie devient une erreur à corriger en fin de mois. Un contact jamais enregistré est un prospect qui refroidit. Et une partie du temps de vos meilleures recrues part dans de la saisie.",
+          "hoursLabel": "Heures par semaine passées à recopier des données d'un outil à l'autre"
+        },
+        "outcomes": {
+          "title": "Ce qui change pour votre équipe",
+          "items": [
+            {
+              "before": "Chaque formulaire est recopié à la main dans le CRM.",
+              "after": "La fiche se crée seule, et la bonne personne est prévenue."
+            },
+            {
+              "before": "Les factures attendent d'être saisies.",
+              "after": "Elles sont lues et préparées dans votre outil comptable. Les cas douteux sont signalés à une personne."
+            },
+            {
+              "before": "Le rapport de la semaine se compile à la main.",
+              "after": "Il est rassemblé et envoyé à l'équipe au moment prévu."
+            }
+          ],
+          "measure": "Au cadrage, nous fixons ensemble l'indicateur qui dira si c'est réussi : par exemple le nombre de saisies manuelles supprimées, ou le délai entre la réception d'une facture et sa saisie."
+        },
+        "useCases": {
+          "title": "Ce qui disparaît de votre semaine",
+          "items": [
+            {
+              "title": "Factures fournisseurs",
+              "text": "Les PDF reçus par e-mail sont lus et deviennent des lignes dans votre outil comptable.",
+              "usecase": "factures-fournisseurs"
+            },
+            {
+              "title": "Nouveaux contacts",
+              "text": "Une demande sur votre site crée la fiche dans le CRM, prévient la bonne personne et envoie un premier e-mail."
+            },
+            {
+              "title": "Rapports",
+              "text": "Les chiffres de la semaine sont rassemblés et envoyés à l'équipe, sans que personne ne compile un tableur."
+            }
+          ]
+        },
+        "proof": {
+          "text": "Notre démo traite des factures d'exemple, de la réception du PDF par e-mail jusqu'à la ligne dans l'outil comptable.",
+          "notice": [
+            "Les informations lues sur chaque facture.",
+            "La ligne créée, avec la facture jointe.",
+            "La facture marquée « À vérifier » quand quelque chose ne concorde pas."
+          ]
+        },
+        "deliverables": {
+          "title": "Ce que vous recevez",
+          "items": [
+            {
+              "title": "L'inventaire de vos saisies",
+              "text": "La liste des tâches manuelles repérées, et celles qui valent la peine d'être automatisées."
+            },
+            {
+              "title": "Les automatisations en production",
+              "text": "Vos outils reliés, avec une alerte à une personne en cas d'anomalie."
+            },
+            {
+              "title": "Un journal des exécutions",
+              "text": "Ce qui a tourné, quand, et avec quel résultat."
+            },
+            {
+              "title": "Une documentation simple",
+              "text": "Ce qui est automatisé, à quel moment, et comment le modifier."
+            },
+            {
+              "title": "La remise des accès",
+              "text": "Les comptes et accès utilisés vous appartiennent et vous sont remis."
+            }
+          ]
+        },
+        "process": {
+          "title": "Comment nous procédons",
+          "steps": [
+            {
+              "title": "Inventaire",
+              "text": "Nous passons en revue vos saisies récurrentes et choisissons avec vous celles à automatiser. Vous recevez une proposition écrite à prix fixe.",
+              "youProvide": "La liste de vos tâches répétitives, avec des exemples réels."
+            },
+            {
+              "title": "Connexion",
+              "text": "Nous relions vos outils. Chaque semaine, vous testez une version qui fonctionne.",
+              "youProvide": "Les accès aux outils concernés."
+            },
+            {
+              "title": "Essais sur des cas réels",
+              "text": "Les automatisations tournent sur vos vraies données, sous surveillance, et nous ajustons.",
+              "youProvide": "Un référent qui vérifie les résultats."
+            },
+            {
+              "title": "Mise en service",
+              "text": "Les automatisations remplacent la saisie manuelle. Nous remettons la documentation et les accès.",
+              "youProvide": "La validation finale de votre référent."
+            }
+          ]
+        },
+        "fit": {
+          "title": "Est-ce fait pour vous ?",
+          "forYouTitle": "C'est pour vous si",
+          "forYou": [
+            "Vous recopiez chaque semaine les mêmes informations entre plusieurs outils.",
+            "Vos outils vous conviennent, c'est le manque de liens entre eux qui coûte.",
+            "Vos tâches suivent des règles stables."
+          ],
+          "notForYouTitle": "Ce n'est pas pour vous si",
+          "notForYou": [
+            "Chaque cas demande une interprétation. Un agent IA sera plus adapté.",
+            "Vous changez d'outils tous les mois.",
+            "La tâche ne revient que quelques fois par an."
+          ]
+        },
+        "riskReversal": {
+          "title": "Ce que vous ne risquez pas",
+          "items": [
+            {
+              "title": "Pas de surprise sur le prix",
+              "text": "Le prix est fixe et écrit avant tout engagement. Si le périmètre doit changer, nous vous le disons avant, avec son impact sur le délai et le prix."
+            },
+            {
+              "title": "Vous payez ce que vous avez vu",
+              "text": "Le paiement se fait par étapes. Après l'acompte, chaque paiement correspond à une livraison que vous avez vue fonctionner."
+            },
+            {
+              "title": "Vous voyez l'outil avancer",
+              "text": "Chaque semaine, une version testable. Un écart se corrige tôt, pas à la livraison."
+            },
+            {
+              "title": "Vos accès restent les vôtres",
+              "text": "Les comptes et accès utilisés vous appartiennent. Vous pouvez les reprendre à tout moment."
+            }
+          ]
+        },
+        "faq": {
+          "title": "Vos questions sur l'automatisation",
+          "items": [
+            {
+              "q": "Nos outils peuvent-ils vraiment être reliés ?",
+              "a": "La plupart des logiciels courants peuvent être reliés, car ils permettent d'échanger des données. Quand un outil ne le permet pas, d'autres voies existent souvent, comme un export de fichier ou la lecture d'un e-mail. DoopDrex vérifie la faisabilité au cadrage, avant que vous vous engagiez."
+            },
+            {
+              "q": "Quelle différence avec un agent IA ?",
+              "a": "Une automatisation suit des règles fixes, alors qu'un agent IA lit et interprète des demandes qui varient. Si vos tâches suivent toujours les mêmes règles, l'automatisation suffit et coûte moins cher à faire tourner. Les deux peuvent aussi se combiner dans un même processus.",
+              "link": {
+                "href": "guide",
+                "id": "agent-ia-ou-automatisation",
+                "label": "Agent IA ou automatisation : le comparatif"
+              }
+            },
+            {
+              "q": "Combien coûte une automatisation ?",
+              "a": "Le prix d'une automatisation dépend du nombre d'outils à relier, du nombre de règles et de cas particuliers, et du volume de données traitées. DoopDrex n'affiche pas de tarif : après l'appel découverte, vous recevez un prix fixe, écrit avant tout engagement. Les éventuels services facturés au volume sont estimés à part."
+            },
+            {
+              "q": "Y a-t-il des coûts récurrents ?",
+              "a": "Certaines automatisations entraînent un coût récurrent, car elles passent par des services facturés selon le volume. Ce coût est estimé dans la proposition écrite, à part du prix du projet. Le suivi mensuel est facultatif."
+            },
+            {
+              "q": "Que se passe-t-il si l'un de nos outils change ?",
+              "a": "Quand l'un de vos outils change, une connexion peut s'interrompre, et une alerte prévient alors une personne. Le suivi mensuel couvre l'adaptation des connexions. Sans suivi, l'adaptation fait l'objet d'un prix fixe écrit."
+            },
+            {
+              "q": "Travaillez-vous avec des entreprises à l'étranger ?",
+              "a": "Oui, DoopDrex travaille entièrement à distance avec des entreprises francophones et anglophones, quel que soit leur pays. Les échanges se font en français ou en anglais, par écrit et en visio, sur des créneaux compatibles avec votre fuseau horaire. Le contrat reprend la proposition écrite : périmètre, prix fixe, étapes de paiement et propriété de ce qui est livré."
+            }
+          ]
+        },
+        "related": {
+          "title": "À associer avec"
+        },
+        "cta": {
+          "title": "Quelle saisie voudriez-vous ne plus jamais faire ?",
+          "text": "Apportez la liste de ce que votre équipe recopie chaque semaine. Nous vous dirons ce qui peut être automatisé, et ce qui ne vaut pas la peine.",
+          "button": "Repérer ce qui peut être automatisé",
+          "microcopy": "30 min en visio · gratuit · en français ou en anglais"
+        },
+        "definition": {
+          "question": "Qu'est-ce que l'automatisation des processus ?",
+          "answer": "L'automatisation des processus consiste à relier les logiciels d'une entreprise pour que les informations circulent seules, selon des règles fixes, sans recopie manuelle. Au Québec, on parle aussi d'automatisation des processus d'affaires. Elle s'applique aux formulaires, e-mails, factures ou fiches CRM. DoopDrex automatise les tâches répétitives avec les outils que vous utilisez déjà, et prévient une personne en cas d'anomalie."
+        },
+        "serviceType": "Automatisation des processus d'entreprise",
+        "audienceType": "PME, startups et organisations francophones et anglophones"
+      },
+      "sites-web": {
+        "name": "Sites web",
+        "promise": "Un site qui vous apporte des clients, pas seulement des visites.",
+        "summary": "Rapide, bilingue, et pensé pour convaincre en quelques secondes.",
+        "meta": {
+          "title": "Création de site web bilingue français-anglais",
+          "description": "Création de site web bilingue français-anglais, rapide et écrit pour transformer vos visiteurs en demandes de contact. Textes écrits avec vous, prix fixe."
+        },
+        "hero": {
+          "title": "Un site web bilingue qui transforme vos visiteurs en demandes de contact.",
+          "lead": "En quelques secondes, le visiteur comprend ce que vous faites, pour qui, et pourquoi vous choisir, dans sa langue. Puis chaque page le mène vers la même action : vous écrire.",
+          "audience": "Pour les entreprises de services dont le site ne transforme pas ses visiteurs en demandes de contact.",
+          "assurances": [
+            "Textes écrits avec vous, en deux langues",
+            "Prix fixe écrit avant de commencer",
+            "Site, accès et contenus à vous"
+          ]
+        },
+        "symptoms": {
+          "title": "Vous vous reconnaissez ?",
+          "items": [
+            {
+              "title": "Un site vitrine, sans plus",
+              "text": "Il présente l'entreprise, mais ne dit pas clairement ce que vous faites, pour qui, et pourquoi vous choisir."
+            },
+            {
+              "title": "Lent sur mobile",
+              "text": "Les visiteurs repartent avant que la page s'affiche."
+            },
+            {
+              "title": "Une seule langue, ou une traduction approximative",
+              "text": "Vos clients étrangers sentent tout de suite que le site n'a pas été écrit pour eux."
+            }
+          ]
+        },
+        "cost": {
+          "title": "Ce que cela coûte vraiment",
+          "text": "Un site flou ne fait pas fuir les visiteurs bruyamment : ils repartent sans rien dire. Vous expliquez alors vos offres une à une, par e-mail ou au téléphone, à des prospects mal orientés, pendant que les bons ne vous écrivent jamais.",
+          "hoursLabel": "Heures par semaine passées à expliquer vos offres à des prospects, un par un"
+        },
+        "outcomes": {
+          "title": "Ce qui change pour vos visiteurs",
+          "items": [
+            {
+              "before": "Le visiteur doit deviner ce que vous faites.",
+              "after": "Il le comprend en quelques secondes, dans sa langue."
+            },
+            {
+              "before": "Les demandes arrivent sans contexte.",
+              "after": "Le formulaire recueille ce dont vous avez besoin pour bien répondre."
+            },
+            {
+              "before": "Le site sert de carte de visite.",
+              "after": "Chaque page mène vers une action précise."
+            }
+          ],
+          "measure": "Au cadrage, nous fixons ensemble l'indicateur qui dira si le site fait son travail : par exemple le nombre de demandes de contact reçues, ou la part de demandes qui correspondent à vos offres."
+        },
+        "useCases": {
+          "title": "Pour qui, et pour quoi",
+          "items": [
+            {
+              "title": "Entreprises de services",
+              "text": "Un site qui explique vos offres et amène les bons prospects jusqu'au rendez-vous."
+            },
+            {
+              "title": "Lancement d'une offre",
+              "text": "Une page dédiée, rapide à mettre en ligne, pour tester un nouveau service."
+            },
+            {
+              "title": "Ouverture à l'international",
+              "text": "Une version anglaise ou française naturelle pour vous adresser à des clients à l'étranger."
+            }
+          ]
+        },
+        "deliverables": {
+          "title": "Ce que vous recevez",
+          "items": [
+            {
+              "title": "Une note de cadrage",
+              "text": "Vos offres, vos cibles, le parcours du visiteur et l'indicateur de réussite."
+            },
+            {
+              "title": "Les textes en français et en anglais",
+              "text": "Écrits pour chaque public, et validés avec vous."
+            },
+            {
+              "title": "Le site en ligne",
+              "text": "Rapide, adapté au mobile, avec un formulaire de contact."
+            },
+            {
+              "title": "Les bases du référencement",
+              "text": "Titres, descriptions et structure pensés pour les moteurs de recherche, dans les deux langues."
+            },
+            {
+              "title": "La remise des accès",
+              "text": "Nom de domaine, hébergement et contenus vous appartiennent."
+            }
+          ]
+        },
+        "process": {
+          "title": "Comment nous procédons",
+          "steps": [
+            {
+              "title": "Cadrage",
+              "text": "Nous clarifions vos offres, vos cibles et ce que doit faire le visiteur. Vous recevez une proposition écrite à prix fixe.",
+              "youProvide": "Votre site actuel et ce que vous savez de vos clients."
+            },
+            {
+              "title": "Textes",
+              "text": "Nous écrivons les textes avec vous, dans les deux langues.",
+              "youProvide": "Une relecture de chaque version."
+            },
+            {
+              "title": "Construction",
+              "text": "Le site prend forme. Chaque semaine, vous en testez une version en ligne.",
+              "youProvide": "Vos retours, votre logo et vos visuels."
+            },
+            {
+              "title": "Mise en ligne",
+              "text": "Le site est publié, et nous vous remettons les accès.",
+              "youProvide": "L'accès à votre nom de domaine."
+            }
+          ]
+        },
+        "fit": {
+          "title": "Est-ce fait pour vous ?",
+          "forYouTitle": "C'est pour vous si",
+          "forYou": [
+            "Vous vendez des services à des entreprises, dans une langue ou deux.",
+            "Votre site actuel n'apporte pas de demandes, ou pas les bonnes.",
+            "Vous voulez un site rapide, centré sur une action."
+          ],
+          "notForYouTitle": "Ce n'est pas pour vous si",
+          "notForYou": [
+            "Vous avez besoin d'une boutique en ligne complète.",
+            "Vous cherchez un nouveau design, sans travail sur le message.",
+            "Vous avez besoin d'un site en quelques jours, sans cadrage."
+          ]
+        },
+        "riskReversal": {
+          "title": "Ce que vous ne risquez pas",
+          "items": [
+            {
+              "title": "Pas de surprise sur le prix",
+              "text": "Le prix est fixe et écrit avant tout engagement. Si le périmètre doit changer, nous vous le disons avant, avec son impact sur le délai et le prix."
+            },
+            {
+              "title": "Vous payez ce que vous avez vu",
+              "text": "Le paiement se fait par étapes. Après l'acompte, chaque paiement correspond à une livraison que vous avez vue fonctionner."
+            },
+            {
+              "title": "Rien n'est publié sans vous",
+              "text": "Chaque texte et chaque page sont validés par vous avant la mise en ligne."
+            },
+            {
+              "title": "Tout vous appartient",
+              "text": "Le code, les accès et les données sont à vous. Vous restez libre de travailler avec nous ou avec quelqu'un d'autre."
+            }
+          ]
+        },
+        "faq": {
+          "title": "Vos questions sur votre site",
+          "items": [
+            {
+              "q": "Pouvez-vous reprendre notre site existant ?",
+              "a": "Oui, DoopDrex peut reprendre votre site existant : nous gardons ce qui fonctionne déjà et refaisons ce qui freine vos visiteurs."
+            },
+            {
+              "q": "Pourrons-nous modifier le site nous-mêmes ?",
+              "a": "La possibilité de modifier le site vous-mêmes se décide au départ, selon vos besoins. Soit vous disposez d'un moyen simple de modifier les textes, soit DoopDrex fait les modifications dans le cadre du suivi."
+            },
+            {
+              "q": "Rédigez-vous les textes ?",
+              "a": "Oui, DoopDrex rédige les textes du site avec vous, en français et en anglais. Vous connaissez votre métier, nous savons le dire simplement. Vous validez chaque texte avant la mise en ligne."
+            },
+            {
+              "q": "Garantissez-vous un bon référencement ?",
+              "a": "Personne ne peut honnêtement garantir un classement dans les moteurs de recherche. DoopDrex pose de bonnes bases : un site rapide, une structure claire, des titres et des descriptions soignés dans les deux langues. La suite dépend de votre contenu et de votre marché dans la durée."
+            },
+            {
+              "q": "Comment travailler ensemble avec le décalage horaire ?",
+              "a": "Le décalage horaire pose peu de problèmes, car l'essentiel du travail se fait par écrit et sur des versions en ligne que vous consultez quand vous le souhaitez. Les appels sont fixés sur un créneau qui convient à vos horaires."
+            },
+            {
+              "q": "Travaillez-vous avec des entreprises à l'étranger ?",
+              "a": "Oui, DoopDrex travaille entièrement à distance avec des entreprises francophones et anglophones, quel que soit leur pays. Les échanges se font en français ou en anglais, par écrit et en visio, sur des créneaux compatibles avec votre fuseau horaire. Le contrat reprend la proposition écrite : périmètre, prix fixe, étapes de paiement et propriété de ce qui est livré."
+            }
+          ]
+        },
+        "related": {
+          "title": "À associer avec"
+        },
+        "cta": {
+          "title": "Que devrait faire un visiteur en arrivant sur votre site ?",
+          "text": "Indiquez-nous l'adresse de votre site actuel. Nous regarderons ce qui empêche vos visiteurs de vous écrire, et ce qu'il faudrait changer.",
+          "button": "Parler de votre site",
+          "microcopy": "30 min en visio · gratuit · en français ou en anglais"
+        },
+        "definition": {
+          "question": "Qu'est-ce qu'un site bilingue pensé pour convertir ?",
+          "answer": "Un site bilingue pensé pour convertir est un site rédigé séparément en français et en anglais, dont chaque page mène le visiteur vers une action précise, comme une demande de contact. Il se distingue d'un site vitrine par un message clair, un affichage rapide et un parcours construit autour de cette action. DoopDrex écrit les textes avec vous, dans les deux langues, puis construit le site."
+        },
+        "serviceType": "Création de sites web bilingues",
+        "audienceType": "Entreprises de services francophones et anglophones"
+      },
+      "suivi": {
+        "name": "Suivi",
+        "promise": "Votre outil reste rapide, sûr et à jour.",
+        "summary": "Mises à jour, sauvegardes et petites évolutions, pour un montant mensuel fixe.",
+        "meta": {
+          "title": "Maintenance logicielle à forfait mensuel fixe",
+          "description": "Maintenance de logiciel, d'automatisation ou de site : mises à jour, sauvegardes vérifiées, petites évolutions. Forfait mensuel fixe, sans obligation."
+        },
+        "hero": {
+          "title": "Maintenance et suivi de votre logiciel : il fonctionne, vous n'y pensez plus.",
+          "lead": "Un logiciel livré n'est pas un logiciel terminé. Chaque mois, nous tenons votre outil à jour, sauvegardons vos données et faisons les petites évolutions que votre équipe demande.",
+          "audience": "Pour les entreprises qui utilisent un outil, une automatisation ou un site, et qui préfèrent ne pas s'en occuper.",
+          "assurances": [
+            "Montant mensuel fixe et écrit",
+            "Facultatif",
+            "Code, accès et données restent à vous"
+          ]
+        },
+        "symptoms": {
+          "title": "Vous vous reconnaissez ?",
+          "items": [
+            {
+              "title": "Les mises à jour attendent",
+              "text": "Personne ne s'en occupe, jusqu'au jour où quelque chose casse."
+            },
+            {
+              "title": "Des sauvegardes incertaines",
+              "text": "Vous ne savez pas si vos données sont sauvegardées, ni comment les récupérer."
+            },
+            {
+              "title": "Chaque retouche devient un projet",
+              "text": "Ajouter un champ demande de retrouver un prestataire et de négocier un devis."
+            }
+          ]
+        },
+        "cost": {
+          "title": "Ce que cela coûte vraiment",
+          "text": "Un outil négligé ne tombe pas en panne tout de suite. Il prend du retard sur les mises à jour, ralentit, et finit par lâcher au mauvais moment. Votre équipe revient alors aux tableurs, et le temps gagné est perdu.",
+          "hoursLabel": "Heures par semaine passées à gérer les mises à jour, les incidents et les petites demandes"
+        },
+        "outcomes": {
+          "title": "Ce qui change pour vous",
+          "items": [
+            {
+              "before": "Les mises à jour sont repoussées.",
+              "after": "Elles sont faites régulièrement, sans que vous ayez à les demander."
+            },
+            {
+              "before": "Vous espérez que les sauvegardes fonctionnent.",
+              "after": "Elles sont faites, et leur restauration est vérifiée."
+            },
+            {
+              "before": "Chaque petite demande attend un devis.",
+              "after": "Elle est traitée dans le cadre du suivi, dans la limite prévue par écrit."
+            }
+          ],
+          "measure": "Au début du suivi, nous fixons ensemble ce qui sera surveillé et l'indicateur qui dira si l'outil se porte bien : par exemple le délai de traitement des petites demandes."
+        },
+        "useCases": {
+          "title": "Quand le suivi prend le relais",
+          "items": [
+            {
+              "title": "Après un logiciel sur mesure",
+              "text": "Votre plateforme continue d'évoluer au rythme de votre équipe."
+            },
+            {
+              "title": "Après une automatisation",
+              "text": "Si l'un de vos outils change, nous adaptons la connexion."
+            },
+            {
+              "title": "Après un site web",
+              "text": "Textes, pages et offres restent à jour, sans que vous ayez à vous en occuper."
+            }
+          ]
+        },
+        "proof": {
+          "text": "La plateforme livrée pour une association est le type d'outil que le suivi garde en bon état.",
+          "notice": [
+            "Les données des participants, à sauvegarder.",
+            "Les envois d'e-mails, qui doivent continuer à fonctionner.",
+            "Les petites évolutions d'une édition à l'autre."
+          ]
+        },
+        "deliverables": {
+          "title": "Ce que vous recevez",
+          "items": [
+            {
+              "title": "Un contrat de suivi écrit",
+              "text": "Ce qui est couvert, la limite des petites évolutions et le montant mensuel."
+            },
+            {
+              "title": "Des mises à jour",
+              "text": "Les composants de votre outil sont tenus à jour pour qu'il reste sûr et compatible."
+            },
+            {
+              "title": "Des sauvegardes vérifiées",
+              "text": "Vos données sont sauvegardées, et nous vérifions qu'elles peuvent être restaurées."
+            },
+            {
+              "title": "Des petites évolutions",
+              "text": "Un champ à ajouter, un e-mail à reformuler, un rapport à ajuster, dans la limite prévue."
+            },
+            {
+              "title": "Un compte rendu",
+              "text": "Ce qui a été fait, et ce qui mérite votre attention."
+            }
+          ]
+        },
+        "process": {
+          "title": "Comment cela fonctionne",
+          "steps": [
+            {
+              "title": "État des lieux",
+              "text": "Nous passons en revue votre outil, ses accès et ce qui doit être surveillé.",
+              "youProvide": "Les accès à l'outil et à son hébergement."
+            },
+            {
+              "title": "Contrat écrit",
+              "text": "Le périmètre, la limite des petites évolutions et le montant mensuel fixe sont écrits.",
+              "youProvide": "Votre validation."
+            },
+            {
+              "title": "Entretien courant",
+              "text": "Mises à jour, sauvegardes et vérifications, sans que vous ayez à les demander.",
+              "youProvide": "Votre accord quand une mise à jour le nécessite."
+            },
+            {
+              "title": "Évolutions",
+              "text": "Vous envoyez vos demandes, nous les traitons dans la limite prévue. Au-delà, vous recevez d'abord une proposition écrite à prix fixe.",
+              "youProvide": "Vos demandes, par écrit."
+            }
+          ]
+        },
+        "fit": {
+          "title": "Est-ce fait pour vous ?",
+          "forYouTitle": "C'est pour vous si",
+          "forYou": [
+            "Votre activité dépend d'un outil, d'une automatisation ou d'un site.",
+            "Vous n'avez personne en interne pour s'en occuper.",
+            "Vous voulez un coût mensuel prévisible."
+          ],
+          "notForYouTitle": "Ce n'est pas pour vous si",
+          "notForYou": [
+            "Votre équipe technique s'en occupe déjà.",
+            "Vous avez besoin d'une intervention à toute heure, jour et nuit.",
+            "Vous prévoyez de refondre l'outil. Un nouveau projet sera plus adapté."
+          ]
+        },
+        "riskReversal": {
+          "title": "Ce que vous ne risquez pas",
+          "items": [
+            {
+              "title": "Un montant qui ne bouge pas",
+              "text": "Le montant mensuel est fixe et écrit. Il ne change pas sans votre accord."
+            },
+            {
+              "title": "Aucune obligation",
+              "text": "Le suivi est facultatif. Ce que nous avons livré fonctionne et vous appartient, avec ou sans lui."
+            },
+            {
+              "title": "Pas de surprise sur les évolutions",
+              "text": "Au-delà de la limite prévue, vous recevez une proposition écrite à prix fixe avant tout travail."
+            },
+            {
+              "title": "Tout vous appartient",
+              "text": "Le code, les accès et les données sont à vous. Vous restez libre de travailler avec nous ou avec quelqu'un d'autre."
+            }
+          ]
+        },
+        "faq": {
+          "title": "Vos questions sur le suivi",
+          "items": [
+            {
+              "q": "Le suivi est-il obligatoire ?",
+              "a": "Non, le suivi DoopDrex est facultatif. Ce que nous livrons vous appartient, et vous pouvez le confier à qui vous voulez. Le suivi est là pour ceux qui préfèrent ne pas y penser."
+            },
+            {
+              "q": "Pouvez-vous suivre un outil que vous n'avez pas construit ?",
+              "a": "DoopDrex peut suivre un outil qu'il n'a pas construit, après un état des lieux. Nous vous disons franchement ce que nous pouvons prendre en charge, et ce que nous ne pouvons pas."
+            },
+            {
+              "q": "Comment le montant mensuel est-il fixé ?",
+              "a": "Le montant mensuel du suivi dépend de votre outil et du volume d'évolutions prévu. Il est fixé par écrit et ne change pas d'un mois à l'autre sans votre accord."
+            },
+            {
+              "q": "Que se passe-t-il si nous arrêtons le suivi ?",
+              "a": "Si vous arrêtez le suivi, vous gardez tout : code, accès, données et documentation. Les conditions d'arrêt sont écrites dans le contrat de suivi."
+            },
+            {
+              "q": "Quand vos demandes sont-elles traitées ?",
+              "a": "Le suivi DoopDrex ne comprend pas d'intervention à toute heure. Les jours et horaires de traitement des demandes sont fixés dans le contrat de suivi, selon votre fuseau horaire."
+            },
+            {
+              "q": "Travaillez-vous avec des entreprises à l'étranger ?",
+              "a": "Oui, DoopDrex travaille entièrement à distance avec des entreprises francophones et anglophones, quel que soit leur pays. Les échanges se font en français ou en anglais, par écrit et en visio, sur des créneaux compatibles avec votre fuseau horaire. Le contrat reprend la proposition écrite : périmètre, prix fixe, étapes de paiement et propriété de ce qui est livré."
+            }
+          ]
+        },
+        "related": {
+          "title": "À associer avec"
+        },
+        "cta": {
+          "title": "Qui s'occupe de votre outil quand tout va bien ?",
+          "text": "Parlez-nous de l'outil, de l'automatisation ou du site que vous utilisez. Nous vous dirons ce qu'il faudrait surveiller, et ce qu'un suivi couvrirait.",
+          "button": "Parler du suivi",
+          "microcopy": "30 min en visio · gratuit · en français ou en anglais"
+        },
+        "definition": {
+          "question": "En quoi consiste le suivi d'un logiciel ?",
+          "answer": "Le suivi d'un logiciel, ou maintenance, regroupe les mises à jour, les sauvegardes et les petites évolutions qui gardent un outil sûr et utile après sa livraison. Sans suivi, un logiciel prend du retard sur ses mises à jour et finit par lâcher au mauvais moment. DoopDrex propose un suivi mensuel facultatif, à montant fixe et écrit, assuré par la personne qui connaît votre outil."
+        },
+        "serviceType": "Maintenance et suivi de logiciels",
+        "audienceType": "Entreprises qui utilisent un logiciel, une automatisation ou un site"
+      }
+    },
+    "common": {
+      "primaryCta": "Réserver un appel découverte",
+      "proofDelivered": "Voir le projet",
+      "proofDemo": "Voir la démo",
+      "demoLabel": "Démo sur données fictives",
+      "midCtaTitle": "Vous vous reconnaissez dans ces situations ?",
+      "midCtaButton": "En parler 30 minutes",
+      "relatedLink": "Voir l'offre",
+      "estimator": {
+        "title": "Combien d'heures cela représente-t-il ?",
+        "people": "Personnes concernées",
+        "resultLabel": "heures par an consacrées à cette tâche",
+        "note": "Ordre de grandeur calculé à partir de vos chiffres."
+      }
+    },
+    "chooser": {
+      "title": "Agent, automatisation ou logiciel : lequel vous faut-il ?",
+      "lead": "Trois situations fréquentes, et l'offre qui y répond. Si vous hésitez encore, l'appel découverte sert aussi à trancher.",
+      "items": [
+        {
+          "question": "Les mêmes demandes arrivent chaque jour, formulées chaque fois différemment.",
+          "answer": "Un agent IA lit, comprend et prépare la réponse. Votre équipe valide.",
+          "slug": "agents-ia"
+        },
+        {
+          "question": "Vous recopiez des informations identiques d'un outil à l'autre.",
+          "answer": "Une automatisation relie vos outils. L'information circule seule, selon des règles fixes.",
+          "slug": "automatisation"
+        },
+        {
+          "question": "Votre activité tient dans des tableurs partagés et des allers-retours d'e-mails.",
+          "answer": "Un logiciel sur mesure réunit vos données et vos étapes dans un seul outil.",
+          "slug": "logiciels-sur-mesure"
+        }
+      ]
+    },
+    "complementsTitle": "Pour compléter",
+    "visuals": {
+      "agents-ia": {
+        "title": "Demandes entrantes",
+        "meta": "triées à l'instant",
+        "rows": [
+          {
+            "quote": "Où en est ma livraison ?",
+            "tag": "Suivi commande",
+            "status": "Réponse prête"
+          },
+          {
+            "quote": "Puis-je décaler mon rendez-vous ?",
+            "tag": "Planning",
+            "status": "Réponse prête"
+          },
+          {
+            "quote": "Devis pour 40 unités, Société A",
+            "tag": "Commercial",
+            "status": "Transmis à l'équipe"
+          },
+          {
+            "quote": "Facture reçue en double",
+            "tag": "Comptabilité",
+            "status": "À valider"
+          }
+        ],
+        "draftLabel": "Réponse préparée",
+        "draft": "Bonjour, le doublon a bien été annulé.",
+        "approve": "Valider et envoyer",
+        "edit": "Modifier",
+        "note": "Rien ne part sans votre accord"
+      },
+      "logiciels-sur-mesure": {
+        "sources": [
+          "Tableur ventes_v7_FINAL",
+          "Formulaire d'inscription",
+          "E-mails de l'équipe"
+        ],
+        "title": "Votre activité",
+        "meta": "à jour · à l'instant",
+        "kpis": [
+          {
+            "value": "128",
+            "label": "Commandes en cours"
+          },
+          {
+            "value": "3",
+            "label": "En retard"
+          },
+          {
+            "value": "17",
+            "label": "À traiter aujourd'hui"
+          }
+        ],
+        "chartLabel": "Activité de la semaine",
+        "days": [
+          "L",
+          "M",
+          "M",
+          "J",
+          "V"
+        ],
+        "foot": "Une seule version, pour toute l'équipe"
+      },
+      "automatisation": {
+        "file": "Bon de commande reçu.pdf",
+        "title": "Enregistré dans vos outils",
+        "fields": [
+          [
+            "Client",
+            "Société A"
+          ],
+          [
+            "Référence",
+            "BC-0415"
+          ],
+          [
+            "Montant",
+            "2 015,00"
+          ],
+          [
+            "Échéance",
+            "30 jours"
+          ]
+        ],
+        "status": "Saisi automatiquement",
+        "foot": "Zéro ressaisie"
+      },
+      "sites-web": {
+        "url": "votre-entreprise.com",
+        "langs": [
+          "FR",
+          "EN"
+        ],
+        "headlines": [
+          "Votre savoir-faire, enfin clair.",
+          "Your expertise, clearly explained."
+        ],
+        "ctas": [
+          "Parlons de votre projet",
+          "Let's talk about your project"
+        ],
+        "toastTitle": "Nouvelle demande de contact",
+        "toastMeta": "depuis la version anglaise",
+        "badge": "Rapide sur mobile"
+      },
+      "suivi": {
+        "title": "Santé de votre outil",
+        "status": "Tout fonctionne",
+        "uptimeLabel": "30 derniers jours",
+        "log": [
+          [
+            "Aujourd'hui",
+            "Sauvegarde vérifiée"
+          ],
+          [
+            "Mardi",
+            "Mise à jour de sécurité appliquée"
+          ],
+          [
+            "Lundi",
+            "Petit correctif livré"
+          ],
+          [
+            "1er du mois",
+            "Compte rendu envoyé"
+          ]
+        ],
+        "foot": "Vous n'avez rien eu à faire"
+      }
+    }
+  },
+  "work": {
+    "indexTitle": "Réalisations et démos : agents IA et logiciels sur mesure en action.",
+    "indexLead": "Un projet livré, et deux démonstrations de ce que nos outils font concrètement. Chaque démo se teste en direct pendant l'appel découverte.",
+    "demoCta": "Tester en direct",
+    "items": {
+      "plateforme-evenement": {
+        "kind": "Projet livré · Association",
+        "title": "Un rassemblement entier, sans un seul tableur",
+        "summary": "Inscriptions, dortoirs, badges et e-mails réunis dans un seul outil pour une association.",
+        "context": {
+          "title": "Le contexte",
+          "text": "Une association organise chaque année un rassemblement. Chaque édition demande de gérer les inscriptions, l'hébergement en dortoirs, les badges et les e-mails aux participants."
+        },
+        "challenge": {
+          "title": "Le défi",
+          "points": [
+            "Recueillir les inscriptions et garder une liste de participants fiable jusqu'au dernier jour.",
+            "Attribuer les places en dortoir sans conflit ni doublon.",
+            "Préparer un badge pour chaque participant.",
+            "Informer chacun de son inscription et de son hébergement, sans envois manuels."
+          ]
+        },
+        "solution": {
+          "title": "Ce que nous avons construit",
+          "points": [
+            "Un formulaire d'inscription en ligne relié à une base de participants unique.",
+            "L'attribution des dortoirs, gérée directement dans l'outil.",
+            "Des badges générés automatiquement à partir des inscriptions.",
+            "Des e-mails envoyés aux participants depuis l'outil."
+          ]
+        },
+        "result": {
+          "title": "Le résultat",
+          "points": [
+            "Inscriptions, dortoirs, badges et e-mails gérés depuis un seul endroit.",
+            "Une liste de participants unique et à jour, partagée par l'équipe organisatrice.",
+            "Des badges et des e-mails produits à partir des inscriptions, sans saisie manuelle."
+          ]
+        },
+        "facts": [
+          {
+            "label": "Client",
+            "value": "Association (anonymisée)"
+          },
+          {
+            "label": "Type de projet",
+            "value": "Logiciel sur mesure"
+          },
+          {
+            "label": "Périmètre",
+            "value": "Inscriptions, dortoirs, badges, e-mails"
+          }
+        ],
+        "cta": {
+          "title": "Votre organisation tient encore dans des tableurs ?",
+          "text": "Racontez-nous comment votre équipe s'organise aujourd'hui. Nous verrons ensemble ce qu'un outil comme celui-ci changerait.",
+          "button": "Parler de votre organisation"
+        },
+        "metaDescription": "Une plateforme sur mesure qui réunit inscriptions, dortoirs, badges et e-mails d'un rassemblement associatif. Parlons du vôtre lors d'un appel gratuit."
+      },
+      "agent-support": {
+        "kind": "Démo",
+        "title": "Un agent qui répond au support client",
+        "summary": "Démonstration sur une boutique en ligne fictive. L'agent retrouve la commande, rédige la réponse et la soumet à votre équipe avant l'envoi.",
+        "steps": [
+          "Un client écrit : « Je n'ai toujours pas reçu ma commande. »",
+          "L'agent identifie le client et retrouve sa commande.",
+          "Il consulte le statut de livraison.",
+          "Il rédige une réponse précise, avec le lien de suivi.",
+          "Un membre de l'équipe relit, ajuste si besoin et valide l'envoi."
+        ],
+        "cta": {
+          "title": "Et sur vos propres demandes ?",
+          "text": "Pendant l'appel, nous lançons la démo devant vous et regardons quelles demandes de votre support un agent pourrait prendre en charge.",
+          "button": "Réserver une démo en direct"
+        },
+        "metaDescription": "Démo sur données fictives : un agent IA de support client retrouve la commande, rédige la réponse et attend votre validation. À tester en appel."
+      },
+      "factures": {
+        "kind": "Démo",
+        "title": "Des factures saisies sans les recopier",
+        "summary": "Démonstration sur des factures d'exemple. Les PDF reçus par e-mail deviennent des lignes propres dans votre outil comptable.",
+        "steps": [
+          "Une facture arrive en PDF dans une boîte e-mail dédiée.",
+          "Le document est lu : fournisseur, date, numéro, montants, TVA.",
+          "Une ligne est créée dans l'outil comptable, avec la facture jointe.",
+          "Si une information manque ou ne concorde pas, la facture est marquée « À vérifier » pour qu'une personne la contrôle."
+        ],
+        "cta": {
+          "title": "Combien de factures saisissez-vous chaque mois ?",
+          "text": "Pendant l'appel, nous lançons la démo devant vous et regardons comment la brancher sur votre outil comptable.",
+          "button": "Réserver une démo en direct"
+        },
+        "metaDescription": "Démo sur données fictives : les factures PDF reçues par e-mail deviennent des lignes comptables, sans recopie. À tester pendant l'appel découverte."
+      }
+    },
+    "visuals": {
+      "event": {
+        "title": "Participants",
+        "rows": [
+          [
+            "Participant 1",
+            "Bât. B · 12",
+            "Envoyé"
+          ],
+          [
+            "Participant 2",
+            "Bât. A · 4",
+            "Envoyé"
+          ],
+          [
+            "Participant 3",
+            "Bât. B · 7",
+            "À valider"
+          ],
+          [
+            "Participant 4",
+            "Bât. C · 2",
+            "Envoyé"
+          ]
+        ]
+      },
+      "support": {
+        "title": "Support · demande #4821",
+        "time": "il y a 12 s",
+        "message": "« Je n'ai toujours pas reçu ma commande. »",
+        "done": [
+          "Commande retrouvée · colis en retard",
+          "Réponse rédigée avec le lien de suivi"
+        ],
+        "pending": "En attente de validation"
+      },
+      "invoices": {
+        "title": "Factures reçues",
+        "time": "aujourd'hui",
+        "rows": [
+          [
+            "Facture_0412.pdf",
+            "1 240,00",
+            "Saisie"
+          ],
+          [
+            "Facture_0413.pdf",
+            "386,50",
+            "Saisie"
+          ],
+          [
+            "Facture_0414.pdf",
+            "2 015,00",
+            "Saisie"
+          ],
+          [
+            "Facture_0415.pdf",
+            "—",
+            "À vérifier"
+          ]
+        ]
+      }
+    },
+    "relatedOffer": "L'offre concernée"
+  },
+  "contact": {
+    "title": "Parlons de vos heures perdues.",
+    "lead": "Réservez un appel découverte de 30 minutes, gratuit et sans engagement. Dites-nous en quelques lignes ce qui fait perdre du temps à votre équipe : nous préparerons l'appel à partir de votre message.",
+    "expect": {
+      "title": "Ce qui se passe ensuite",
+      "points": [
+        "Nous lisons votre message et revenons vers vous pour fixer un créneau.",
+        "Pendant 30 minutes en visio, nous passons en revue les tâches qui reviennent chaque semaine dans votre équipe.",
+        "Vous repartez avec des pistes concrètes, même si nous ne travaillons pas ensemble.",
+        "Si un projet a du sens, vous recevez une proposition écrite : périmètre, prix fixe et date de livraison, avant tout engagement."
+      ]
+    },
+    "form": {
+      "name": "Votre nom",
+      "email": "E-mail professionnel",
+      "company": "Entreprise",
+      "message": "Ce qui fait perdre du temps à votre équipe",
+      "messagePlaceholder": "Par exemple : nous recopions chaque commande du formulaire vers un tableur, puis vers la facturation.",
+      "submit": "Demander mon appel découverte",
+      "sending": "Envoi en cours…",
+      "success": "Merci. Votre message est bien arrivé. Nous revenons vers vous pour fixer l'appel.",
+      "error": "L'envoi n'a pas abouti. Vérifiez votre connexion, puis réessayez dans un instant.",
+      "required": "Ce champ est requis.",
+      "invalidEmail": "Cette adresse e-mail ne semble pas valide.",
+      "offer": "Offre qui vous intéresse",
+      "offerUnsure": "Je ne sais pas encore",
+      "country": "Pays et fuseau horaire",
+      "language": "Langue de l'appel",
+      "optional": "facultatif",
+      "privacy": "Vos informations servent uniquement à répondre à votre demande. Voir notre <link>politique de confidentialité</link>."
+    },
+    "alternative": "Vous préférez l'e-mail ? Écrivez-nous à <mail>{email}</mail>.",
+    "booking": {
+      "title": "Vous préférez choisir le créneau vous-même ?",
+      "text": "Réservez directement un appel de 30 minutes dans notre agenda.",
+      "button": "Choisir un créneau"
+    }
+  },
+  "footer": {
+    "tagline": "Studio indépendant d'agents IA et de logiciels sur mesure, à distance, en français et en anglais.",
+    "rights": "Tous droits réservés.",
+    "legal": "Mentions légales",
+    "privacy": "Confidentialité",
+    "offersTitle": "Offres",
+    "resourcesTitle": "Ressources",
+    "studioTitle": "Le studio"
+  },
+  "notFound": {
+    "title": "Cette page n'existe pas.",
+    "text": "Le lien est peut-être ancien, ou l'adresse mal saisie. Le reste du site, lui, est bien là.",
+    "back": "Retour à l'accueil"
+  },
+  "legal": {
+    "noticeTitle": "Mentions légales",
+    "notice": [
+      {
+        "title": "Éditeur du site",
+        "text": "Le site DoopDrex est édité par [À COMPLÉTER : nom ou raison sociale], [À COMPLÉTER : statut juridique], dont le siège est situé [À COMPLÉTER : adresse]. Numéro d'immatriculation : [À COMPLÉTER : numéro d'immatriculation]. Contact : [À COMPLÉTER : adresse e-mail de contact]."
+      },
+      {
+        "title": "Responsable de la publication",
+        "text": "[À COMPLÉTER : nom du responsable de la publication]."
+      },
+      {
+        "title": "Hébergeur",
+        "text": "Le site est hébergé par [À COMPLÉTER : nom de l'hébergeur], [À COMPLÉTER : adresse de l'hébergeur]."
+      },
+      {
+        "title": "Propriété intellectuelle",
+        "text": "Les textes, visuels, logos et éléments graphiques de ce site appartiennent à DoopDrex, sauf mention contraire. Toute reproduction, totale ou partielle, sans autorisation écrite préalable est interdite."
+      }
+    ],
+    "privacyTitle": "Politique de confidentialité",
+    "privacy": [
+      {
+        "title": "Responsable du traitement",
+        "text": "Les données collectées sur ce site sont traitées par [À COMPLÉTER : nom ou raison sociale], éditeur du site. Contact : [À COMPLÉTER : adresse e-mail de contact]."
+      },
+      {
+        "title": "Données collectées",
+        "text": "Nous collectons uniquement les données que vous saisissez dans le formulaire de contact : votre nom, votre adresse e-mail, le nom de votre entreprise, votre message, l'offre qui vous intéresse, votre pays et fuseau horaire, et la langue souhaitée pour l'appel. Certains de ces champs sont facultatifs."
+      },
+      {
+        "title": "Utilisation",
+        "text": "Ces données servent uniquement à répondre à votre demande et à organiser l'appel découverte. Elles ne sont ni vendues, ni louées, ni utilisées à des fins publicitaires."
+      },
+      {
+        "title": "Base légale",
+        "text": "Le traitement repose sur votre demande : il est nécessaire pour y répondre avant tout éventuel contrat."
+      },
+      {
+        "title": "Destinataires",
+        "text": "Le contenu du formulaire nous est transmis par e-mail, par l'intermédiaire d'un prestataire d'envoi d'e-mails : [À COMPLÉTER : nom du prestataire et pays de traitement]. Il n'est communiqué à aucun autre tiers."
+      },
+      {
+        "title": "Durée de conservation",
+        "text": "Les messages reçus via le formulaire sont conservés [À COMPLÉTER : durée de conservation des demandes sans suite]. Si un projet démarre, les échanges sont conservés [À COMPLÉTER : durée de conservation pour les clients]."
+      },
+      {
+        "title": "Cookies et stockage local",
+        "text": "Ce site n'utilise aucun outil de mesure d'audience et aucun cookie publicitaire. Il dépose un seul cookie technique, qui mémorise la langue choisie. Le thème clair ou sombre est enregistré localement dans votre navigateur et ne nous est pas transmis."
+      },
+      {
+        "title": "Vos droits",
+        "text": "Vous pouvez demander l'accès à vos données, leur rectification, leur effacement, la limitation de leur traitement ou leur portabilité, et vous opposer à leur traitement. Écrivez-nous à [À COMPLÉTER : adresse e-mail de contact]. Vous pouvez aussi adresser une réclamation à [À COMPLÉTER : autorité de protection des données compétente]."
+      }
+    ],
+    "updated": "Dernière mise à jour : {date}"
+  },
+  "llms": {
+    "summary": "DoopDrex est un studio indépendant qui conçoit des agents IA et des logiciels sur mesure pour les PME, startups et organisations francophones et anglophones, à distance, en français ou en anglais. Chaque projet commence par un appel découverte gratuit de 30 minutes.",
+    "facts": [
+      "Offres : agents IA métier, logiciels sur mesure, automatisation, sites web bilingues, suivi mensuel.",
+      "Tout ce qui engage le client passe par une validation humaine.",
+      "Le client reçoit le code, les accès et les données de ce qui est livré.",
+      "Prix fixe écrit avant tout engagement ; aucun tarif public.",
+      "Une version testable chaque semaine pendant le projet.",
+      "Les données des clients ne servent pas à entraîner des modèles publics.",
+      "Travail entièrement à distance, en français ou en anglais."
+    ]
+  },
+  "about": {
+    "title": "DoopDrex, studio indépendant d'agents IA et de logiciels sur mesure",
+    "lead": "Un studio qui construit, pour les PME, startups et organisations, les outils qui confient le travail répétitif au logiciel. À distance, en français ou en anglais.",
+    "definition": {
+      "question": "Qu'est-ce que DoopDrex ?",
+      "answer": "DoopDrex est un studio indépendant qui conçoit des agents IA et des logiciels sur mesure pour les PME, startups et organisations francophones et anglophones. Le studio relie aussi les outils existants par l'automatisation, crée des sites web bilingues et assure leur suivi mensuel. Chaque projet commence par un appel découverte gratuit, suivi d'un prix fixe écrit. Le travail se fait entièrement à distance, en français ou en anglais, avec une version testable chaque semaine."
+    },
+    "facts": [
+      {
+        "label": "Langues",
+        "value": "Français, anglais"
+      },
+      {
+        "label": "Mode de travail",
+        "value": "Entièrement à distance"
+      },
+      {
+        "label": "Clients",
+        "value": "PME, startups, organisations"
+      },
+      {
+        "label": "Interlocuteur",
+        "value": "La personne qui construit"
+      }
+    ],
+    "story": {
+      "title": "Pourquoi DoopDrex existe-t-il ?",
+      "paragraphs": [
+        "DoopDrex existe parce que trop d'équipes passent leurs semaines à recopier, trier et relancer. Ce travail n'apparaît dans aucun budget, mais il coûte des heures, des prospects et de l'énergie à des personnes recrutées pour autre chose.",
+        "Les outils généralistes promettent de régler le problème, mais ils obligent souvent à changer sa façon de travailler. DoopDrex prend le chemin inverse : partir de la façon dont votre équipe travaille vraiment, puis construire l'outil exact qui lui manque.",
+        "Le studio est volontairement indépendant. Vous parlez à la personne qui construit votre outil, du premier appel à la mise en service, sans intermédiaire."
+      ]
+    },
+    "principles": {
+      "title": "Comment DoopDrex travaille",
+      "items": [
+        {
+          "title": "Un prix fixe, écrit avant de commencer",
+          "text": "Le périmètre, le prix et la date de livraison sont écrits avant tout engagement. Tout changement de périmètre est annoncé avant, avec son impact."
+        },
+        {
+          "title": "Une version testable chaque semaine",
+          "text": "Vous voyez l'outil avancer et le testez sur de vrais cas. Un écart se corrige tôt, pas à la livraison."
+        },
+        {
+          "title": "L'humain garde les décisions",
+          "text": "Tout ce qui engage votre entreprise passe par une validation humaine. Les outils préparent, votre équipe décide."
+        },
+        {
+          "title": "Tout vous appartient",
+          "text": "Le code, les accès et les données sont à vous. Vos données ne servent pas à entraîner des modèles publics."
+        }
+      ]
+    },
+    "faq": {
+      "title": "Questions sur le studio",
+      "items": [
+        {
+          "q": "Où êtes-vous basés ?",
+          "a": "DoopDrex travaille entièrement à distance, avec des clients francophones et anglophones. Les appels se font en visio et le suivi du projet par écrit, sur des créneaux compatibles avec votre fuseau horaire."
+        },
+        {
+          "q": "Avec quels pays travaillez-vous ?",
+          "a": "DoopDrex travaille avec des entreprises de tout pays, dès lors que les échanges peuvent se faire en français ou en anglais. Le contrat reprend la proposition écrite : périmètre, prix fixe, étapes de paiement et propriété de ce qui est livré."
+        },
+        {
+          "q": "Qui construit les outils ?",
+          "a": "Les outils DoopDrex sont construits par la personne qui est votre interlocuteur, du premier appel à la mise en service. Il n'y a pas d'intermédiaire entre vous et le travail."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Parlons de ce qui fait perdre du temps à votre équipe.",
+      "text": "Un appel de 30 minutes, gratuit et sans engagement, pour repérer ce qui peut être confié au logiciel chez vous.",
+      "button": "Réserver un appel découverte"
+    }
+  },
+  "guides": {
+    "indexTitle": "Guides pratiques sur les agents IA et l'automatisation",
+    "indexLead": "Des réponses claires aux questions que se posent les dirigeants avant de confier une tâche à un agent IA, à une automatisation ou à un logiciel sur mesure.",
+    "common": {
+      "updated": "Mis à jour le {date}",
+      "byline": "Par DoopDrex",
+      "takeawaysTitle": "L'essentiel",
+      "relatedTitle": "L'offre concernée",
+      "moreTitle": "Pour aller plus loin",
+      "faqTitle": "Questions fréquentes",
+      "readMore": "Lire le guide",
+      "relatedGuidesTitle": "Pour aller plus loin"
+    },
+    "items": {
+      "agent-ia-ou-automatisation": {
+        "meta": {
+          "title": "Agent IA ou automatisation : que choisir ?",
+          "description": "Agent IA ou automatisation : définitions, différences, coûts et exemples concrets pour choisir la bonne option selon la tâche à confier dans votre PME."
+        },
+        "title": "Agent IA ou automatisation : lequel choisir pour votre entreprise ?",
+        "answer": "Une automatisation convient aux tâches qui suivent toujours les mêmes règles, comme recopier une facture dans un logiciel comptable. Un agent IA convient aux demandes qui varient et doivent être lues avant d'être traitées, comme les messages de clients. Les deux se combinent souvent dans un même processus, chacun à sa place.",
+        "takeaways": [
+          "Une automatisation applique des règles fixes : quand ceci arrive, faire cela.",
+          "Un agent IA lit une demande, l'interprète et prépare une réponse ou une action.",
+          "Une automatisation coûte en général moins cher à faire tourner qu'un agent IA.",
+          "Un agent IA doit soumettre ce qui engage l'entreprise à une validation humaine.",
+          "Le bon point de départ est la tâche, pas la technologie."
+        ],
+        "sections": [
+          {
+            "title": "Qu'est-ce qu'une automatisation ?",
+            "answer": "Une automatisation est un enchaînement de règles fixes qui fait circuler une information d'un outil à l'autre sans intervention humaine.",
+            "paragraphs": [
+              "Un formulaire reçu crée une fiche dans le CRM. Une facture arrivée par e-mail devient une ligne dans le logiciel comptable. Un rapport se compile chaque lundi et part à l'équipe. Dans chaque cas, le déclencheur est clair, les étapes sont connues à l'avance et le résultat attendu ne varie pas.",
+              "C'est sa force : une automatisation est prévisible, rapide et peu coûteuse à faire tourner. C'est aussi sa limite : dès qu'un cas sort des règles prévues, elle s'arrête ou se trompe. D'où l'importance d'une alerte qui prévient une personne quand une donnée manque ou ne concorde pas."
+            ]
+          },
+          {
+            "title": "Qu'est-ce qu'un agent IA ?",
+            "answer": "Un agent IA est un logiciel qui lit une demande formulée librement, en comprend l'intention et prépare une réponse ou une action à partir des outils de l'entreprise.",
+            "paragraphs": [
+              "Là où une automatisation attend un format précis, un agent IA accepte la variété. Un client écrit « ma commande n'est pas arrivée », un autre « toujours rien reçu depuis lundi » : l'agent comprend qu'il s'agit de la même demande, retrouve la commande et rédige une réponse adaptée.",
+              "Cette souplesse a une contrepartie : un agent peut se tromper, comme une personne. Un agent IA métier bien conçu applique donc des règles écrites, sait quand s'abstenir et soumet ce qui engage l'entreprise à une validation humaine avant tout envoi."
+            ]
+          },
+          {
+            "title": "Comment savoir laquelle des deux convient à une tâche ?",
+            "answer": "Pour choisir, il faut savoir si la tâche demande de lire et d'interpréter, ou seulement de déplacer une information selon des règles connues.",
+            "paragraphs": [
+              "Si vous pouvez décrire la tâche par des phrases du type « quand X arrive, faire Y », une automatisation suffit. Si la tâche commence par « lire le message et comprendre ce que veut la personne », un agent IA est plus adapté. Quelques exemples courants :"
+            ],
+            "list": [
+              "Recopier un formulaire dans le CRM : automatisation.",
+              "Saisir des factures dont le format est connu : automatisation.",
+              "Répondre aux questions des clients sur leurs commandes : agent IA.",
+              "Qualifier des demandes de prospects rédigées librement : agent IA.",
+              "Trier des e-mails selon leur contenu : agent IA, souvent suivi d'une automatisation."
+            ]
+          },
+          {
+            "title": "Peut-on combiner un agent IA et une automatisation ?",
+            "answer": "Oui, un agent IA et une automatisation se combinent souvent dans un même processus, chacun prenant la partie qui lui convient.",
+            "paragraphs": [
+              "Exemple : un agent IA lit les demandes entrantes, repère les prospects sérieux et prépare une fiche. Une automatisation crée ensuite la fiche dans le CRM, prévient le commercial concerné et programme une relance. L'agent traite ce qui varie, l'automatisation ce qui ne varie pas.",
+              "Cette combinaison garde le coût d'usage sous contrôle, puisque l'agent n'intervient que là où la lecture est vraiment nécessaire. Elle rend aussi le processus plus lisible : chaque étape a un rôle clair et une trace consultable."
+            ]
+          },
+          {
+            "title": "Quel est le coût de chaque option ?",
+            "answer": "Une automatisation coûte en général moins cher à faire tourner qu'un agent IA, car elle ne consomme pas de traitement à chaque demande.",
+            "paragraphs": [
+              "Le coût de construction dépend dans les deux cas du nombre d'outils à relier, du nombre de règles et des cas particuliers. Un agent IA ajoute un coût d'usage lié au volume de demandes, à estimer avant de s'engager.",
+              "Chez DoopDrex, ces deux coûts figurent séparément dans la proposition écrite, avec un prix de projet fixe établi après l'appel découverte. Vous savez ainsi ce que coûte la construction, et ce que coûtera l'usage chaque mois."
+            ]
+          }
+        ],
+        "table": {
+          "title": "Agent IA et automatisation, côte à côte",
+          "columns": [
+            "Agent IA",
+            "Automatisation"
+          ],
+          "rows": [
+            {
+              "criterion": "Type de tâche",
+              "values": [
+                "Demandes variées, à interpréter",
+                "Règles fixes, format connu"
+              ]
+            },
+            {
+              "criterion": "Exemple",
+              "values": [
+                "Réponse à un client sur sa commande",
+                "Facture recopiée dans l'outil comptable"
+              ]
+            },
+            {
+              "criterion": "Prévisibilité",
+              "values": [
+                "Élevée, avec validation humaine",
+                "Très élevée"
+              ]
+            },
+            {
+              "criterion": "Coût d'usage",
+              "values": [
+                "Lié au volume de demandes",
+                "Faible en général"
+              ]
+            },
+            {
+              "criterion": "Cas qui sort de l'ordinaire",
+              "values": [
+                "Dossier transmis à une personne",
+                "Alerte envoyée à une personne"
+              ]
+            }
+          ]
+        },
+        "faq": [
+          {
+            "q": "Un agent IA peut-il remplacer toutes nos automatisations ?",
+            "a": "Un agent IA ne devrait pas remplacer une automatisation qui fonctionne. Pour une tâche à règles fixes, l'automatisation est plus prévisible et moins coûteuse à faire tourner. L'agent IA apporte de la valeur là où il faut lire et interpréter : c'est là qu'il faut le placer."
+          },
+          {
+            "q": "Faut-il changer d'outils pour automatiser ou utiliser un agent IA ?",
+            "a": "Ni l'automatisation ni un agent IA n'imposent de changer d'outils. Les deux se branchent sur vos logiciels actuels, comme votre messagerie, votre CRM ou votre logiciel comptable. DoopDrex vérifie au cadrage que chaque outil peut être relié, avant toute proposition."
+          },
+          {
+            "q": "Par quoi commencer ?",
+            "a": "Le meilleur point de départ est la tâche répétitive qui coûte le plus de temps à votre équipe chaque semaine. Si elle suit des règles fixes, commencez par l'automatiser. Si elle demande de lire des messages, un agent IA est plus adapté. L'appel découverte sert à faire ce tri avec vous."
+          },
+          {
+            "q": "Une automatisation peut-elle gérer les exceptions ?",
+            "a": "Une automatisation gère bien les exceptions prévues dans ses règles, mais pas celles que personne n'a anticipées. Pour ces cas, la bonne pratique est une alerte qui prévient une personne, plutôt qu'un traitement à l'aveugle. Si les exceptions sont fréquentes et variées, c'est le signe qu'un agent IA serait plus adapté."
+          }
+        ],
+        "cta": {
+          "title": "Agent ou automatisation : tranchons sur vos vraies tâches.",
+          "text": "Apportez la liste de ce que votre équipe fait en boucle. En une demi-heure, nous vous dirons ce qui relève d'une automatisation, d'un agent, ou d'aucun des deux.",
+          "button": "Faire le tri avec nous"
+        }
+      },
+      "combien-de-temps-agent-ia": {
+        "meta": {
+          "title": "Combien de temps pour créer un agent IA ?",
+          "description": "Les étapes pour créer un agent IA, ce qui allonge ou raccourcit le délai, et comment une date de livraison fiable se fixe après le cadrage du projet."
+        },
+        "title": "Combien de temps faut-il pour créer un agent IA ?",
+        "answer": "Le temps nécessaire pour créer un agent IA dépend surtout de trois facteurs : le nombre d'outils à connecter, la complexité des règles métier et la disponibilité d'exemples réels. Un projet bien cadré suit quatre étapes : cadrage, branchement, tests sur des dossiers réels et mise en service. La date de livraison se fixe après le cadrage.",
+        "takeaways": [
+          "Le délai dépend des outils à connecter, des règles et des exemples disponibles.",
+          "Le cadrage fixe la tâche, les règles et l'indicateur de réussite.",
+          "Une version testable chaque semaine permet de corriger tôt.",
+          "Les tests sur des dossiers réels sont l'étape à ne pas raccourcir.",
+          "Chez DoopDrex, la date de livraison est écrite dans la proposition."
+        ],
+        "sections": [
+          {
+            "title": "Quelles sont les étapes pour créer un agent IA ?",
+            "answer": "La création d'un agent IA suit quatre étapes : le cadrage, le branchement aux outils, les tests sur des dossiers réels et la mise en service.",
+            "paragraphs": [
+              "Chaque étape a sa propre durée, et c'est leur somme qui donne le délai total. Chez DoopDrex, l'équipe du client teste une version qui fonctionne chaque semaine pendant le branchement et les tests, ce qui évite les surprises au moment de la livraison."
+            ],
+            "list": [
+              "Cadrage : choisir la tâche, écrire les règles, fixer l'indicateur de réussite.",
+              "Branchement : connecter l'agent aux outils et aux données dont il a besoin.",
+              "Tests : faire traiter à l'agent des cas réels tirés de l'historique, mesurer, ajuster.",
+              "Mise en service : passer en production sous validation humaine et former l'équipe."
+            ]
+          },
+          {
+            "title": "Qu'est-ce qui allonge le délai d'un projet d'agent IA ?",
+            "answer": "Le délai d'un projet d'agent IA s'allonge surtout quand les outils sont difficiles à connecter, que les règles sont floues ou que les exemples réels manquent.",
+            "paragraphs": [
+              "Un outil qui ne permet pas d'échanger des données oblige à trouver une autre voie, comme la lecture d'e-mails ou un export de fichier. Des règles que personne n'a jamais écrites demandent du temps de clarification avec l'équipe.",
+              "Le manque d'exemples réels est un frein important. Sans historique de demandes et de réponses, l'agent ne peut pas être testé sérieusement avant la mise en service. Les facteurs les plus courants :"
+            ],
+            "list": [
+              "Plusieurs outils à connecter, ou un outil fermé.",
+              "Des règles métier implicites, connues d'une seule personne.",
+              "Plusieurs langues à couvrir.",
+              "Peu d'exemples réels de demandes et de réponses.",
+              "Une validation interne qui implique de nombreux interlocuteurs."
+            ]
+          },
+          {
+            "title": "Qu'est-ce qui permet d'aller plus vite ?",
+            "answer": "Un projet d'agent IA avance plus vite quand la tâche est précise, que les exemples sont prêts et qu'un référent est disponible pour relire les réponses.",
+            "paragraphs": [
+              "Commencer par une seule tâche bien délimitée, plutôt que par un agent qui ferait tout, réduit le cadrage et les tests. Préparer à l'avance une sélection de demandes réelles et des réponses de l'équipe évite des allers-retours.",
+              "La disponibilité d'un référent compte autant que le travail technique. C'est cette personne qui juge si les réponses de l'agent sont bonnes. Chaque semaine de retard dans ses retours retarde d'autant la mise en service.",
+              "Un décideur clairement identifié aide aussi : quand une seule personne peut valider les règles et les réponses, le projet n'attend pas un consensus."
+            ]
+          },
+          {
+            "title": "Pourquoi les tests sur des dossiers réels sont-ils indispensables ?",
+            "answer": "Les tests sur des dossiers réels montrent comment l'agent IA se comporte face aux vraies demandes de l'entreprise, avant qu'un client ne les voie.",
+            "paragraphs": [
+              "Un agent qui répond bien à des exemples inventés peut échouer sur un message réel, avec ses fautes, ses sous-entendus et ses cas particuliers. Les tests mesurent l'indicateur fixé au cadrage, par exemple la part de réponses validées sans modification.",
+              "Raccourcir cette étape fait gagner du temps sur le papier, et en fait souvent perdre après la mise en service. C'est l'étape qui donne à votre équipe la confiance nécessaire pour utiliser l'agent au quotidien."
+            ]
+          },
+          {
+            "title": "Comment DoopDrex fixe-t-il la date de livraison ?",
+            "answer": "DoopDrex fixe la date de livraison d'un agent IA après le cadrage, et l'écrit dans la proposition avec le périmètre et un prix fixe.",
+            "paragraphs": [
+              "La date dépend de ce que le cadrage a révélé : outils, règles, langues, exemples disponibles. Si un changement de périmètre la modifie en cours de route, il est annoncé avant, avec son impact sur le délai et le prix.",
+              "Pendant tout le projet, une version testable chaque semaine permet de voir où en est l'agent. Vous n'attendez pas la fin pour découvrir le résultat."
+            ]
+          }
+        ],
+        "faq": [
+          {
+            "q": "Peut-on voir l'agent avancer avant la fin du projet ?",
+            "a": "Oui, un agent IA DoopDrex se teste chaque semaine pendant sa construction. Le paiement suit des étapes liées aux livraisons que vous avez vues fonctionner : après l'acompte, vous payez à mesure que l'agent avance. Les démos présentées pendant l'appel découverte donnent aussi une idée concrète du résultat."
+          },
+          {
+            "q": "Que doit fournir notre équipe pendant le projet ?",
+            "a": "Votre équipe fournit trois choses : des exemples réels de demandes et de réponses, les accès aux outils concernés, et un référent qui relit les réponses de l'agent pendant les tests. Au moment de la mise en service, les personnes qui valideront les réponses sont formées."
+          },
+          {
+            "q": "Le délai change-t-il si l'agent doit parler plusieurs langues ?",
+            "a": "Oui, chaque langue supplémentaire allonge le projet d'agent IA, car elle doit être testée sur des cas réels avant la mise en service. Un agent en français et en anglais demande des exemples dans les deux langues. Le nombre de langues est fixé au cadrage."
+          },
+          {
+            "q": "Peut-on commencer petit et élargir ensuite ?",
+            "a": "Oui, commencer par une seule tâche puis élargir l'agent IA est souvent la meilleure approche. La première tâche permet de valider les règles, les accès et la confiance de l'équipe. Les tâches suivantes réutilisent ce socle et font l'objet d'une nouvelle proposition écrite, à prix fixe."
+          }
+        ],
+        "cta": {
+          "title": "Quand votre agent pourrait-il être en service ?",
+          "text": "Décrivez-nous la tâche et vos outils. Après le cadrage, vous recevez une date de livraison écrite, avec un prix fixe.",
+          "button": "Obtenir une date pour votre projet"
+        }
+      },
+      "agent-ia-vs-chatbot": {
+        "meta": {
+          "title": "Agent IA ou chatbot : quelle différence ?",
+          "description": "Agent IA métier ou chatbot : rôle, accès à vos outils, règles, validation humaine. Les différences concrètes, et quand un chatbot du marché suffit."
+        },
+        "title": "Agent IA ou chatbot : quelle différence pour une entreprise ?",
+        "answer": "Un chatbot répond à des questions dans une fenêtre de conversation, à partir des informations qu'on lui fournit. Un agent IA métier va plus loin : il consulte les outils de l'entreprise, applique ses règles et prépare une réponse ou une action, que l'équipe valide avant l'envoi. Le chatbot converse, l'agent traite la demande.",
+        "takeaways": [
+          "Un chatbot converse ; un agent IA métier traite une tâche de bout en bout.",
+          "L'agent consulte vos outils : commandes, dossiers, CRM.",
+          "L'agent applique des règles écrites et sait quand s'abstenir.",
+          "La validation humaine garde la main sur ce qui engage l'entreprise.",
+          "Un chatbot du marché suffit parfois, et c'est alors le bon choix."
+        ],
+        "sections": [
+          {
+            "title": "Qu'est-ce qu'un chatbot ?",
+            "answer": "Un chatbot est un programme qui répond aux messages d'un utilisateur dans une fenêtre de conversation, le plus souvent sur un site web ou une messagerie.",
+            "paragraphs": [
+              "Les premiers chatbots suivaient des arbres de questions prédéfinis. Les chatbots récents s'appuient sur l'IA et formulent des réponses plus naturelles, à partir d'une base de connaissances : pages d'aide, conditions de vente, questions fréquentes.",
+              "Leur rôle s'arrête en général à la conversation. Un chatbot généraliste n'a pas accès à la commande d'un client précis ni au dossier en cours, et ne déclenche pas d'action dans vos outils."
+            ]
+          },
+          {
+            "title": "Qu'est-ce qu'un agent IA métier ?",
+            "answer": "Un agent IA métier est un logiciel qui traite une tâche précise d'une entreprise en lisant la demande, en consultant ses outils et en préparant une réponse ou une action.",
+            "paragraphs": [
+              "Face à « je n'ai pas reçu ma commande », un agent IA métier identifie le client, retrouve la commande, vérifie le statut de livraison et rédige une réponse avec le lien de suivi. Il ne se contente pas de dire où trouver l'information : il va la chercher.",
+              "Il applique des règles écrites avec l'entreprise : ce qu'il fait seul, ce qu'il soumet à validation, ce qu'il transmet à une personne. Et il garde une trace de chaque action dans un journal consultable."
+            ]
+          },
+          {
+            "title": "Quelles sont les différences concrètes ?",
+            "answer": "Les différences entre un chatbot et un agent IA métier portent sur l'accès aux outils, les règles appliquées, la validation humaine et le résultat produit.",
+            "paragraphs": [
+              "Un chatbot produit une réponse dans une conversation. Un agent produit un travail : une réponse préparée et vérifiée, une fiche complétée, un dossier trié. Le tableau ci-dessous résume les principaux écarts."
+            ]
+          },
+          {
+            "title": "Quand un chatbot du marché suffit-il ?",
+            "answer": "Un chatbot du marché suffit quand les questions sont générales et que les réponses se trouvent déjà dans vos pages d'aide.",
+            "paragraphs": [
+              "Horaires, délais de livraison standard, conditions de retour : pour ce type de questions, un outil prêt à l'emploi se met en place vite et coûte peu au départ. Construire un agent sur mesure pour cela serait une erreur, et DoopDrex vous le dira si c'est votre cas.",
+              "Un bon test : si la plupart des questions reçues se règlent en renvoyant vers une page existante, commencez par un chatbot. Si elles demandent de chercher une information dans vos outils, pensez agent."
+            ]
+          },
+          {
+            "title": "Quand faut-il un agent IA métier ?",
+            "answer": "Un agent IA métier devient nécessaire quand la réponse dépend d'informations propres à chaque client ou dossier, stockées dans vos outils.",
+            "paragraphs": [
+              "Statut d'une commande, état d'un dossier, historique d'un prospect, contenu d'un document reçu : dès que l'information doit être cherchée dans vos systèmes, un chatbot généraliste ne suffit plus.",
+              "C'est aussi le cas quand une erreur coûterait cher. Un agent métier soumet ses réponses à votre équipe avant l'envoi, ce qu'un chatbot public, qui répond en direct, ne fait généralement pas."
+            ]
+          }
+        ],
+        "table": {
+          "title": "Agent IA métier et chatbot, côte à côte",
+          "columns": [
+            "Agent IA métier",
+            "Chatbot"
+          ],
+          "rows": [
+            {
+              "criterion": "Rôle",
+              "values": [
+                "Traiter une tâche de bout en bout",
+                "Converser avec l'utilisateur"
+              ]
+            },
+            {
+              "criterion": "Accès à vos outils",
+              "values": [
+                "Oui : commandes, dossiers, CRM",
+                "Limité en général"
+              ]
+            },
+            {
+              "criterion": "Règles appliquées",
+              "values": [
+                "Les vôtres, écrites au cadrage",
+                "Paramètres de l'éditeur"
+              ]
+            },
+            {
+              "criterion": "Validation humaine",
+              "values": [
+                "Oui, pour tout ce qui engage",
+                "Rare, la réponse part en direct"
+              ]
+            },
+            {
+              "criterion": "Trace des actions",
+              "values": [
+                "Journal de chaque action",
+                "Historique des conversations"
+              ]
+            },
+            {
+              "criterion": "Mise en place",
+              "values": [
+                "Cadrage, branchement, tests",
+                "Rapide si l'outil couvre le besoin"
+              ]
+            }
+          ]
+        },
+        "faq": [
+          {
+            "q": "Un agent IA peut-il aussi répondre en direct, comme un chatbot ?",
+            "a": "Un agent IA peut répondre en direct aux demandes à faible risque, si votre entreprise le décide au cadrage. Tout ce qui engage votre entreprise reste soumis à une validation humaine. La frontière entre les deux est écrite dans les règles de l'agent et peut évoluer avec l'expérience."
+          },
+          {
+            "q": "Peut-on transformer notre chatbot actuel en agent IA ?",
+            "a": "Un chatbot existant peut parfois servir de point d'entrée à un agent IA métier, qui prend le relais pour les demandes nécessitant vos outils. La faisabilité dépend de l'outil en place. DoopDrex l'examine au cadrage, avant toute proposition."
+          },
+          {
+            "q": "Un agent IA utilise-t-il nos données pour s'entraîner ?",
+            "a": "Non, un agent IA DoopDrex n'utilise pas vos données pour entraîner des modèles publics. Elles servent uniquement à faire fonctionner votre agent. Le lieu et les conditions de traitement sont choisis au cadrage et écrits dans la note de cadrage."
+          },
+          {
+            "q": "Un agent IA peut-il recevoir les demandes du chat de notre site ?",
+            "a": "Un agent IA métier peut recevoir des demandes depuis le chat de votre site, comme depuis l'e-mail ou un outil de support. La différence tient à ce qu'il fait ensuite : il consulte vos outils et prépare une réponse vérifiée. Les réponses qui engagent l'entreprise passent par votre équipe."
+          }
+        ],
+        "cta": {
+          "title": "Chatbot ou agent : voyons ce que demandent vos clients.",
+          "text": "Pendant l'appel découverte, nous lançons notre démo d'agent de support et regardons quelles demandes de vos clients justifient un agent.",
+          "button": "Réserver une démo en direct"
+        }
+      },
+      "prix-agent-ia": {
+        "meta": {
+          "title": "Prix d'un agent IA : de quoi dépend-il ?",
+          "description": "Ce qui fait varier le prix d'un agent IA sur mesure : outils, règles, volume, langues, coût d'usage, et pourquoi un prix fixe écrit vous protège."
+        },
+        "title": "De quoi dépend le prix d'un agent IA ?",
+        "answer": "Le prix d'un agent IA sur mesure dépend de quatre facteurs principaux : le nombre d'outils à connecter, la complexité des règles métier, le volume de demandes et le nombre de langues. S'y ajoute un coût d'usage mensuel lié au volume. Chez DoopDrex, le prix du projet est fixe et écrit avant tout engagement.",
+        "takeaways": [
+          "Le prix d'un agent IA dépend surtout de la tâche, pas de la technologie.",
+          "Outils, règles, volume et langues sont les quatre grands facteurs.",
+          "Un coût d'usage mensuel s'ajoute au prix de construction.",
+          "Un prix fixe écrit protège des dépassements.",
+          "Commencer par une tâche précise limite le coût et le risque."
+        ],
+        "sections": [
+          {
+            "title": "Pourquoi n'y a-t-il pas de prix unique pour un agent IA ?",
+            "answer": "Il n'existe pas de prix unique pour un agent IA, parce que chaque agent est construit pour une tâche, des outils et des règles propres à une entreprise.",
+            "paragraphs": [
+              "Un agent qui répond aux questions de livraison d'une seule boutique en ligne n'a rien à voir avec un agent qui qualifie des prospects dans trois langues et met à jour un CRM. Un tarif affiché serait soit trop élevé pour le premier, soit trompeur pour le second.",
+              "C'est pourquoi DoopDrex n'affiche pas de prix. Le prix est établi après l'appel découverte, une fois la tâche comprise, puis écrit dans une proposition avant tout engagement.",
+              "L'appel découverte est gratuit et sans engagement : obtenir un vrai prix ne vous coûte qu'une demi-heure."
+            ]
+          },
+          {
+            "title": "Quels facteurs font varier le prix d'un agent IA ?",
+            "answer": "Le prix d'un agent IA varie selon le nombre d'outils à connecter, la complexité des règles, le volume de demandes, le nombre de langues et le niveau de validation attendu.",
+            "paragraphs": [
+              "Aucun de ces facteurs n'est lié à une technologie à la mode. Ils décrivent tous la tâche à accomplir, et c'est pour cela qu'un bon cadrage est la meilleure façon d'obtenir un prix juste."
+            ],
+            "list": [
+              "Outils : chaque outil à connecter, comme la messagerie, le CRM ou la base de commandes, demande un travail d'intégration.",
+              "Règles : plus les cas particuliers sont nombreux, plus le cadrage et les tests sont longs.",
+              "Volume : il influe surtout sur le coût d'usage mensuel.",
+              "Langues : chaque langue doit être testée sur des cas réels.",
+              "Validation : un espace de validation conçu pour votre équipe demande plus qu'une simple notification."
+            ]
+          },
+          {
+            "title": "Qu'est-ce que le coût d'usage d'un agent IA ?",
+            "answer": "Le coût d'usage d'un agent IA est la dépense récurrente liée aux services de traitement qu'il consomme à chaque demande, en plus du prix de construction.",
+            "paragraphs": [
+              "Ce coût augmente avec le volume de demandes et la longueur des textes traités. Il est en général facturé chaque mois par les fournisseurs de ces services.",
+              "Il doit être estimé avant de s'engager. Chez DoopDrex, il est calculé au cadrage à partir de vos volumes et figure dans la proposition écrite, séparément du prix du projet. Le suivi mensuel, qui couvre l'entretien de l'agent, reste facultatif."
+            ]
+          },
+          {
+            "title": "Comment éviter les mauvaises surprises sur le budget ?",
+            "answer": "Le meilleur moyen d'éviter les mauvaises surprises sur le budget d'un agent IA est d'obtenir un prix fixe écrit, un périmètre précis et un paiement par étapes.",
+            "paragraphs": [
+              "Un devis au temps passé fait porter le risque de dépassement par le client. Un prix fixe oblige le prestataire à cadrer sérieusement avant de s'engager.",
+              "Chez DoopDrex, le périmètre, le prix et la date sont écrits avant tout engagement. Tout changement de périmètre est annoncé avant, avec son impact. Après l'acompte, chaque paiement correspond à une livraison que vous avez vue fonctionner."
+            ]
+          },
+          {
+            "title": "Comment savoir si un agent IA est rentable ?",
+            "answer": "Un agent IA est rentable quand le temps qu'il libère vaut plus que son prix et son coût d'usage, sur une durée que vous jugez raisonnable.",
+            "paragraphs": [
+              "Le calcul commence par une donnée simple : les heures que votre équipe passe chaque semaine sur la tâche visée. Multipliées par le nombre de personnes concernées et par les semaines de l'année, elles donnent un ordre de grandeur.",
+              "S'y ajoutent des gains plus difficiles à chiffrer : des prospects qui reçoivent une réponse plus tôt, un savoir-faire qui ne dépend plus d'une seule personne, un recrutement que l'on peut repousser. L'indicateur de réussite fixé au cadrage permet de vérifier le résultat."
+            ]
+          }
+        ],
+        "faq": [
+          {
+            "q": "Pourquoi DoopDrex n'affiche-t-il pas de prix ?",
+            "a": "DoopDrex n'affiche pas de prix parce que chaque agent IA est construit pour une tâche et des outils différents, et qu'un tarif générique serait trompeur. Après l'appel découverte, vous recevez un prix fixe, écrit avant tout engagement. L'appel est gratuit et sans engagement."
+          },
+          {
+            "q": "Le prix peut-il augmenter en cours de projet ?",
+            "a": "Le prix d'un projet DoopDrex ne change pas sans votre accord. Si vous demandez un changement de périmètre, son impact sur le prix et le délai vous est annoncé avant tout travail. Vous décidez alors de l'intégrer ou non."
+          },
+          {
+            "q": "Comment se passe le paiement ?",
+            "a": "Le paiement d'un projet DoopDrex se fait par étapes : un acompte au démarrage, puis des paiements liés aux livraisons que vous avez vues fonctionner. Vous testez une version chaque semaine, ce qui vous permet de suivre précisément ce que vous payez."
+          },
+          {
+            "q": "Le coût d'usage peut-il exploser si le volume augmente ?",
+            "a": "Le coût d'usage d'un agent IA augmente avec le volume, mais il reste prévisible s'il a été estimé à partir de vos volumes réels. L'estimation figure dans la proposition écrite. Réserver l'agent aux demandes qui exigent vraiment une lecture garde ce coût sous contrôle."
+          }
+        ],
+        "cta": {
+          "title": "Quel serait le prix de votre agent ?",
+          "text": "Décrivez la tâche, vos outils et vos volumes. Après l'appel découverte, vous recevez un prix fixe, par écrit, avant tout engagement.",
+          "button": "Demander un prix fixe"
+        }
+      }
+    }
+  },
+  "glossary": {
+    "title": "Glossaire des agents IA et de l'automatisation",
+    "lead": "Les termes que vous croiserez en parlant d'agents IA, d'automatisation et de logiciel sur mesure, définis simplement.",
+    "offerLink": "Voir l'offre",
+    "terms": [
+      {
+        "id": "agent-ia",
+        "term": "Agent IA",
+        "definition": "Un agent IA est un logiciel qui lit une demande, en comprend l'intention et prépare une réponse ou une action de façon autonome.",
+        "text": "Un agent IA s'appuie sur un modèle de langage pour interpréter du texte libre. Il se distingue d'un programme classique par sa capacité à traiter des demandes qui ne suivent pas un format fixe. En entreprise, il est encadré par des règles écrites et par une validation humaine.",
+        "offer": "agents-ia"
+      },
+      {
+        "id": "agent-ia-metier",
+        "term": "Agent IA métier",
+        "definition": "Un agent IA métier est un agent IA conçu pour une tâche précise d'une entreprise, branché sur ses outils et soumis à ses règles.",
+        "text": "Contrairement à un assistant généraliste, un agent IA métier consulte les outils de l'entreprise, comme le CRM ou la base de commandes, et applique des règles écrites au cadrage. Il soumet ce qui engage l'entreprise à une validation humaine et garde une trace de chaque action.",
+        "offer": "agents-ia"
+      },
+      {
+        "id": "validation-humaine",
+        "term": "Validation humaine",
+        "definition": "La validation humaine est l'étape où une personne relit et approuve le travail d'un outil avant qu'il produise un effet, comme l'envoi d'un e-mail.",
+        "text": "On parle aussi d'humain dans la boucle. Dans un agent IA métier, elle porte sur tout ce qui engage l'entreprise : réponses aux clients, engagements commerciaux, modifications importantes. Elle limite le risque d'erreur et garde la décision aux personnes responsables.",
+        "offer": "agents-ia"
+      },
+      {
+        "id": "chatbot",
+        "term": "Chatbot",
+        "definition": "Un chatbot est un programme qui répond aux messages d'un utilisateur dans une fenêtre de conversation, à partir d'une base d'informations.",
+        "text": "Un chatbot généraliste converse, mais agit rarement dans les outils de l'entreprise. Il convient aux questions générales dont la réponse figure déjà dans des pages d'aide. Pour une demande qui dépend d'un dossier précis, un agent IA métier est plus adapté.",
+        "offer": "agents-ia"
+      },
+      {
+        "id": "hallucination",
+        "term": "Hallucination",
+        "definition": "Une hallucination est une réponse inventée par un modèle d'IA, présentée avec assurance alors qu'elle est fausse ou sans fondement.",
+        "text": "Les hallucinations viennent du fonctionnement même des modèles de langage, qui produisent le texte le plus probable plutôt qu'une vérité vérifiée. Un agent IA métier les limite en s'appuyant sur les données de l'entreprise, en s'abstenant quand il n'est pas sûr et en soumettant ses réponses à une validation humaine.",
+        "offer": "agents-ia"
+      },
+      {
+        "id": "qualification-de-prospects",
+        "term": "Qualification de prospects",
+        "definition": "La qualification de prospects consiste à évaluer chaque demande entrante pour savoir si elle correspond à votre offre et mérite un suivi prioritaire.",
+        "text": "Elle passe par quelques questions : besoin, taille, délai, budget, décideur. Un agent IA peut lire chaque demande, poser les questions manquantes, compléter la fiche dans le CRM et signaler les contacts prioritaires à l'équipe commerciale.",
+        "offer": "agents-ia"
+      },
+      {
+        "id": "journal-d-actions",
+        "term": "Journal d'actions",
+        "definition": "Un journal d'actions est l'historique consultable de tout ce qu'un agent IA ou une automatisation a fait, proposé ou transmis.",
+        "text": "Il permet de vérifier le travail de l'outil, de repérer une erreur et d'ajuster les règles. Il rend aussi le fonctionnement de l'outil compréhensible pour l'équipe, au lieu d'en faire une boîte noire.",
+        "offer": "agents-ia"
+      },
+      {
+        "id": "back-office",
+        "term": "Back-office",
+        "definition": "Le back-office désigne les tâches administratives qui font tourner une entreprise sans contact direct avec le client : saisie, classement, contrôle, suivi de dossiers.",
+        "text": "Ces tâches sont souvent répétitives et réparties entre plusieurs personnes. Elles se prêtent à l'automatisation quand elles suivent des règles fixes, et à un agent IA quand elles demandent de lire des documents ou des e-mails.",
+        "offer": "automatisation"
+      },
+      {
+        "id": "automatisation-des-processus",
+        "term": "Automatisation des processus",
+        "definition": "L'automatisation des processus consiste à faire exécuter par des logiciels, selon des règles fixes, des tâches répétitives jusque-là faites à la main.",
+        "text": "On parle aussi d'automatisation des processus d'affaires. Elle relie les outils d'une entreprise pour qu'une information saisie une fois circule partout où elle sert. Exemples : un formulaire qui crée une fiche CRM, une facture reçue par e-mail qui devient une ligne comptable.",
+        "offer": "automatisation"
+      },
+      {
+        "id": "connecteur",
+        "term": "Connecteur (intégration)",
+        "definition": "Un connecteur est un lien technique qui permet à deux logiciels d'échanger des données automatiquement.",
+        "text": "On parle aussi d'intégration. La plupart des logiciels courants proposent un moyen d'échanger des données. Quand ce n'est pas le cas, d'autres voies existent souvent, comme l'export de fichiers ou la lecture d'e-mails. Un connecteur bien conçu prévient une personne en cas d'échec.",
+        "offer": "automatisation"
+      },
+      {
+        "id": "logiciel-sur-mesure",
+        "term": "Logiciel sur mesure",
+        "definition": "Un logiciel sur mesure est une application conçue pour la façon de travailler d'une entreprise précise, au lieu d'un produit standard vendu à tous.",
+        "text": "Il réunit les données, les étapes et les validations d'une activité dans un seul outil. Il se justifie quand les logiciels du marché obligent à changer de méthode ou à empiler les abonnements. Chez DoopDrex, le client en reçoit le code, les accès et les données.",
+        "offer": "logiciels-sur-mesure"
+      },
+      {
+        "id": "logiciel-du-marche",
+        "term": "Logiciel du marché (SaaS)",
+        "definition": "Un logiciel du marché est un produit standard, souvent proposé en abonnement en ligne, utilisé par de nombreuses entreprises avec les mêmes fonctions.",
+        "text": "On le désigne souvent par le sigle SaaS, pour logiciel en tant que service. Il se met en place rapidement et coûte peu au départ. En contrepartie, l'entreprise s'adapte à l'outil, dépend des choix de l'éditeur et paie en général par utilisateur.",
+        "offer": "logiciels-sur-mesure"
+      },
+      {
+        "id": "plateforme-interne",
+        "term": "Plateforme interne",
+        "definition": "Une plateforme interne est un outil réservé à l'équipe d'une entreprise, qui centralise ses données et ses processus.",
+        "text": "Elle remplace souvent des tableurs partagés, des formulaires et des échanges d'e-mails. Chaque personne y accède selon son rôle. Bien conçue, elle devient la source unique d'information à jour pour toute l'équipe.",
+        "offer": "logiciels-sur-mesure"
+      },
+      {
+        "id": "portail-client",
+        "term": "Portail client",
+        "definition": "Un portail client est un espace en ligne où les clients d'une entreprise déposent des documents, suivent leurs dossiers et trouvent leurs informations sans écrire au support.",
+        "text": "Il réduit les demandes du type « où en est mon dossier ? ». Il se construit souvent comme une extension d'une plateforme interne, avec des droits d'accès propres à chaque client.",
+        "offer": "logiciels-sur-mesure"
+      },
+      {
+        "id": "site-bilingue",
+        "term": "Site bilingue",
+        "definition": "Un site bilingue est un site proposé en deux langues, chaque version étant rédigée pour son public plutôt que traduite mot à mot.",
+        "text": "Un site bilingue bien fait adapte le message, les exemples et le ton à chaque public. Pour le référencement, chaque langue a ses propres adresses et ses propres titres, reliés entre eux pour les moteurs de recherche.",
+        "offer": "sites-web"
+      },
+      {
+        "id": "maintenance-corrective-evolutive",
+        "term": "Maintenance corrective et évolutive",
+        "definition": "La maintenance corrective répare ce qui ne fonctionne plus ; la maintenance évolutive ajoute ou modifie des fonctions pour suivre les besoins.",
+        "text": "À ces deux volets s'ajoute l'entretien courant : mises à jour et sauvegardes. Un forfait de maintenance mensuel les regroupe souvent, avec une limite d'évolutions prévue par écrit.",
+        "offer": "suivi"
+      },
+      {
+        "id": "cadrage",
+        "term": "Cadrage",
+        "definition": "Le cadrage est la phase de début de projet où l'on définit par écrit le périmètre, les règles, le prix, la date de livraison et l'indicateur de réussite.",
+        "text": "Un bon cadrage évite la plupart des malentendus. Chez DoopDrex, il aboutit à une note de cadrage et à une proposition écrite à prix fixe, avant tout engagement. Il précise aussi ce que le client fournit : exemples, accès, référent.",
+        "offer": null
+      },
+      {
+        "id": "indicateur-de-reussite",
+        "term": "Indicateur de réussite",
+        "definition": "Un indicateur de réussite est la mesure, choisie avant le projet, qui dira si l'outil livré remplit son rôle.",
+        "text": "Pour un agent IA, ce peut être la part de réponses validées sans modification. Pour une automatisation, le nombre de saisies manuelles supprimées. Pour un site, le nombre de demandes de contact. Fixé au cadrage, il évite de juger le résultat à l'impression.",
+        "offer": null
+      },
+      {
+        "id": "preuve-de-concept",
+        "term": "Preuve de concept",
+        "definition": "Une preuve de concept est une première version limitée qui vérifie qu'une idée fonctionne avant d'investir dans un projet complet.",
+        "text": "Elle répond à une question précise : cette tâche peut-elle être confiée à un agent IA ou à une automatisation ? Les versions testables livrées chaque semaine jouent un rôle proche, car elles montrent tôt ce qui fonctionne.",
+        "offer": null
+      },
+      {
+        "id": "version-testable",
+        "term": "Version testable",
+        "definition": "Une version testable est une version de l'outil qui fonctionne déjà, livrée en cours de projet pour être essayée sur de vrais cas.",
+        "text": "Livrer une version testable chaque semaine permet au client de voir l'outil avancer, de donner son avis tôt et de corriger un écart avant la livraison. C'est l'inverse d'un projet livré d'un bloc à la fin.",
+        "offer": null
+      },
+      {
+        "id": "mise-en-production",
+        "term": "Mise en production",
+        "definition": "La mise en production est le moment où un outil passe de la phase de test à l'usage réel par l'équipe ou par les clients.",
+        "text": "Elle s'accompagne d'une formation, d'un guide d'exploitation et, pour un agent IA, d'une validation humaine active dès le premier jour. Les anciens fichiers ou processus sont alors remplacés.",
+        "offer": null
+      }
+    ]
+  },
+  "useCasePages": {
+    "common": {
+      "proofLink": "Voir la démo"
+    },
+    "support-client": {
+      "meta": {
+        "title": "Agent IA pour le support client",
+        "description": "Un agent IA de support client qui retrouve la commande, rédige la réponse et la soumet à votre équipe. Démo en direct pendant l'appel découverte."
+      },
+      "title": "Agent IA pour le support client, avec validation humaine",
+      "answer": "Un agent IA pour le support client lit chaque message, retrouve la commande ou le dossier dans vos outils et rédige une réponse précise. Votre équipe relit, ajuste si besoin et valide l'envoi. L'agent prépare le travail répétitif ; les décisions et la relation client restent humaines.",
+      "situation": {
+        "title": "Les demandes qu'il prend en charge",
+        "items": [
+          {
+            "title": "Où est ma commande ?",
+            "text": "L'agent retrouve la commande, vérifie le statut de livraison et prépare une réponse avec le lien de suivi."
+          },
+          {
+            "title": "Modifier une commande ou un compte",
+            "text": "Il identifie le client, vérifie ce qui est possible selon vos règles et prépare la réponse ou l'action."
+          },
+          {
+            "title": "Questions sur vos conditions",
+            "text": "Retours, délais, garanties : il répond à partir de vos propres règles, pas d'informations générales."
+          }
+        ]
+      },
+      "howItWorks": {
+        "title": "Comment fonctionne un agent IA de support client ?",
+        "steps": [
+          "Un client écrit, par e-mail ou dans votre outil de support.",
+          "L'agent identifie le client et retrouve sa commande ou son dossier.",
+          "Il consulte les informations utiles, comme le statut de livraison.",
+          "Il rédige une réponse précise, dans la langue du client.",
+          "Un membre de l'équipe relit, ajuste si besoin et valide l'envoi.",
+          "L'action est enregistrée dans le journal."
+        ]
+      },
+      "staysHuman": {
+        "title": "Ce qui reste entre les mains de votre équipe",
+        "text": "Votre équipe valide chaque réponse qui engage l'entreprise avant son envoi. Les cas sensibles, comme une réclamation tendue ou un geste commercial, sont transmis directement à une personne. Les règles de l'agent sont écrites avec vous, et vous pouvez les faire évoluer."
+      },
+      "prerequisites": {
+        "title": "Ce qu'il faut pour démarrer",
+        "items": [
+          "Un historique de demandes clients et des réponses de votre équipe.",
+          "Un accès à votre outil de support ou à votre messagerie.",
+          "Un accès à la base de commandes ou de dossiers.",
+          "Un référent pour relire les réponses pendant les tests."
+        ]
+      },
+      "faq": [
+        {
+          "q": "L'agent IA répond-il directement aux clients ?",
+          "a": "Par défaut, l'agent IA de support prépare la réponse et votre équipe la valide avant l'envoi. Si vous le décidez au cadrage, certaines réponses à faible risque peuvent partir sans relecture. Tout ce qui engage votre entreprise reste soumis à une validation humaine."
+        },
+        {
+          "q": "Peut-on voir l'agent fonctionner avant de s'engager ?",
+          "a": "Oui, la démo d'agent de support client DoopDrex se lance en direct pendant l'appel découverte, sur une boutique en ligne fictive. Pendant le projet, vous testez ensuite une version chaque semaine sur vos propres demandes."
+        },
+        {
+          "q": "Dans quelles langues l'agent répond-il ?",
+          "a": "L'agent de support répond en français et en anglais, et dans d'autres langues si votre clientèle le demande. Chaque langue est testée sur des cas réels avant la mise en service."
+        }
+      ],
+      "cta": {
+        "title": "Quelles demandes votre support traite-t-il en boucle ?",
+        "text": "Pendant l'appel, nous lançons la démo devant vous et regardons lesquelles de vos demandes un agent pourrait préparer.",
+        "button": "Réserver une démo en direct"
+      }
+    },
+    "factures-fournisseurs": {
+      "meta": {
+        "title": "Automatiser la saisie des factures fournisseurs",
+        "description": "Les factures fournisseurs reçues en PDF deviennent des lignes dans votre logiciel comptable, sans recopie. Les cas douteux sont signalés à une personne."
+      },
+      "title": "Automatiser la saisie des factures fournisseurs",
+      "answer": "L'automatisation de la saisie des factures fournisseurs transforme les PDF reçus par e-mail en lignes dans votre logiciel comptable, sans recopie. Fournisseur, date, numéro, montants et TVA sont lus sur chaque facture. Quand une information manque ou ne concorde pas, la facture est signalée à une personne pour vérification.",
+      "situation": {
+        "title": "Les situations qu'elle règle",
+        "items": [
+          {
+            "title": "Des factures dispersées dans les boîtes e-mail",
+            "text": "Elles arrivent chez plusieurs personnes et attendent d'être transmises à la comptabilité."
+          },
+          {
+            "title": "Une saisie ligne par ligne",
+            "text": "Chaque facture est recopiée à la main dans le logiciel comptable, avec le risque d'erreur que cela suppose."
+          },
+          {
+            "title": "Des pièces introuvables",
+            "text": "Au moment du contrôle, il faut retrouver le PDF qui correspond à une ligne saisie des semaines plus tôt."
+          }
+        ]
+      },
+      "howItWorks": {
+        "title": "Comment fonctionne la saisie automatique des factures ?",
+        "steps": [
+          "Les factures arrivent en PDF dans une boîte e-mail dédiée.",
+          "Chaque document est lu : fournisseur, date, numéro, montants, TVA.",
+          "Les informations sont contrôlées selon vos règles.",
+          "Une ligne est créée dans le logiciel comptable, avec la facture jointe.",
+          "Si une information manque ou ne concorde pas, la facture est marquée « À vérifier »."
+        ]
+      },
+      "staysHuman": {
+        "title": "Ce qui reste entre les mains de votre équipe",
+        "text": "Votre équipe vérifie les factures marquées « À vérifier » et garde la main sur la validation comptable et les paiements. L'automatisation prépare les écritures ; elle ne paie rien et ne décide de rien à votre place."
+      },
+      "prerequisites": {
+        "title": "Ce qu'il faut pour démarrer",
+        "items": [
+          "Un logiciel comptable qui accepte l'import ou la création de lignes.",
+          "Une adresse e-mail où centraliser les factures reçues.",
+          "Des exemples de factures de vos principaux fournisseurs.",
+          "Vos règles de contrôle : comptes, taux de TVA, seuils de vérification."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Les factures scannées ou mal formatées sont-elles lues ?",
+          "a": "Les factures scannées ou au format inhabituel peuvent être lues, avec plus de risque d'erreur qu'un PDF propre. C'est pourquoi toute facture dont une information manque ou ne concorde pas est signalée à une personne. La qualité de lecture se mesure au cadrage, sur vos propres factures."
+        },
+        {
+          "q": "Faut-il changer de logiciel comptable ?",
+          "a": "Non, la saisie automatique des factures se branche sur votre logiciel comptable actuel. DoopDrex vérifie au cadrage qu'il permet de créer des lignes automatiquement. Si ce n'est pas le cas, d'autres voies existent souvent, comme un fichier d'import."
+        },
+        {
+          "q": "Peut-on voir la démo ?",
+          "a": "Oui, la démo DoopDrex de traitement des factures se lance en direct pendant l'appel découverte, sur des factures d'exemple. Elle montre la lecture du PDF, la ligne créée et le signalement des factures à vérifier."
+        }
+      ],
+      "cta": {
+        "title": "Combien de factures saisissez-vous chaque mois ?",
+        "text": "Pendant l'appel, nous lançons la démo devant vous et regardons comment la brancher sur votre logiciel comptable.",
+        "button": "Réserver une démo en direct"
+      }
+    }
+  }
+}
