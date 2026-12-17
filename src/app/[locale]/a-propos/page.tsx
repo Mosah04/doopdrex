@@ -82,6 +82,17 @@ function About() {
 
       <section className="section">
         <div className={styles.block}>
+          <h2 className="serif">{c.founder.title}</h2>
+          <div className={content.prose}>
+            {c.founder.paragraphs.map((p) => (
+              <p key={p}>{p}</p>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className={styles.block}>
           <h2 className="serif">{c.principles.title}</h2>
           <div className={styles.cards}>
             {c.principles.items.map((p) => (

@@ -35,7 +35,8 @@ export async function sendContact(_prev: ContactState, form: FormData): Promise<
   if (!fields.message) errors.message = "required";
   if (Object.keys(errors).length) return { status: "invalid", fields, errors };
 
-  const { RESEND_API_KEY, CONTACT_INBOX, CONTACT_FROM } = process.env;
+  const { RESEND_API_KEY, CONTACT_INBOX } = process.env;
+  const CONTACT_FROM = process.env.CONTACT_FROM || "DoopDrex <contact@doopdrex.com>";
   if (!RESEND_API_KEY || !CONTACT_INBOX || !CONTACT_FROM) {
     console.error("Contact form: RESEND_API_KEY, CONTACT_INBOX or CONTACT_FROM is missing.");
     return { status: "error", fields };

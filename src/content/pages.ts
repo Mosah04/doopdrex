@@ -6,7 +6,7 @@ import { caseHref, caseIds } from "./use-case-pages";
 import { workHref, workIds } from "./work";
 
 /** Default "last updated" date for pages without their own. Bump when the content changes. */
-export const SITE_UPDATED = "2026-12-15";
+export const SITE_UPDATED = "2026-12-17";
 
 type Page = { href: PageHref; updated: string };
 const page = (href: PageHref, updated = SITE_UPDATED): Page => ({ href, updated });

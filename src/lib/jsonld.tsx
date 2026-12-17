@@ -9,6 +9,7 @@ import type { Locale } from "@/i18n/routing";
 
 export const ORG = `${site.url}/#organization`;
 const WEBSITE = `${site.url}/#website`;
+export const FOUNDER = `${site.url}/#founder`;
 const ref = (id: string) => ({ "@id": id });
 type Node = Record<string, unknown>;
 
@@ -45,12 +46,14 @@ export function siteNodes(o: { description: string; contactUrl: string; knowsAbo
         ...(site.email && { email: site.email }),
       },
       ...(site.sameAs.length > 0 && { sameAs: site.sameAs }),
+      founder: ref(FOUNDER),
       hasOfferCatalog: {
         "@type": "OfferCatalog",
         name: site.name,
         itemListElement: o.services.map((url) => ({ "@type": "Offer", itemOffered: ref(`${url}#service`) })),
       },
     },
+    { "@type": "Person", "@id": FOUNDER, name: site.founder, jobTitle: "Founder", url: `${site.url}/about`, worksFor: ref(ORG) },
     { "@type": "WebSite", "@id": WEBSITE, url: site.url, name: site.name, inLanguage: ["fr", "en"], publisher: ref(ORG) },
   ];
 }
@@ -145,7 +148,7 @@ export function article(
     inLanguage: o.locale,
     datePublished: o.published,
     dateModified: o.updated,
-    author: ref(ORG),
+    author: ref(FOUNDER),
     publisher: ref(ORG),
     mainEntityOfPage: ref(`${url}#webpage`),
     ...(o.aboutService && { about: ref(`${o.aboutService}#service`) }),

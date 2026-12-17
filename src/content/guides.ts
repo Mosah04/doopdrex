@@ -19,25 +19,25 @@ export const guides: Record<GuideId, Guide> = {
     slugs: { fr: "agent-ia-ou-automatisation", en: "ai-agent-vs-automation" },
     offer: "agents-ia",
     published: "2026-12-15",
-    updated: "2026-12-15",
+    updated: "2026-12-17",
   },
   "combien-de-temps-agent-ia": {
     slugs: { fr: "combien-de-temps-agent-ia", en: "how-long-to-build-an-ai-agent" },
     offer: "agents-ia",
     published: "2026-12-15",
-    updated: "2026-12-15",
+    updated: "2026-12-17",
   },
   "agent-ia-vs-chatbot": {
     slugs: { fr: "agent-ia-vs-chatbot", en: "ai-agent-vs-chatbot" },
     offer: "agents-ia",
     published: "2026-12-15",
-    updated: "2026-12-15",
+    updated: "2026-12-17",
   },
   "prix-agent-ia": {
     slugs: { fr: "prix-agent-ia", en: "ai-agent-cost" },
     offer: "agents-ia",
     published: "2026-12-15",
-    updated: "2026-12-15",
+    updated: "2026-12-17",
   },
 };
 

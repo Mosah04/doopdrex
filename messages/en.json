@@ -110,7 +110,7 @@
         },
         {
           "title": "Launch",
-          "text": "We train your team and stay on hand after go-live."
+          "text": "We train your team. For 30 days after delivery, fixes are free."
         }
       ]
     },
@@ -146,7 +146,7 @@
         },
         {
           "q": "How much does it cost?",
-          "a": "The price of a DoopDrex project depends on its scope, which is why no rates are published. After the discovery call, you get a fixed price in writing, before any commitment. Payment comes in stages: a deposit to start, then payments tied to deliveries you've seen working.",
+          "a": "The price of a DoopDrex project depends on its scope, which is why no rates are published. After the discovery call, you get a fixed price in writing, in euros or US dollars, before any commitment. Payment comes in three stages: 40% at the start, 30% once you've tested the complete version, and 30% on delivery.",
           "link": {
             "href": "guide",
             "id": "prix-agent-ia",
@@ -201,7 +201,7 @@
           "audience": "For small and mid-sized businesses whose teams spend hours every week on requests that all look alike.",
           "assurances": [
             "A person signs off on anything that commits you",
-            "Your data is never used to train public models",
+            "We don't use your data to train models",
             "Fixed price, in writing, before we start"
           ]
         },
@@ -305,7 +305,7 @@
           "steps": [
             {
               "title": "Scoping",
-              "text": "Together we pick the job to hand off, the rules and the success metric. You get a written proposal with a fixed price.",
+              "text": "The first step of the project, covered by the initial payment: together we pin down the job to hand off, the rules and the success metric in a written document.",
               "youProvide": "Real examples of requests and how your team answered them."
             },
             {
@@ -415,7 +415,7 @@
             },
             {
               "title": "You pay for what you've seen",
-              "text": "Payment comes in stages. After the deposit, each payment matches a delivery you've seen working."
+              "text": "Payment comes in three stages: 40% at the start, 30% once you've tested the complete version, and 30% on delivery. Each stage paid after the start matches a version you've seen working."
             },
             {
               "title": "Nothing goes out without you",
@@ -423,7 +423,15 @@
             },
             {
               "title": "Your data stays yours",
-              "text": "It's never used to train public models. The code and access belong to you as well."
+              "text": "We don't use your data to train models. The code and access belong to you as well."
+            },
+            {
+              "title": "30 days of free fixes",
+              "text": "For 30 days after delivery, any defect that shows up in use is fixed at no cost."
+            },
+            {
+              "title": "NDA on request",
+              "text": "Before we go into the details of your business, we'll sign a non-disclosure agreement on request."
             }
           ]
         },
@@ -436,7 +444,7 @@
             },
             {
               "q": "How long does it take to set up an AI agent?",
-              "a": "An AI agent's timeline is set after scoping and written into the proposal. It depends mainly on the tools to connect and the real examples available. You don't wait until the end to see results: there's a new version to test every week.",
+              "a": "An AI agent's timeline is written into the proposal you get after the discovery call. It depends mainly on the tools to connect and the real examples available. You don't wait until the end to see results: there's a new version to test every week.",
               "link": {
                 "href": "guide",
                 "id": "combien-de-temps-agent-ia",
@@ -454,7 +462,7 @@
             },
             {
               "q": "Are there usage costs after launch?",
-              "a": "An AI agent usually comes with a usage cost, because it relies on processing services billed by request volume. That cost is estimated during scoping and listed in the written proposal, separate from the project price. The monthly Care Plan is optional."
+              "a": "An AI agent usually comes with a usage cost, because it relies on processing services billed by request volume. That cost is estimated in the written proposal, separate from the project price. The monthly Care Plan is optional."
             },
             {
               "q": "AI agent or automation: which should we choose?",
@@ -475,8 +483,8 @@
               }
             },
             {
-              "q": "Where is our data processed?",
-              "a": "Where and how your data is processed is decided during scoping, based on your obligations, and written into the scoping document. Either way, DoopDrex never uses your data to train public models."
+              "q": "What happens to our data?",
+              "a": "Your data is used only to run your agent, with access defined together during scoping. DoopDrex doesn't use your data to train models. A non-disclosure agreement can be signed on request."
             },
             {
               "q": "What languages can the agent work in?",
@@ -484,7 +492,7 @@
             },
             {
               "q": "Do you work with companies in other countries?",
-              "a": "Yes, DoopDrex works fully remotely with English- and French-speaking companies, wherever they're based. We work in English or French, in writing and over video calls, at times that suit your time zone. The contract mirrors the written proposal: scope, fixed price, payment stages and ownership of what we deliver."
+              "a": "Yes, DoopDrex works fully remotely with English- and French-speaking companies, wherever they're based. We work in English or French, in writing and over video calls, at a time slot we choose together. The contract mirrors the written proposal: scope, fixed price in euros or US dollars, payment stages and ownership of what we deliver."
             },
             {
               "q": "What happens if we stop working together?",
@@ -596,7 +604,7 @@
           "items": [
             {
               "title": "A written scoping document",
-              "text": "The scope, workflow, roles and success metric, approved before we start."
+              "text": "The scope, workflow, roles and success metric, approved before the build begins."
             },
             {
               "title": "The platform, live",
@@ -625,7 +633,7 @@
           "steps": [
             {
               "title": "Scoping",
-              "text": "We look at how your team really works, then write down the scope. You get a proposal with a fixed price and a delivery date.",
+              "text": "The first step of the project, covered by the initial payment: we look at how your team really works, then write down the detailed plan, with the scope, roles and success metric.",
               "youProvide": "Your current files and someone who knows the process."
             },
             {
@@ -735,7 +743,7 @@
             },
             {
               "title": "You pay for what you've seen",
-              "text": "Payment comes in stages. After the deposit, each payment matches a delivery you've seen working."
+              "text": "Payment comes in three stages: 40% at the start, 30% once you've tested the complete version, and 30% on delivery. Each stage paid after the start matches a version you've seen working."
             },
             {
               "title": "You watch it take shape",
@@ -744,6 +752,14 @@
             {
               "title": "You own all of it",
               "text": "Code, access and data are yours. You're free to keep working with us or with someone else."
+            },
+            {
+              "title": "30 days of free fixes",
+              "text": "For 30 days after delivery, any defect that shows up in use is fixed at no cost."
+            },
+            {
+              "title": "NDA on request",
+              "text": "Before we go into the details of your business, we'll sign a non-disclosure agreement on request."
             }
           ]
         },
@@ -756,11 +772,11 @@
             },
             {
               "q": "How long does it take to build custom software?",
-              "a": "How long custom software takes to build depends on the number of workflow steps and roles to cover, the tools to connect and the amount of data to migrate. The delivery date is set in writing in the proposal, after scoping. During the build, your team tests a working version every week."
+              "a": "How long custom software takes to build depends on the number of workflow steps and roles to cover, the tools to connect and the amount of data to migrate. The delivery date is set in writing in the proposal you get after the discovery call. During the build, your team tests a working version every week."
             },
             {
               "q": "How much does custom software cost?",
-              "a": "The price of custom software depends on its scope: screens and workflow steps, roles and access rights, tools to connect, data to migrate. DoopDrex doesn't publish rates, because no two projects are alike. After the discovery call, you get a fixed price in writing before any commitment, and payment follows stages tied to deliveries."
+              "a": "The price of custom software depends on its scope: screens and workflow steps, roles and access rights, tools to connect, data to migrate. DoopDrex doesn't publish rates, because no two projects are alike. After the discovery call, you get a fixed price in writing before any commitment. Payment comes in three stages: 40% at the start, 30% once you've tested the complete version, and 30% on delivery."
             },
             {
               "q": "What if our needs change along the way?",
@@ -768,11 +784,11 @@
             },
             {
               "q": "Are there ongoing costs?",
-              "a": "Custom software comes with a monthly hosting fee, billed by the hosting provider and estimated in the written proposal. The hosting accounts belong to you, like everything else. The monthly Care Plan is optional."
+              "a": "Custom software comes with a monthly hosting fee, billed by the hosting provider in your name and estimated in the written proposal. The hosting accounts belong to you, like everything else. The monthly Care Plan is optional."
             },
             {
               "q": "How is our data protected?",
-              "a": "Access rights in your custom software are defined with you during scoping: who sees what, and who can change what. The data belongs to you. Security updates and backups can be covered by the Care Plan."
+              "a": "Access rights in your custom software are defined with you during scoping: who sees what, and who can change what. The data belongs to you, and a non-disclosure agreement can be signed on request. Security updates and backups can be covered by the Care Plan."
             },
             {
               "q": "What if you're no longer available someday?",
@@ -784,7 +800,7 @@
             },
             {
               "q": "Do you work with companies in other countries?",
-              "a": "Yes, DoopDrex works fully remotely with English- and French-speaking companies, wherever they're based. We work in English or French, in writing and over video calls, at times that suit your time zone. The contract mirrors the written proposal: scope, fixed price, payment stages and ownership of what we deliver."
+              "a": "Yes, DoopDrex works fully remotely with English- and French-speaking companies, wherever they're based. We work in English or French, in writing and over video calls, at a time slot we choose together. The contract mirrors the written proposal: scope, fixed price in euros or US dollars, payment stages and ownership of what we deliver."
             }
           ]
         },
@@ -918,7 +934,7 @@
           "steps": [
             {
               "title": "Mapping",
-              "text": "We review your recurring data entry and choose with you what to automate. You get a written proposal at a fixed price.",
+              "text": "The first step of the project, covered by the initial payment: we review your recurring data entry and pin down with you the rules for each automation and the success metric.",
               "youProvide": "A list of your repetitive tasks, with real examples."
             },
             {
@@ -962,7 +978,7 @@
             },
             {
               "title": "You pay for what you've seen",
-              "text": "Payment comes in stages. After the deposit, each payment matches a delivery you've seen working."
+              "text": "Payment comes in three stages: 40% at the start, 30% once you've tested the complete version, and 30% on delivery. Each stage paid after the start matches a version you've seen working."
             },
             {
               "title": "You watch it take shape",
@@ -971,6 +987,14 @@
             {
               "title": "Your access stays yours",
               "text": "The accounts and access used belong to you. You can take them back at any time."
+            },
+            {
+              "title": "30 days of free fixes",
+              "text": "For 30 days after delivery, any defect that shows up in use is fixed at no cost."
+            },
+            {
+              "title": "NDA on request",
+              "text": "Before we go into the details of your business, we'll sign a non-disclosure agreement on request."
             }
           ]
         },
@@ -979,7 +1003,7 @@
           "items": [
             {
               "q": "Can our tools actually be connected?",
-              "a": "Most common software can be connected, because it allows data to be exchanged. When a tool doesn't, there's often another route, such as a file export or reading an email. DoopDrex confirms feasibility during scoping, before you commit."
+              "a": "Most common software can be connected, because it allows data to be exchanged. When a tool doesn't, there's often another route, such as a file export or reading an email. DoopDrex confirms feasibility before the written proposal, so before you commit."
             },
             {
               "q": "How is this different from an AI agent?",
@@ -1004,7 +1028,7 @@
             },
             {
               "q": "Do you work with companies in other countries?",
-              "a": "Yes, DoopDrex works fully remotely with English- and French-speaking companies, wherever they're based. We work in English or French, in writing and over video calls, at times that suit your time zone. The contract mirrors the written proposal: scope, fixed price, payment stages and ownership of what we deliver."
+              "a": "Yes, DoopDrex works fully remotely with English- and French-speaking companies, wherever they're based. We work in English or French, in writing and over video calls, at a time slot we choose together. The contract mirrors the written proposal: scope, fixed price in euros or US dollars, payment stages and ownership of what we deliver."
             }
           ]
         },
@@ -1129,7 +1153,7 @@
           "steps": [
             {
               "title": "Scoping",
-              "text": "We clarify your services, your audience and what visitors should do. You get a written proposal at a fixed price.",
+              "text": "The first step of the project, covered by the initial payment: we clarify your services, your audience and what visitors should do, then set out the detailed plan.",
               "youProvide": "Your current site and what you know about your clients."
             },
             {
@@ -1173,7 +1197,7 @@
             },
             {
               "title": "You pay for what you've seen",
-              "text": "Payment comes in stages. After the deposit, each payment matches a delivery you've seen working."
+              "text": "Payment comes in three stages: 40% at the start, 30% once you've tested the complete version, and 30% on delivery. Each stage paid after the start matches a version you've seen working."
             },
             {
               "title": "Nothing goes live without you",
@@ -1182,6 +1206,14 @@
             {
               "title": "You own all of it",
               "text": "Code, access and data are yours. You're free to keep working with us or with someone else."
+            },
+            {
+              "title": "30 days of free fixes",
+              "text": "For 30 days after delivery, any defect that shows up in use is fixed at no cost."
+            },
+            {
+              "title": "NDA on request",
+              "text": "Before we go into the details of your business, we'll sign a non-disclosure agreement on request."
             }
           ]
         },
@@ -1206,11 +1238,11 @@
             },
             {
               "q": "How do we work together across time zones?",
-              "a": "Time zones are rarely an issue, because most of the work happens in writing and on live versions you can check whenever it suits you. Calls are scheduled at a time that works for you."
+              "a": "Time zones are rarely an issue, because most of the work happens in writing and on live versions you can check whenever it suits you. Calls take place at a time slot we choose together."
             },
             {
               "q": "Do you work with companies in other countries?",
-              "a": "Yes, DoopDrex works fully remotely with English- and French-speaking companies, wherever they're based. We work in English or French, in writing and over video calls, at times that suit your time zone. The contract mirrors the written proposal: scope, fixed price, payment stages and ownership of what we deliver."
+              "a": "Yes, DoopDrex works fully remotely with English- and French-speaking companies, wherever they're based. We work in English or French, in writing and over video calls, at a time slot we choose together. The contract mirrors the written proposal: scope, fixed price in euros or US dollars, payment stages and ownership of what we deliver."
             }
           ]
         },
@@ -1244,7 +1276,7 @@
           "audience": "For companies that rely on a tool, an automation or a website and would rather not have to look after it.",
           "assurances": [
             "Fixed monthly fee, in writing",
-            "Optional",
+            "Optional, no minimum term",
             "Code, access and data stay yours"
           ]
         },
@@ -1333,8 +1365,8 @@
               "text": "A field to add, an email to reword, a report to tweak, within the agreed limit."
             },
             {
-              "title": "A progress report",
-              "text": "What was done, and what needs your attention."
+              "title": "A monthly report",
+              "text": "Sent on the 1st of each month: what was done, and what needs your attention."
             }
           ]
         },
@@ -1386,8 +1418,8 @@
               "text": "The monthly fee is fixed and in writing. It doesn't change without your approval."
             },
             {
-              "title": "No obligation",
-              "text": "The plan is optional. What we delivered works and belongs to you, with or without it."
+              "title": "No minimum term",
+              "text": "The plan is optional and you can cancel it. What we delivered works and belongs to you, with or without it."
             },
             {
               "title": "No surprises on bigger changes",
@@ -1416,15 +1448,15 @@
             },
             {
               "q": "What happens if we cancel the plan?",
-              "a": "If you cancel the Care Plan, you keep everything: code, access, data and documentation. The terms for ending the plan are written into the agreement."
+              "a": "The Care Plan can be cancelled, with no minimum term. If you cancel, you keep everything: code, access, data and documentation. The terms for ending the plan are written into the agreement."
             },
             {
               "q": "When are requests handled?",
-              "a": "The DoopDrex Care Plan doesn't include round-the-clock support. The days and hours when requests are handled are set in your agreement, based on your time zone."
+              "a": "The DoopDrex Care Plan doesn't include on-call support: there's no round-the-clock coverage. The days and hours when requests are handled are set in your agreement."
             },
             {
               "q": "Do you work with companies in other countries?",
-              "a": "Yes, DoopDrex works fully remotely with English- and French-speaking companies, wherever they're based. We work in English or French, in writing and over video calls, at times that suit your time zone. The contract mirrors the written proposal: scope, fixed price, payment stages and ownership of what we deliver."
+              "a": "Yes, DoopDrex works fully remotely with English- and French-speaking companies, wherever they're based. We work in English or French, in writing and over video calls, at a time slot we choose together. The contract mirrors the written proposal: scope, fixed price in euros or US dollars, payment stages and ownership of what we deliver."
             }
           ]
         },
@@ -1781,10 +1813,11 @@
     "expect": {
       "title": "What happens next",
       "points": [
-        "We read your message and get back to you to set a time.",
+        "We read your message and get back to you within 2 business days to set a time.",
         "Over a 30-minute video call, we go through the tasks that come back every week for your team.",
         "You leave with concrete next steps, even if we don't end up working together.",
-        "If a project makes sense, you get a written proposal: scope, fixed price and delivery date, before any commitment."
+        "If a project makes sense, you get a written proposal: scope, fixed price and delivery date, before any commitment.",
+        "Need a non-disclosure agreement before going into detail? We'll sign one on request."
       ]
     },
     "form": {
@@ -1795,7 +1828,7 @@
       "messagePlaceholder": "For example: we retype every order from our web form into a spreadsheet, then into invoicing.",
       "submit": "Request my discovery call",
       "sending": "Sending…",
-      "success": "Thank you. Your message has arrived. We'll be in touch to schedule the call.",
+      "success": "Thank you. Your message has arrived. We'll be in touch within 2 business days to schedule the call.",
       "error": "Your message didn't go through. Please check your connection and try again in a moment.",
       "required": "This field is required.",
       "invalidEmail": "This email address doesn't look valid.",
@@ -1832,15 +1865,15 @@
     "notice": [
       {
         "title": "Publisher",
-        "text": "The DoopDrex website is published by [À COMPLÉTER : company or trading name], [À COMPLÉTER : legal form], with its registered office at [À COMPLÉTER : address]. Registration number: [À COMPLÉTER : registration number]. Contact: [À COMPLÉTER : contact email address]."
+        "text": "The DoopDrex website is published by Olouwa Shegoun Abdul Haad MOUSSA, trading as DoopDrex, an individual with no registered company. Registration number: not applicable. Postal address available on legitimate request to contact@doopdrex.com. Contact: contact@doopdrex.com."
       },
       {
         "title": "Publication director",
-        "text": "[À COMPLÉTER : publication director's name]."
+        "text": "Olouwa Shegoun Abdul Haad MOUSSA."
       },
       {
         "title": "Hosting",
-        "text": "The site is hosted by [À COMPLÉTER : hosting provider's name], [À COMPLÉTER : hosting provider's address]."
+        "text": "The site is hosted by Vercel Inc., 440 N Barranca Avenue #4133, Covina, CA 91723, United States."
       },
       {
         "title": "Intellectual property",
@@ -1851,7 +1884,7 @@
     "privacy": [
       {
         "title": "Data controller",
-        "text": "Data collected on this site is processed by [À COMPLÉTER : company or trading name], the site's publisher. Contact: [À COMPLÉTER : contact email address]."
+        "text": "Data collected on this site is processed by Olouwa Shegoun Abdul Haad MOUSSA, trading as DoopDrex, the site's publisher. Contact: contact@doopdrex.com."
       },
       {
         "title": "What we collect",
@@ -1859,19 +1892,19 @@
       },
       {
         "title": "How we use it",
-        "text": "We use this information only to reply to your inquiry and set up the discovery call. It is never sold, rented or used for advertising."
+        "text": "We use this information only to reply to your inquiry and set up the discovery call, then, if a project goes ahead, to manage our contractual relationship. It is never sold, rented or used for advertising."
       },
       {
         "title": "Legal basis",
-        "text": "Processing is based on your request: it's needed to respond to you before any potential contract."
+        "text": "Processing is based on your request: it's needed to respond to you before any potential contract. If a project goes ahead, it then rests on performing the contract and on our legal obligations, including accounting."
       },
       {
         "title": "Who receives it",
-        "text": "The form contents are sent to us by email through an email delivery provider: [À COMPLÉTER : provider name and country of processing]. They are not shared with any other third party."
+        "text": "The form contents reach us by email through three providers: Resend (Plus Five Five, Inc., 2261 Market Street #5039, San Francisco, CA 94114, United States), which sends the message, processed in the United States; ImprovMX Incorporated (United States), which receives and forwards it, passing temporarily through France and possibly delivered from the United States; and Gmail (Google), which hosts our inbox. The site itself is hosted by Vercel Inc. (United States), whose servers carry the form submissions."
       },
       {
         "title": "How long we keep it",
-        "text": "Messages received through the form are kept for [À COMPLÉTER : retention period for inquiries that don't lead to a project]. If a project goes ahead, our exchanges are kept for [À COMPLÉTER : retention period for clients]."
+        "text": "Messages received through the form are kept for 3 years after the last contact if they don't lead to a project. If a project goes ahead, our exchanges are kept for the length of the relationship, then 3 years, except accounting records, which are kept for the periods required by law."
       },
       {
         "title": "Cookies and local storage",
@@ -1879,7 +1912,7 @@
       },
       {
         "title": "Your rights",
-        "text": "You can ask to access, correct or delete your data, restrict its processing or receive a copy of it, and you can object to its processing. Email us at [À COMPLÉTER : contact email address]. You can also file a complaint with [À COMPLÉTER : competent data protection authority]."
+        "text": "You can ask to access, correct or delete your data, restrict its processing or receive a copy of it, and you can object to its processing. Email us at contact@doopdrex.com. You can also file a complaint with Benin's data protection authority (Autorité de protection des données à caractère personnel, APDP)."
       }
     ],
     "updated": "Last updated: {date}"
@@ -1892,8 +1925,11 @@
       "Clients receive the code, access and data for everything delivered.",
       "Fixed price in writing before any commitment; no public rates.",
       "A working version to test every week during the project.",
-      "Client data is never used to train public models.",
-      "Fully remote, in English or French."
+      "DoopDrex doesn't use client data to train models.",
+      "Fully remote, in English or French.",
+      "One-person studio: its founder, Olouwa Shegoun Abdul Haad Moussa, scopes, builds and provides ongoing support.",
+      "30 days of free fixes after delivery.",
+      "Contact requests answered within 2 business days."
     ]
   },
   "about": {
@@ -1918,7 +1954,7 @@
       },
       {
         "label": "Your contact",
-        "value": "The person building your tool"
+        "value": "Olouwa Shegoun Abdul Haad Moussa, founder"
       }
     ],
     "story": {
@@ -1927,6 +1963,13 @@
         "DoopDrex exists because too many teams spend their weeks retyping, sorting and chasing follow-ups. That work never shows up in a budget, but it costs hours, leads and energy from people who were hired to do something else.",
         "General-purpose tools promise to fix it, but they often force you to change the way you work. DoopDrex takes the opposite approach: start from how your team really works, then build the exact tool it's missing.",
         "The studio is independent by choice. You talk to the person building your tool, from the first call to launch, with no one in between."
+      ]
+    },
+    "founder": {
+      "title": "Who will you be working with?",
+      "paragraphs": [
+        "DoopDrex is a one-person studio. Its founder, Olouwa Shegoun Abdul Haad Moussa, leads the discovery call, scopes your project, builds the tool and provides the ongoing support.",
+        "So you have a single point of contact, from the first call to launch and beyond. Nothing you explain goes through a project manager: you say it directly to the person doing the building."
       ]
     },
     "principles": {
@@ -1946,7 +1989,7 @@
         },
         {
           "title": "You own all of it",
-          "text": "Code, access and data are yours. Your data is never used to train public models."
+          "text": "Code, access and data are yours. We don't use your data to train models."
         }
       ]
     },
@@ -1955,15 +1998,15 @@
       "items": [
         {
           "q": "Where are you based?",
-          "a": "DoopDrex works fully remotely, with English- and French-speaking clients. Calls happen over video and project follow-up in writing, at times that suit your time zone."
+          "a": "DoopDrex works fully remotely, with English- and French-speaking clients. Calls happen over video, at a time slot we choose together, and project follow-up happens in writing."
         },
         {
           "q": "Which countries do you work with?",
-          "a": "DoopDrex works with companies in any country, as long as we can work together in English or French. The contract mirrors the written proposal: scope, fixed price, payment stages and ownership of what we deliver."
+          "a": "DoopDrex works with companies in any country, as long as we can work together in English or French. The contract mirrors the written proposal: scope, fixed price in euros or US dollars, payment stages and ownership of what we deliver."
         },
         {
           "q": "Who builds the tools?",
-          "a": "DoopDrex tools are built by the person you deal with, from the first call to launch. There's no one in between you and the work."
+          "a": "DoopDrex tools are built by Olouwa Shegoun Abdul Haad Moussa, the studio's founder and the person you deal with from the first call to launch. There's no one in between you and the work."
         }
       ]
     },
@@ -1978,7 +2021,7 @@
     "indexLead": "Clear answers to the questions business leaders ask before handing a task to an AI agent, an automation or custom software.",
     "common": {
       "updated": "Updated {date}",
-      "byline": "By DoopDrex",
+      "byline": "By Olouwa Shegoun Abdul Haad Moussa, founder of DoopDrex",
       "takeawaysTitle": "Key takeaways",
       "relatedTitle": "Related service",
       "moreTitle": "Further reading",
@@ -2100,7 +2143,7 @@
           },
           {
             "q": "Do we need new tools to use automation or an AI agent?",
-            "a": "Neither automation nor an AI agent requires new tools. Both plug into the software you already use, such as your email, CRM or accounting software. DoopDrex checks during scoping that each tool can be connected, before any proposal."
+            "a": "Neither automation nor an AI agent requires new tools. Both plug into the software you already use, such as your email, CRM or accounting software. DoopDrex checks that each tool can be connected before any proposal."
           },
           {
             "q": "Where should we start?",
@@ -2120,10 +2163,10 @@
       "combien-de-temps-agent-ia": {
         "meta": {
           "title": "How long does it take to build an AI agent?",
-          "description": "The steps to build an AI agent, what speeds up or slows down the project, and how a realistic delivery date gets set once scoping is complete."
+          "description": "The steps to build an AI agent, what speeds up or slows down the project, and how a realistic delivery date gets set before you commit."
         },
         "title": "How long does it take to build an AI agent?",
-        "answer": "How long it takes to build an AI agent depends mainly on three factors: the number of tools to connect, how complex the business rules are and how many real examples are available. A well-scoped project follows four steps: scoping, connection, testing on real cases and launch. The delivery date is set after scoping.",
+        "answer": "How long it takes to build an AI agent depends mainly on three factors: the number of tools to connect, how complex the business rules are and how many real examples are available. A well-scoped project follows four steps: scoping, connection, testing on real cases and launch. The delivery date is written into the proposal, before you commit.",
         "takeaways": [
           "The timeline depends on the tools to connect, the rules and the examples available.",
           "Scoping defines the task, the rules and the success metric.",
@@ -2179,9 +2222,9 @@
           },
           {
             "title": "How does DoopDrex set the delivery date?",
-            "answer": "DoopDrex sets an AI agent's delivery date after scoping, and writes it into the proposal along with the scope and a fixed price.",
+            "answer": "DoopDrex sets an AI agent's delivery date after the discovery call, and writes it into the proposal along with the scope and a fixed price.",
             "paragraphs": [
-              "The date depends on what scoping uncovered: tools, rules, languages, available examples. If a change in scope affects it along the way, you're told first, with the impact on timeline and price.",
+              "The date depends on what the discovery call established: tools, rules, languages, available examples. If a change in scope affects it along the way, you're told first, with the impact on timeline and price.",
               "Throughout the project, a working version every week shows you where the agent stands. You don't wait until the end to see the result."
             ]
           }
@@ -2189,7 +2232,7 @@
         "faq": [
           {
             "q": "Can we see the agent take shape before the project ends?",
-            "a": "Yes, a DoopDrex AI agent can be tested every week while it's being built. Payment follows stages tied to deliveries you've seen working: after the deposit, you pay as the agent progresses. The demos shown during the discovery call also give you a concrete idea of the result."
+            "a": "Yes, a DoopDrex AI agent can be tested every week while it's being built. Payment comes in three stages: 40% at the start, 30% once you've tested the complete version, and 30% on delivery. After the start, you only pay for what you've seen working. The demos shown during the discovery call also give you a concrete idea of the result."
           },
           {
             "q": "What does our team need to provide during the project?",
@@ -2197,7 +2240,7 @@
           },
           {
             "q": "Does the timeline change if the agent needs several languages?",
-            "a": "Yes, each additional language lengthens an AI agent project, because it has to be tested on real cases before launch. An agent working in English and French needs examples in both languages. The number of languages is set during scoping."
+            "a": "Yes, each additional language lengthens an AI agent project, because it has to be tested on real cases before launch. An agent working in English and French needs examples in both languages. The number of languages is set in the written proposal."
           },
           {
             "q": "Can we start small and expand later?",
@@ -2206,7 +2249,7 @@
         ],
         "cta": {
           "title": "When could your agent be up and running?",
-          "text": "Tell us about the task and your tools. After scoping, you get a delivery date in writing, along with a fixed price.",
+          "text": "Tell us about the task and your tools. After the discovery call, you get a delivery date in writing, along with a fixed price.",
           "button": "Get a date for your project"
         }
       },
@@ -2323,11 +2366,11 @@
           },
           {
             "q": "Can we turn our current chatbot into an AI agent?",
-            "a": "An existing chatbot can sometimes act as the front door for a custom AI agent, which takes over the requests that need your tools. Whether that works depends on the tool you have. DoopDrex looks into it during scoping, before any proposal."
+            "a": "An existing chatbot can sometimes act as the front door for a custom AI agent, which takes over the requests that need your tools. Whether that works depends on the tool you have. DoopDrex looks into it before any proposal."
           },
           {
             "q": "Does an AI agent use our data for training?",
-            "a": "No, a DoopDrex AI agent never uses your data to train public models. Your data is used only to run your agent. Where and how it's processed is decided during scoping and written into the scoping document."
+            "a": "No. DoopDrex doesn't use your data to train models: it's used only to run your agent. A non-disclosure agreement can be signed on request."
           },
           {
             "q": "Can an AI agent take requests from our website chat?",
@@ -2368,7 +2411,7 @@
             "title": "What factors affect the cost of an AI agent?",
             "answer": "The cost of an AI agent varies with the number of tools to connect, the complexity of the rules, request volume, the number of languages and the level of approval required.",
             "paragraphs": [
-              "None of these factors depends on trendy technology. They all describe the task to be done, which is why good scoping is the best way to get a fair price."
+              "None of these factors depends on trendy technology. They all describe the task to be done, which is why describing the task clearly is the best way to get a fair price."
             ],
             "list": [
               "Tools: each tool to connect, such as email, a CRM or an order database, takes integration work.",
@@ -2383,7 +2426,7 @@
             "answer": "An AI agent's usage cost is the recurring expense for the processing services it uses on each request, on top of the build price.",
             "paragraphs": [
               "This cost grows with request volume and the length of the text processed. It's usually billed monthly by the providers of those services.",
-              "It should be estimated before you commit. At DoopDrex, it's calculated during scoping from your volumes and listed in the written proposal, separate from the project price. The monthly Care Plan, which covers upkeep of the agent, is optional."
+              "It should be estimated before you commit. At DoopDrex, it's estimated from your volumes and listed in the written proposal, separate from the project price. The monthly Care Plan, which covers upkeep of the agent, is optional."
             ]
           },
           {
@@ -2391,7 +2434,7 @@
             "answer": "The best way to avoid budget surprises on an AI agent is a fixed price in writing, a precise scope and staged payments.",
             "paragraphs": [
               "An hourly quote puts the risk of overruns on the client. A fixed price forces the provider to scope the work properly before committing.",
-              "At DoopDrex, scope, price and date are written down before you commit. Any change in scope is flagged first, with its impact. After the deposit, each payment matches a delivery you've seen working."
+              "At DoopDrex, scope, price and date are written down before you commit. Any change in scope is flagged first, with its impact. Payment comes in three stages: 40% at the start, 30% once you've tested the complete version, and 30% on delivery."
             ]
           },
           {
@@ -2414,7 +2457,7 @@
           },
           {
             "q": "How does payment work?",
-            "a": "Payment for a DoopDrex project comes in stages: a deposit to start, then payments tied to deliveries you've seen working. You test a new version every week, so you can follow exactly what you're paying for."
+            "a": "Payment for a DoopDrex project comes in three stages: 40% at the start, 30% once you've tested the complete version, and 30% on delivery. The price is set in euros or US dollars. You test a new version every week, so you can follow exactly what you're paying for."
           },
           {
             "q": "Can usage costs spiral if volume grows?",
@@ -2549,14 +2592,14 @@
       {
         "id": "scoping",
         "term": "Scoping",
-        "definition": "Scoping is the start of a project, when the scope, rules, price, delivery date and success metric are defined in writing.",
-        "text": "Good scoping prevents most misunderstandings. At DoopDrex, it results in a scoping document and a written fixed-price proposal, before you commit. It also spells out what the client provides: examples, access and a point person.",
+        "definition": "Scoping is the first stage of a project, when the detailed plan is set out in writing: scope, rules and success metric.",
+        "text": "Good scoping prevents most misunderstandings. At DoopDrex, the fixed price and delivery date are written into the proposal you get after the discovery call, before you commit. Scoping, covered by the initial payment, then produces a scoping document. It also spells out what the client provides: examples, access and a point person.",
         "offer": null
       },
       {
         "id": "success-metric",
         "term": "Success metric",
-        "definition": "A success metric is the measure, chosen before the project starts, that will show whether the delivered tool is doing its job.",
+        "definition": "A success metric is the measure, chosen during scoping, that will show whether the delivered tool is doing its job.",
         "text": "For an AI agent, it might be the share of replies approved without edits. For an automation, the number of manual entries eliminated. For a website, the number of inquiries. Set during scoping, it keeps results from being judged on gut feeling.",
         "offer": null
       },

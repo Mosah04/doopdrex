@@ -110,7 +110,7 @@
         },
         {
           "title": "Mise en service",
-          "text": "Nous formons votre équipe et restons disponibles après le lancement."
+          "text": "Nous formons votre équipe. Pendant 30 jours après la livraison, les corrections sont gratuites."
         }
       ]
     },
@@ -146,7 +146,7 @@
         },
         {
           "q": "Combien cela coûte-t-il ?",
-          "a": "Le prix d'un projet DoopDrex dépend de son périmètre, c'est pourquoi aucun tarif n'est affiché. Après l'appel découverte, vous recevez un prix fixe, par écrit, avant tout engagement. Le paiement se fait par étapes : un acompte au démarrage, puis des paiements liés aux livraisons que vous avez vues fonctionner.",
+          "a": "Le prix d'un projet DoopDrex dépend de son périmètre, c'est pourquoi aucun tarif n'est affiché. Après l'appel découverte, vous recevez un prix fixe, par écrit, en euros ou en dollars américains, avant tout engagement. Le paiement se fait en trois étapes : 40 % au démarrage, 30 % une fois la version complète testée et 30 % à la livraison.",
           "link": {
             "href": "guide",
             "id": "prix-agent-ia",
@@ -201,7 +201,7 @@
           "audience": "Pour les PME et organisations dont l'équipe passe chaque semaine des heures sur des demandes qui se ressemblent.",
           "assurances": [
             "Validation humaine de tout ce qui vous engage",
-            "Données jamais utilisées pour entraîner des modèles publics",
+            "Nous n'utilisons pas vos données pour entraîner des modèles",
             "Prix fixe écrit avant de commencer"
           ]
         },
@@ -305,7 +305,7 @@
           "steps": [
             {
               "title": "Cadrage",
-              "text": "Nous choisissons ensemble la tâche à confier, les règles et l'indicateur de réussite. Vous recevez une proposition écrite à prix fixe.",
+              "text": "Première étape du projet, comprise dans le paiement de démarrage : nous précisons ensemble la tâche à confier, les règles et l'indicateur de réussite dans une note écrite.",
               "youProvide": "Des exemples réels de demandes et les réponses de votre équipe."
             },
             {
@@ -415,7 +415,7 @@
             },
             {
               "title": "Vous payez ce que vous avez vu",
-              "text": "Le paiement se fait par étapes. Après l'acompte, chaque paiement correspond à une livraison que vous avez vue fonctionner."
+              "text": "Le paiement se fait en trois étapes : 40 % au démarrage, 30 % une fois la version complète testée et 30 % à la livraison. Chaque étape payée après le démarrage correspond à une version que vous avez vue fonctionner."
             },
             {
               "title": "Rien ne part sans vous",
@@ -423,7 +423,15 @@
             },
             {
               "title": "Vos données restent les vôtres",
-              "text": "Elles ne servent pas à entraîner des modèles publics. Le code et les accès vous appartiennent aussi."
+              "text": "Nous n'utilisons pas vos données pour entraîner des modèles. Le code et les accès vous appartiennent aussi."
+            },
+            {
+              "title": "30 jours de corrections offertes",
+              "text": "Pendant 30 jours après la livraison, tout défaut repéré à l'usage est corrigé sans frais."
+            },
+            {
+              "title": "Accord de confidentialité sur demande",
+              "text": "Avant d'entrer dans le détail de votre activité, nous signons un accord de confidentialité sur simple demande."
             }
           ]
         },
@@ -436,7 +444,7 @@
             },
             {
               "q": "Combien de temps faut-il pour mettre en place un agent IA ?",
-              "a": "Le délai d'un agent IA se fixe après le cadrage et figure, par écrit, dans la proposition. Il dépend surtout des outils à connecter et des exemples réels disponibles. Vous n'attendez pas la fin pour voir le résultat : une version se teste chaque semaine.",
+              "a": "Le délai d'un agent IA est fixé par écrit dans la proposition, remise après l'appel découverte. Il dépend surtout des outils à connecter et des exemples réels disponibles. Vous n'attendez pas la fin pour voir le résultat : une version se teste chaque semaine.",
               "link": {
                 "href": "guide",
                 "id": "combien-de-temps-agent-ia",
@@ -454,7 +462,7 @@
             },
             {
               "q": "Y a-t-il un coût d'usage après la livraison ?",
-              "a": "Un agent IA entraîne généralement un coût d'usage, car il s'appuie sur des services de traitement facturés selon le volume de demandes. Ce coût est estimé au cadrage et figure dans la proposition écrite, à part du prix du projet. Le suivi mensuel reste facultatif."
+              "a": "Un agent IA entraîne généralement un coût d'usage, car il s'appuie sur des services de traitement facturés selon le volume de demandes. Ce coût est estimé dans la proposition écrite, à part du prix du projet. Le suivi mensuel reste facultatif."
             },
             {
               "q": "Agent IA ou automatisation : que choisir ?",
@@ -475,8 +483,8 @@
               }
             },
             {
-              "q": "Où sont traitées nos données ?",
-              "a": "Le lieu et les conditions de traitement de vos données sont choisis au cadrage, selon vos obligations, puis écrits dans la note de cadrage. Dans tous les cas, DoopDrex n'utilise pas vos données pour entraîner des modèles publics."
+              "q": "Que deviennent nos données ?",
+              "a": "Vos données servent uniquement à faire fonctionner votre agent, avec les accès définis ensemble au cadrage. DoopDrex n'utilise pas vos données pour entraîner des modèles. Un accord de confidentialité peut être signé sur demande."
             },
             {
               "q": "Dans quelles langues l'agent travaille-t-il ?",
@@ -484,7 +492,7 @@
             },
             {
               "q": "Travaillez-vous avec des entreprises à l'étranger ?",
-              "a": "Oui, DoopDrex travaille entièrement à distance avec des entreprises francophones et anglophones, quel que soit leur pays. Les échanges se font en français ou en anglais, par écrit et en visio, sur des créneaux compatibles avec votre fuseau horaire. Le contrat reprend la proposition écrite : périmètre, prix fixe, étapes de paiement et propriété de ce qui est livré."
+              "a": "Oui, DoopDrex travaille entièrement à distance avec des entreprises francophones et anglophones, quel que soit leur pays. Les échanges se font en français ou en anglais, par écrit et en visio, sur un créneau choisi ensemble. Le contrat reprend la proposition écrite : périmètre, prix fixe en euros ou en dollars américains, étapes de paiement et propriété de ce qui est livré."
             },
             {
               "q": "Que se passe-t-il si nous arrêtons de travailler ensemble ?",
@@ -596,7 +604,7 @@
           "items": [
             {
               "title": "Une note de cadrage écrite",
-              "text": "Le périmètre, les étapes de travail, les rôles et l'indicateur de réussite, validés avant de commencer."
+              "text": "Le périmètre, les étapes de travail, les rôles et l'indicateur de réussite, validés avant la construction."
             },
             {
               "title": "La plateforme en production",
@@ -625,7 +633,7 @@
           "steps": [
             {
               "title": "Cadrage",
-              "text": "Nous regardons comment votre équipe travaille vraiment, puis nous écrivons le périmètre. Vous recevez une proposition avec un prix fixe et une date de livraison.",
+              "text": "Première étape du projet, comprise dans le paiement de démarrage : nous regardons comment votre équipe travaille vraiment, puis nous écrivons le plan détaillé, avec le périmètre, les rôles et l'indicateur de réussite.",
               "youProvide": "Vos fichiers actuels et une personne qui connaît le processus."
             },
             {
@@ -735,7 +743,7 @@
             },
             {
               "title": "Vous payez ce que vous avez vu",
-              "text": "Le paiement se fait par étapes. Après l'acompte, chaque paiement correspond à une livraison que vous avez vue fonctionner."
+              "text": "Le paiement se fait en trois étapes : 40 % au démarrage, 30 % une fois la version complète testée et 30 % à la livraison. Chaque étape payée après le démarrage correspond à une version que vous avez vue fonctionner."
             },
             {
               "title": "Vous voyez l'outil avancer",
@@ -744,6 +752,14 @@
             {
               "title": "Tout vous appartient",
               "text": "Le code, les accès et les données sont à vous. Vous restez libre de travailler avec nous ou avec quelqu'un d'autre."
+            },
+            {
+              "title": "30 jours de corrections offertes",
+              "text": "Pendant 30 jours après la livraison, tout défaut repéré à l'usage est corrigé sans frais."
+            },
+            {
+              "title": "Accord de confidentialité sur demande",
+              "text": "Avant d'entrer dans le détail de votre activité, nous signons un accord de confidentialité sur simple demande."
             }
           ]
         },
@@ -756,11 +772,11 @@
             },
             {
               "q": "Combien de temps faut-il pour créer un logiciel sur mesure ?",
-              "a": "Le délai de création d'un logiciel sur mesure dépend du nombre d'étapes et de rôles à couvrir, des outils à relier et du volume de données à reprendre. La date de livraison est fixée par écrit dans la proposition, après le cadrage. Pendant la construction, votre équipe teste chaque semaine une version qui fonctionne."
+              "a": "Le délai de création d'un logiciel sur mesure dépend du nombre d'étapes et de rôles à couvrir, des outils à relier et du volume de données à reprendre. La date de livraison est fixée par écrit dans la proposition, remise après l'appel découverte. Pendant la construction, votre équipe teste chaque semaine une version qui fonctionne."
             },
             {
               "q": "Combien coûte un logiciel sur mesure ?",
-              "a": "Le prix d'un logiciel sur mesure dépend de son périmètre : nombre d'écrans et d'étapes, rôles et droits d'accès, outils à connecter, données à reprendre. DoopDrex n'affiche pas de tarif, car deux projets se ressemblent rarement. Après l'appel découverte, vous recevez un prix fixe, écrit avant tout engagement, et le paiement suit des étapes liées aux livraisons."
+              "a": "Le prix d'un logiciel sur mesure dépend de son périmètre : nombre d'écrans et d'étapes, rôles et droits d'accès, outils à connecter, données à reprendre. DoopDrex n'affiche pas de tarif, car deux projets se ressemblent rarement. Après l'appel découverte, vous recevez un prix fixe, écrit avant tout engagement. Le paiement se fait en trois étapes : 40 % au démarrage, 30 % une fois la version complète testée et 30 % à la livraison."
             },
             {
               "q": "Et si nos besoins changent en cours de route ?",
@@ -768,11 +784,11 @@
             },
             {
               "q": "Y a-t-il des coûts récurrents ?",
-              "a": "Un logiciel sur mesure entraîne un coût d'hébergement mensuel, facturé par l'hébergeur et estimé dans la proposition écrite. Les accès d'hébergement vous appartiennent, comme le reste. Le suivi mensuel est facultatif."
+              "a": "Un logiciel sur mesure entraîne un coût d'hébergement mensuel, facturé par l'hébergeur à votre nom et estimé dans la proposition écrite. Les accès d'hébergement vous appartiennent, comme le reste. Le suivi mensuel est facultatif."
             },
             {
               "q": "Comment nos données sont-elles protégées ?",
-              "a": "Les droits d'accès d'un logiciel sur mesure sont définis avec vous au cadrage : qui voit quoi, qui modifie quoi. Les données vous appartiennent. Les mises à jour de sécurité et les sauvegardes peuvent être confiées au suivi mensuel."
+              "a": "Les droits d'accès d'un logiciel sur mesure sont définis avec vous au cadrage : qui voit quoi, qui modifie quoi. Les données vous appartiennent, et un accord de confidentialité peut être signé sur demande. Les mises à jour de sécurité et les sauvegardes peuvent être confiées au suivi mensuel."
             },
             {
               "q": "Et si vous n'êtes plus disponible un jour ?",
@@ -784,7 +800,7 @@
             },
             {
               "q": "Travaillez-vous avec des entreprises à l'étranger ?",
-              "a": "Oui, DoopDrex travaille entièrement à distance avec des entreprises francophones et anglophones, quel que soit leur pays. Les échanges se font en français ou en anglais, par écrit et en visio, sur des créneaux compatibles avec votre fuseau horaire. Le contrat reprend la proposition écrite : périmètre, prix fixe, étapes de paiement et propriété de ce qui est livré."
+              "a": "Oui, DoopDrex travaille entièrement à distance avec des entreprises francophones et anglophones, quel que soit leur pays. Les échanges se font en français ou en anglais, par écrit et en visio, sur un créneau choisi ensemble. Le contrat reprend la proposition écrite : périmètre, prix fixe en euros ou en dollars américains, étapes de paiement et propriété de ce qui est livré."
             }
           ]
         },
@@ -918,7 +934,7 @@
           "steps": [
             {
               "title": "Inventaire",
-              "text": "Nous passons en revue vos saisies récurrentes et choisissons avec vous celles à automatiser. Vous recevez une proposition écrite à prix fixe.",
+              "text": "Première étape du projet, comprise dans le paiement de démarrage : nous passons en revue vos saisies récurrentes et précisons avec vous les règles de chaque automatisation et l'indicateur de réussite.",
               "youProvide": "La liste de vos tâches répétitives, avec des exemples réels."
             },
             {
@@ -962,7 +978,7 @@
             },
             {
               "title": "Vous payez ce que vous avez vu",
-              "text": "Le paiement se fait par étapes. Après l'acompte, chaque paiement correspond à une livraison que vous avez vue fonctionner."
+              "text": "Le paiement se fait en trois étapes : 40 % au démarrage, 30 % une fois la version complète testée et 30 % à la livraison. Chaque étape payée après le démarrage correspond à une version que vous avez vue fonctionner."
             },
             {
               "title": "Vous voyez l'outil avancer",
@@ -971,6 +987,14 @@
             {
               "title": "Vos accès restent les vôtres",
               "text": "Les comptes et accès utilisés vous appartiennent. Vous pouvez les reprendre à tout moment."
+            },
+            {
+              "title": "30 jours de corrections offertes",
+              "text": "Pendant 30 jours après la livraison, tout défaut repéré à l'usage est corrigé sans frais."
+            },
+            {
+              "title": "Accord de confidentialité sur demande",
+              "text": "Avant d'entrer dans le détail de votre activité, nous signons un accord de confidentialité sur simple demande."
             }
           ]
         },
@@ -979,7 +1003,7 @@
           "items": [
             {
               "q": "Nos outils peuvent-ils vraiment être reliés ?",
-              "a": "La plupart des logiciels courants peuvent être reliés, car ils permettent d'échanger des données. Quand un outil ne le permet pas, d'autres voies existent souvent, comme un export de fichier ou la lecture d'un e-mail. DoopDrex vérifie la faisabilité au cadrage, avant que vous vous engagiez."
+              "a": "La plupart des logiciels courants peuvent être reliés, car ils permettent d'échanger des données. Quand un outil ne le permet pas, d'autres voies existent souvent, comme un export de fichier ou la lecture d'un e-mail. DoopDrex vérifie la faisabilité avant la proposition écrite, donc avant que vous vous engagiez."
             },
             {
               "q": "Quelle différence avec un agent IA ?",
@@ -1004,7 +1028,7 @@
             },
             {
               "q": "Travaillez-vous avec des entreprises à l'étranger ?",
-              "a": "Oui, DoopDrex travaille entièrement à distance avec des entreprises francophones et anglophones, quel que soit leur pays. Les échanges se font en français ou en anglais, par écrit et en visio, sur des créneaux compatibles avec votre fuseau horaire. Le contrat reprend la proposition écrite : périmètre, prix fixe, étapes de paiement et propriété de ce qui est livré."
+              "a": "Oui, DoopDrex travaille entièrement à distance avec des entreprises francophones et anglophones, quel que soit leur pays. Les échanges se font en français ou en anglais, par écrit et en visio, sur un créneau choisi ensemble. Le contrat reprend la proposition écrite : périmètre, prix fixe en euros ou en dollars américains, étapes de paiement et propriété de ce qui est livré."
             }
           ]
         },
@@ -1129,7 +1153,7 @@
           "steps": [
             {
               "title": "Cadrage",
-              "text": "Nous clarifions vos offres, vos cibles et ce que doit faire le visiteur. Vous recevez une proposition écrite à prix fixe.",
+              "text": "Première étape du projet, comprise dans le paiement de démarrage : nous clarifions vos offres, vos cibles et ce que doit faire le visiteur, puis nous fixons le plan détaillé.",
               "youProvide": "Votre site actuel et ce que vous savez de vos clients."
             },
             {
@@ -1173,7 +1197,7 @@
             },
             {
               "title": "Vous payez ce que vous avez vu",
-              "text": "Le paiement se fait par étapes. Après l'acompte, chaque paiement correspond à une livraison que vous avez vue fonctionner."
+              "text": "Le paiement se fait en trois étapes : 40 % au démarrage, 30 % une fois la version complète testée et 30 % à la livraison. Chaque étape payée après le démarrage correspond à une version que vous avez vue fonctionner."
             },
             {
               "title": "Rien n'est publié sans vous",
@@ -1182,6 +1206,14 @@
             {
               "title": "Tout vous appartient",
               "text": "Le code, les accès et les données sont à vous. Vous restez libre de travailler avec nous ou avec quelqu'un d'autre."
+            },
+            {
+              "title": "30 jours de corrections offertes",
+              "text": "Pendant 30 jours après la livraison, tout défaut repéré à l'usage est corrigé sans frais."
+            },
+            {
+              "title": "Accord de confidentialité sur demande",
+              "text": "Avant d'entrer dans le détail de votre activité, nous signons un accord de confidentialité sur simple demande."
             }
           ]
         },
@@ -1206,11 +1238,11 @@
             },
             {
               "q": "Comment travailler ensemble avec le décalage horaire ?",
-              "a": "Le décalage horaire pose peu de problèmes, car l'essentiel du travail se fait par écrit et sur des versions en ligne que vous consultez quand vous le souhaitez. Les appels sont fixés sur un créneau qui convient à vos horaires."
+              "a": "Le décalage horaire pose peu de problèmes, car l'essentiel du travail se fait par écrit et sur des versions en ligne que vous consultez quand vous le souhaitez. Les appels se font sur un créneau choisi ensemble."
             },
             {
               "q": "Travaillez-vous avec des entreprises à l'étranger ?",
-              "a": "Oui, DoopDrex travaille entièrement à distance avec des entreprises francophones et anglophones, quel que soit leur pays. Les échanges se font en français ou en anglais, par écrit et en visio, sur des créneaux compatibles avec votre fuseau horaire. Le contrat reprend la proposition écrite : périmètre, prix fixe, étapes de paiement et propriété de ce qui est livré."
+              "a": "Oui, DoopDrex travaille entièrement à distance avec des entreprises francophones et anglophones, quel que soit leur pays. Les échanges se font en français ou en anglais, par écrit et en visio, sur un créneau choisi ensemble. Le contrat reprend la proposition écrite : périmètre, prix fixe en euros ou en dollars américains, étapes de paiement et propriété de ce qui est livré."
             }
           ]
         },
@@ -1244,7 +1276,7 @@
           "audience": "Pour les entreprises qui utilisent un outil, une automatisation ou un site, et qui préfèrent ne pas s'en occuper.",
           "assurances": [
             "Montant mensuel fixe et écrit",
-            "Facultatif",
+            "Facultatif, sans durée d'engagement",
             "Code, accès et données restent à vous"
           ]
         },
@@ -1333,8 +1365,8 @@
               "text": "Un champ à ajouter, un e-mail à reformuler, un rapport à ajuster, dans la limite prévue."
             },
             {
-              "title": "Un compte rendu",
-              "text": "Ce qui a été fait, et ce qui mérite votre attention."
+              "title": "Un compte rendu mensuel",
+              "text": "Envoyé le 1er de chaque mois : ce qui a été fait, et ce qui mérite votre attention."
             }
           ]
         },
@@ -1386,8 +1418,8 @@
               "text": "Le montant mensuel est fixe et écrit. Il ne change pas sans votre accord."
             },
             {
-              "title": "Aucune obligation",
-              "text": "Le suivi est facultatif. Ce que nous avons livré fonctionne et vous appartient, avec ou sans lui."
+              "title": "Sans durée d'engagement",
+              "text": "Le suivi est facultatif et résiliable. Ce que nous avons livré fonctionne et vous appartient, avec ou sans lui."
             },
             {
               "title": "Pas de surprise sur les évolutions",
@@ -1416,15 +1448,15 @@
             },
             {
               "q": "Que se passe-t-il si nous arrêtons le suivi ?",
-              "a": "Si vous arrêtez le suivi, vous gardez tout : code, accès, données et documentation. Les conditions d'arrêt sont écrites dans le contrat de suivi."
+              "a": "Le suivi est résiliable, sans durée d'engagement. Si vous l'arrêtez, vous gardez tout : code, accès, données et documentation. Les conditions d'arrêt sont écrites dans le contrat de suivi."
             },
             {
               "q": "Quand vos demandes sont-elles traitées ?",
-              "a": "Le suivi DoopDrex ne comprend pas d'intervention à toute heure. Les jours et horaires de traitement des demandes sont fixés dans le contrat de suivi, selon votre fuseau horaire."
+              "a": "Le suivi DoopDrex n'inclut pas d'astreinte : il n'y a pas d'intervention à toute heure. Les jours et horaires de traitement des demandes sont définis dans le contrat de suivi."
             },
             {
               "q": "Travaillez-vous avec des entreprises à l'étranger ?",
-              "a": "Oui, DoopDrex travaille entièrement à distance avec des entreprises francophones et anglophones, quel que soit leur pays. Les échanges se font en français ou en anglais, par écrit et en visio, sur des créneaux compatibles avec votre fuseau horaire. Le contrat reprend la proposition écrite : périmètre, prix fixe, étapes de paiement et propriété de ce qui est livré."
+              "a": "Oui, DoopDrex travaille entièrement à distance avec des entreprises francophones et anglophones, quel que soit leur pays. Les échanges se font en français ou en anglais, par écrit et en visio, sur un créneau choisi ensemble. Le contrat reprend la proposition écrite : périmètre, prix fixe en euros ou en dollars américains, étapes de paiement et propriété de ce qui est livré."
             }
           ]
         },
@@ -1781,10 +1813,11 @@
     "expect": {
       "title": "Ce qui se passe ensuite",
       "points": [
-        "Nous lisons votre message et revenons vers vous pour fixer un créneau.",
+        "Nous lisons votre message et revenons vers vous sous 2 jours ouvrés pour fixer un créneau.",
         "Pendant 30 minutes en visio, nous passons en revue les tâches qui reviennent chaque semaine dans votre équipe.",
         "Vous repartez avec des pistes concrètes, même si nous ne travaillons pas ensemble.",
-        "Si un projet a du sens, vous recevez une proposition écrite : périmètre, prix fixe et date de livraison, avant tout engagement."
+        "Si un projet a du sens, vous recevez une proposition écrite : périmètre, prix fixe et date de livraison, avant tout engagement.",
+        "Besoin d'un accord de confidentialité avant d'entrer dans le détail ? Nous le signons sur demande."
       ]
     },
     "form": {
@@ -1795,7 +1828,7 @@
       "messagePlaceholder": "Par exemple : nous recopions chaque commande du formulaire vers un tableur, puis vers la facturation.",
       "submit": "Demander mon appel découverte",
       "sending": "Envoi en cours…",
-      "success": "Merci. Votre message est bien arrivé. Nous revenons vers vous pour fixer l'appel.",
+      "success": "Merci. Votre message est bien arrivé. Nous revenons vers vous sous 2 jours ouvrés pour fixer l'appel.",
       "error": "L'envoi n'a pas abouti. Vérifiez votre connexion, puis réessayez dans un instant.",
       "required": "Ce champ est requis.",
       "invalidEmail": "Cette adresse e-mail ne semble pas valide.",
@@ -1832,15 +1865,15 @@
     "notice": [
       {
         "title": "Éditeur du site",
-        "text": "Le site DoopDrex est édité par [À COMPLÉTER : nom ou raison sociale], [À COMPLÉTER : statut juridique], dont le siège est situé [À COMPLÉTER : adresse]. Numéro d'immatriculation : [À COMPLÉTER : numéro d'immatriculation]. Contact : [À COMPLÉTER : adresse e-mail de contact]."
+        "text": "Le site DoopDrex est édité par Olouwa Shegoun Abdul Haad MOUSSA, sous le nom commercial DoopDrex, personne physique, sans société immatriculée. Immatriculation : sans objet. Adresse postale communiquée sur demande légitime à contact@doopdrex.com. Contact : contact@doopdrex.com."
       },
       {
         "title": "Responsable de la publication",
-        "text": "[À COMPLÉTER : nom du responsable de la publication]."
+        "text": "Olouwa Shegoun Abdul Haad MOUSSA."
       },
       {
         "title": "Hébergeur",
-        "text": "Le site est hébergé par [À COMPLÉTER : nom de l'hébergeur], [À COMPLÉTER : adresse de l'hébergeur]."
+        "text": "Le site est hébergé par Vercel Inc., 440 N Barranca Avenue #4133, Covina, CA 91723, États-Unis."
       },
       {
         "title": "Propriété intellectuelle",
@@ -1851,7 +1884,7 @@
     "privacy": [
       {
         "title": "Responsable du traitement",
-        "text": "Les données collectées sur ce site sont traitées par [À COMPLÉTER : nom ou raison sociale], éditeur du site. Contact : [À COMPLÉTER : adresse e-mail de contact]."
+        "text": "Les données collectées sur ce site sont traitées par Olouwa Shegoun Abdul Haad MOUSSA, sous le nom commercial DoopDrex, éditeur du site. Contact : contact@doopdrex.com."
       },
       {
         "title": "Données collectées",
@@ -1859,19 +1892,19 @@
       },
       {
         "title": "Utilisation",
-        "text": "Ces données servent uniquement à répondre à votre demande et à organiser l'appel découverte. Elles ne sont ni vendues, ni louées, ni utilisées à des fins publicitaires."
+        "text": "Ces données servent uniquement à répondre à votre demande et à organiser l'appel découverte, puis, si un projet démarre, à gérer la relation contractuelle. Elles ne sont ni vendues, ni louées, ni utilisées à des fins publicitaires."
       },
       {
         "title": "Base légale",
-        "text": "Le traitement repose sur votre demande : il est nécessaire pour y répondre avant tout éventuel contrat."
+        "text": "Le traitement repose sur votre demande : il est nécessaire pour y répondre avant tout éventuel contrat. Si un projet démarre, il repose ensuite sur l'exécution du contrat et sur nos obligations légales, notamment comptables."
       },
       {
         "title": "Destinataires",
-        "text": "Le contenu du formulaire nous est transmis par e-mail, par l'intermédiaire d'un prestataire d'envoi d'e-mails : [À COMPLÉTER : nom du prestataire et pays de traitement]. Il n'est communiqué à aucun autre tiers."
+        "text": "Le contenu du formulaire nous est transmis par e-mail grâce à trois prestataires : Resend (Plus Five Five, Inc., 2261 Market Street #5039, San Francisco, CA 94114, États-Unis), qui envoie le message, avec un traitement aux États-Unis ; ImprovMX Incorporated (États-Unis), qui le reçoit et le transfère, avec un passage temporaire par la France et une livraison possible depuis les États-Unis ; Gmail (Google), qui héberge notre boîte de réception. Le site lui-même est hébergé par Vercel Inc. (États-Unis), par les serveurs duquel transitent les envois du formulaire."
       },
       {
         "title": "Durée de conservation",
-        "text": "Les messages reçus via le formulaire sont conservés [À COMPLÉTER : durée de conservation des demandes sans suite]. Si un projet démarre, les échanges sont conservés [À COMPLÉTER : durée de conservation pour les clients]."
+        "text": "Les messages reçus via le formulaire sont conservés 3 ans après le dernier contact s'ils restent sans suite. Si un projet démarre, les échanges sont conservés pendant toute la relation, puis 3 ans, hors documents comptables, conservés selon les durées légales."
       },
       {
         "title": "Cookies et stockage local",
@@ -1879,7 +1912,7 @@
       },
       {
         "title": "Vos droits",
-        "text": "Vous pouvez demander l'accès à vos données, leur rectification, leur effacement, la limitation de leur traitement ou leur portabilité, et vous opposer à leur traitement. Écrivez-nous à [À COMPLÉTER : adresse e-mail de contact]. Vous pouvez aussi adresser une réclamation à [À COMPLÉTER : autorité de protection des données compétente]."
+        "text": "Vous pouvez demander l'accès à vos données, leur rectification, leur effacement, la limitation de leur traitement ou leur portabilité, et vous opposer à leur traitement. Écrivez-nous à contact@doopdrex.com. Vous pouvez aussi adresser une réclamation à l'Autorité de protection des données à caractère personnel (APDP) du Bénin."
       }
     ],
     "updated": "Dernière mise à jour : {date}"
@@ -1892,8 +1925,11 @@
       "Le client reçoit le code, les accès et les données de ce qui est livré.",
       "Prix fixe écrit avant tout engagement ; aucun tarif public.",
       "Une version testable chaque semaine pendant le projet.",
-      "Les données des clients ne servent pas à entraîner des modèles publics.",
-      "Travail entièrement à distance, en français ou en anglais."
+      "DoopDrex n'utilise pas les données de ses clients pour entraîner des modèles.",
+      "Travail entièrement à distance, en français ou en anglais.",
+      "Studio d'une seule personne : son fondateur, Olouwa Shegoun Abdul Haad Moussa, cadre, construit et assure le suivi.",
+      "30 jours de corrections gratuites après la livraison.",
+      "Réponse aux demandes de contact sous 2 jours ouvrés."
     ]
   },
   "about": {
@@ -1918,7 +1954,7 @@
       },
       {
         "label": "Interlocuteur",
-        "value": "La personne qui construit"
+        "value": "Olouwa Shegoun Abdul Haad Moussa, fondateur"
       }
     ],
     "story": {
@@ -1927,6 +1963,13 @@
         "DoopDrex existe parce que trop d'équipes passent leurs semaines à recopier, trier et relancer. Ce travail n'apparaît dans aucun budget, mais il coûte des heures, des prospects et de l'énergie à des personnes recrutées pour autre chose.",
         "Les outils généralistes promettent de régler le problème, mais ils obligent souvent à changer sa façon de travailler. DoopDrex prend le chemin inverse : partir de la façon dont votre équipe travaille vraiment, puis construire l'outil exact qui lui manque.",
         "Le studio est volontairement indépendant. Vous parlez à la personne qui construit votre outil, du premier appel à la mise en service, sans intermédiaire."
+      ]
+    },
+    "founder": {
+      "title": "Qui sera votre interlocuteur ?",
+      "paragraphs": [
+        "DoopDrex est un studio tenu par une seule personne. Son fondateur, Olouwa Shegoun Abdul Haad Moussa, mène l'appel découverte, cadre votre projet, construit l'outil et en assure le suivi.",
+        "Vous n'avez donc qu'un interlocuteur, du premier appel à la mise en service et au-delà. Ce que vous expliquez ne passe pas par un chef de projet : vous le dites directement à la personne qui construit."
       ]
     },
     "principles": {
@@ -1946,7 +1989,7 @@
         },
         {
           "title": "Tout vous appartient",
-          "text": "Le code, les accès et les données sont à vous. Vos données ne servent pas à entraîner des modèles publics."
+          "text": "Le code, les accès et les données sont à vous. Nous n'utilisons pas vos données pour entraîner des modèles."
         }
       ]
     },
@@ -1955,15 +1998,15 @@
       "items": [
         {
           "q": "Où êtes-vous basés ?",
-          "a": "DoopDrex travaille entièrement à distance, avec des clients francophones et anglophones. Les appels se font en visio et le suivi du projet par écrit, sur des créneaux compatibles avec votre fuseau horaire."
+          "a": "DoopDrex travaille entièrement à distance, avec des clients francophones et anglophones. Les appels se font en visio, sur un créneau choisi ensemble, et le suivi du projet se fait par écrit."
         },
         {
           "q": "Avec quels pays travaillez-vous ?",
-          "a": "DoopDrex travaille avec des entreprises de tout pays, dès lors que les échanges peuvent se faire en français ou en anglais. Le contrat reprend la proposition écrite : périmètre, prix fixe, étapes de paiement et propriété de ce qui est livré."
+          "a": "DoopDrex travaille avec des entreprises de tout pays, dès lors que les échanges peuvent se faire en français ou en anglais. Le contrat reprend la proposition écrite : périmètre, prix fixe en euros ou en dollars américains, étapes de paiement et propriété de ce qui est livré."
         },
         {
           "q": "Qui construit les outils ?",
-          "a": "Les outils DoopDrex sont construits par la personne qui est votre interlocuteur, du premier appel à la mise en service. Il n'y a pas d'intermédiaire entre vous et le travail."
+          "a": "Les outils DoopDrex sont construits par Olouwa Shegoun Abdul Haad Moussa, fondateur du studio et votre interlocuteur du premier appel à la mise en service. Il n'y a pas d'intermédiaire entre vous et le travail."
         }
       ]
     },
@@ -1978,7 +2021,7 @@
     "indexLead": "Des réponses claires aux questions que se posent les dirigeants avant de confier une tâche à un agent IA, à une automatisation ou à un logiciel sur mesure.",
     "common": {
       "updated": "Mis à jour le {date}",
-      "byline": "Par DoopDrex",
+      "byline": "Par Olouwa Shegoun Abdul Haad Moussa, fondateur de DoopDrex",
       "takeawaysTitle": "L'essentiel",
       "relatedTitle": "L'offre concernée",
       "moreTitle": "Pour aller plus loin",
@@ -2100,7 +2143,7 @@
           },
           {
             "q": "Faut-il changer d'outils pour automatiser ou utiliser un agent IA ?",
-            "a": "Ni l'automatisation ni un agent IA n'imposent de changer d'outils. Les deux se branchent sur vos logiciels actuels, comme votre messagerie, votre CRM ou votre logiciel comptable. DoopDrex vérifie au cadrage que chaque outil peut être relié, avant toute proposition."
+            "a": "Ni l'automatisation ni un agent IA n'imposent de changer d'outils. Les deux se branchent sur vos logiciels actuels, comme votre messagerie, votre CRM ou votre logiciel comptable. DoopDrex vérifie que chaque outil peut être relié avant toute proposition."
           },
           {
             "q": "Par quoi commencer ?",
@@ -2120,10 +2163,10 @@
       "combien-de-temps-agent-ia": {
         "meta": {
           "title": "Combien de temps pour créer un agent IA ?",
-          "description": "Les étapes pour créer un agent IA, ce qui allonge ou raccourcit le délai, et comment une date de livraison fiable se fixe après le cadrage du projet."
+          "description": "Les étapes pour créer un agent IA, ce qui allonge ou raccourcit le délai, et comment une date de livraison fiable se fixe avant tout engagement."
         },
         "title": "Combien de temps faut-il pour créer un agent IA ?",
-        "answer": "Le temps nécessaire pour créer un agent IA dépend surtout de trois facteurs : le nombre d'outils à connecter, la complexité des règles métier et la disponibilité d'exemples réels. Un projet bien cadré suit quatre étapes : cadrage, branchement, tests sur des dossiers réels et mise en service. La date de livraison se fixe après le cadrage.",
+        "answer": "Le temps nécessaire pour créer un agent IA dépend surtout de trois facteurs : le nombre d'outils à connecter, la complexité des règles métier et la disponibilité d'exemples réels. Un projet bien cadré suit quatre étapes : cadrage, branchement, tests sur des dossiers réels et mise en service. La date de livraison est écrite dans la proposition, avant tout engagement.",
         "takeaways": [
           "Le délai dépend des outils à connecter, des règles et des exemples disponibles.",
           "Le cadrage fixe la tâche, les règles et l'indicateur de réussite.",
@@ -2179,9 +2222,9 @@
           },
           {
             "title": "Comment DoopDrex fixe-t-il la date de livraison ?",
-            "answer": "DoopDrex fixe la date de livraison d'un agent IA après le cadrage, et l'écrit dans la proposition avec le périmètre et un prix fixe.",
+            "answer": "DoopDrex fixe la date de livraison d'un agent IA après l'appel découverte, et l'écrit dans la proposition avec le périmètre et un prix fixe.",
             "paragraphs": [
-              "La date dépend de ce que le cadrage a révélé : outils, règles, langues, exemples disponibles. Si un changement de périmètre la modifie en cours de route, il est annoncé avant, avec son impact sur le délai et le prix.",
+              "La date dépend de ce que l'appel découverte a permis d'établir : outils, règles, langues, exemples disponibles. Si un changement de périmètre la modifie en cours de route, il est annoncé avant, avec son impact sur le délai et le prix.",
               "Pendant tout le projet, une version testable chaque semaine permet de voir où en est l'agent. Vous n'attendez pas la fin pour découvrir le résultat."
             ]
           }
@@ -2189,7 +2232,7 @@
         "faq": [
           {
             "q": "Peut-on voir l'agent avancer avant la fin du projet ?",
-            "a": "Oui, un agent IA DoopDrex se teste chaque semaine pendant sa construction. Le paiement suit des étapes liées aux livraisons que vous avez vues fonctionner : après l'acompte, vous payez à mesure que l'agent avance. Les démos présentées pendant l'appel découverte donnent aussi une idée concrète du résultat."
+            "a": "Oui, un agent IA DoopDrex se teste chaque semaine pendant sa construction. Le paiement se fait en trois étapes : 40 % au démarrage, 30 % une fois la version complète testée et 30 % à la livraison. Après le démarrage, vous ne payez que ce que vous avez vu fonctionner. Les démos présentées pendant l'appel découverte donnent aussi une idée concrète du résultat."
           },
           {
             "q": "Que doit fournir notre équipe pendant le projet ?",
@@ -2197,7 +2240,7 @@
           },
           {
             "q": "Le délai change-t-il si l'agent doit parler plusieurs langues ?",
-            "a": "Oui, chaque langue supplémentaire allonge le projet d'agent IA, car elle doit être testée sur des cas réels avant la mise en service. Un agent en français et en anglais demande des exemples dans les deux langues. Le nombre de langues est fixé au cadrage."
+            "a": "Oui, chaque langue supplémentaire allonge le projet d'agent IA, car elle doit être testée sur des cas réels avant la mise en service. Un agent en français et en anglais demande des exemples dans les deux langues. Le nombre de langues est fixé dans la proposition écrite."
           },
           {
             "q": "Peut-on commencer petit et élargir ensuite ?",
@@ -2206,7 +2249,7 @@
         ],
         "cta": {
           "title": "Quand votre agent pourrait-il être en service ?",
-          "text": "Décrivez-nous la tâche et vos outils. Après le cadrage, vous recevez une date de livraison écrite, avec un prix fixe.",
+          "text": "Décrivez-nous la tâche et vos outils. Après l'appel découverte, vous recevez une date de livraison écrite, avec un prix fixe.",
           "button": "Obtenir une date pour votre projet"
         }
       },
@@ -2323,11 +2366,11 @@
           },
           {
             "q": "Peut-on transformer notre chatbot actuel en agent IA ?",
-            "a": "Un chatbot existant peut parfois servir de point d'entrée à un agent IA métier, qui prend le relais pour les demandes nécessitant vos outils. La faisabilité dépend de l'outil en place. DoopDrex l'examine au cadrage, avant toute proposition."
+            "a": "Un chatbot existant peut parfois servir de point d'entrée à un agent IA métier, qui prend le relais pour les demandes nécessitant vos outils. La faisabilité dépend de l'outil en place. DoopDrex l'examine avant toute proposition."
           },
           {
             "q": "Un agent IA utilise-t-il nos données pour s'entraîner ?",
-            "a": "Non, un agent IA DoopDrex n'utilise pas vos données pour entraîner des modèles publics. Elles servent uniquement à faire fonctionner votre agent. Le lieu et les conditions de traitement sont choisis au cadrage et écrits dans la note de cadrage."
+            "a": "Non. DoopDrex n'utilise pas vos données pour entraîner des modèles : elles servent uniquement à faire fonctionner votre agent. Un accord de confidentialité peut être signé sur demande."
           },
           {
             "q": "Un agent IA peut-il recevoir les demandes du chat de notre site ?",
@@ -2368,7 +2411,7 @@
             "title": "Quels facteurs font varier le prix d'un agent IA ?",
             "answer": "Le prix d'un agent IA varie selon le nombre d'outils à connecter, la complexité des règles, le volume de demandes, le nombre de langues et le niveau de validation attendu.",
             "paragraphs": [
-              "Aucun de ces facteurs n'est lié à une technologie à la mode. Ils décrivent tous la tâche à accomplir, et c'est pour cela qu'un bon cadrage est la meilleure façon d'obtenir un prix juste."
+              "Aucun de ces facteurs n'est lié à une technologie à la mode. Ils décrivent tous la tâche à accomplir, et c'est pour cela que bien décrire la tâche est la meilleure façon d'obtenir un prix juste."
             ],
             "list": [
               "Outils : chaque outil à connecter, comme la messagerie, le CRM ou la base de commandes, demande un travail d'intégration.",
@@ -2383,7 +2426,7 @@
             "answer": "Le coût d'usage d'un agent IA est la dépense récurrente liée aux services de traitement qu'il consomme à chaque demande, en plus du prix de construction.",
             "paragraphs": [
               "Ce coût augmente avec le volume de demandes et la longueur des textes traités. Il est en général facturé chaque mois par les fournisseurs de ces services.",
-              "Il doit être estimé avant de s'engager. Chez DoopDrex, il est calculé au cadrage à partir de vos volumes et figure dans la proposition écrite, séparément du prix du projet. Le suivi mensuel, qui couvre l'entretien de l'agent, reste facultatif."
+              "Il doit être estimé avant de s'engager. Chez DoopDrex, il est estimé à partir de vos volumes et figure dans la proposition écrite, séparément du prix du projet. Le suivi mensuel, qui couvre l'entretien de l'agent, reste facultatif."
             ]
           },
           {
@@ -2391,7 +2434,7 @@
             "answer": "Le meilleur moyen d'éviter les mauvaises surprises sur le budget d'un agent IA est d'obtenir un prix fixe écrit, un périmètre précis et un paiement par étapes.",
             "paragraphs": [
               "Un devis au temps passé fait porter le risque de dépassement par le client. Un prix fixe oblige le prestataire à cadrer sérieusement avant de s'engager.",
-              "Chez DoopDrex, le périmètre, le prix et la date sont écrits avant tout engagement. Tout changement de périmètre est annoncé avant, avec son impact. Après l'acompte, chaque paiement correspond à une livraison que vous avez vue fonctionner."
+              "Chez DoopDrex, le périmètre, le prix et la date sont écrits avant tout engagement. Tout changement de périmètre est annoncé avant, avec son impact. Le paiement se fait en trois étapes : 40 % au démarrage, 30 % une fois la version complète testée et 30 % à la livraison."
             ]
           },
           {
@@ -2414,7 +2457,7 @@
           },
           {
             "q": "Comment se passe le paiement ?",
-            "a": "Le paiement d'un projet DoopDrex se fait par étapes : un acompte au démarrage, puis des paiements liés aux livraisons que vous avez vues fonctionner. Vous testez une version chaque semaine, ce qui vous permet de suivre précisément ce que vous payez."
+            "a": "Le paiement d'un projet DoopDrex se fait en trois étapes : 40 % au démarrage, 30 % une fois la version complète testée et 30 % à la livraison. Le prix est fixé en euros ou en dollars américains. Vous testez une version chaque semaine, ce qui vous permet de suivre précisément ce que vous payez."
           },
           {
             "q": "Le coût d'usage peut-il exploser si le volume augmente ?",
@@ -2549,14 +2592,14 @@
       {
         "id": "cadrage",
         "term": "Cadrage",
-        "definition": "Le cadrage est la phase de début de projet où l'on définit par écrit le périmètre, les règles, le prix, la date de livraison et l'indicateur de réussite.",
-        "text": "Un bon cadrage évite la plupart des malentendus. Chez DoopDrex, il aboutit à une note de cadrage et à une proposition écrite à prix fixe, avant tout engagement. Il précise aussi ce que le client fournit : exemples, accès, référent.",
+        "definition": "Le cadrage est la première étape d'un projet, où l'on précise par écrit le plan détaillé : périmètre, règles et indicateur de réussite.",
+        "text": "Un bon cadrage évite la plupart des malentendus. Chez DoopDrex, le prix fixe et la date de livraison sont écrits dans la proposition remise après l'appel découverte, avant tout engagement. Le cadrage, compris dans le paiement de démarrage, aboutit ensuite à une note de cadrage. Il précise aussi ce que le client fournit : exemples, accès, référent.",
         "offer": null
       },
       {
         "id": "indicateur-de-reussite",
         "term": "Indicateur de réussite",
-        "definition": "Un indicateur de réussite est la mesure, choisie avant le projet, qui dira si l'outil livré remplit son rôle.",
+        "definition": "Un indicateur de réussite est la mesure, choisie au cadrage, qui dira si l'outil livré remplit son rôle.",
         "text": "Pour un agent IA, ce peut être la part de réponses validées sans modification. Pour une automatisation, le nombre de saisies manuelles supprimées. Pour un site, le nombre de demandes de contact. Fixé au cadrage, il évite de juger le résultat à l'impression.",
         "offer": null
       },

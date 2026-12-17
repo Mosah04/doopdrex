@@ -37,6 +37,7 @@ export type AboutCopy = {
   definition: { question: string; answer: string };
   facts: { label: string; value: string }[];
   story: { title: string; paragraphs: string[] };
+  founder: { title: string; paragraphs: string[] };
   principles: { title: string; items: Item[] };
   faq: { title: string; items: FaqItem[] };
   cta: Cta;
