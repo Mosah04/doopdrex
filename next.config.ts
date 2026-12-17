@@ -11,6 +11,13 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   async redirects() {
     return [
+      // The old Vercel address is a duplicate of the real domain. The Search Console file stays reachable there.
+      {
+        source: "/:path((?!googlee65da99a0ffc2737\\.html$).*)",
+        has: [{ type: "host", value: "doopdrex.vercel.app" }],
+        destination: "https://www.doopdrex.com/:path",
+        permanent: true,
+      },
       // English lives at the root: "/en/..." is a permanent duplicate.
       { source: "/en", destination: "/", permanent: true },
       { source: "/en/:path*", destination: "/:path*", permanent: true },
