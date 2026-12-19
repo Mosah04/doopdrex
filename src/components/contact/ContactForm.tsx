@@ -6,7 +6,7 @@ import styles from "./ContactForm.module.css";
 
 export type ContactLabels = {
   name: string; email: string; company: string; offer: string; offerUnsure: string;
-  country: string; language: string; optional: string; message: string; messagePlaceholder: string;
+  country: string; language: string; more: string; message: string; messagePlaceholder: string;
   submit: string; sending: string; success: string; error: string; required: string; invalidEmail: string;
 };
 
@@ -20,18 +20,20 @@ type Props = {
   /** Page the visitor came from (offer or demo), sent along with the request. */
   source?: string;
   privacy: ReactNode;
-  /** Shown after a successful request, e.g. the booking link. */
-  after?: ReactNode;
+  /** Shown after a successful request (the booking link), by call language as named in `languages`. */
+  after: Record<string, ReactNode>;
 };
 
 export function ContactForm({ labels, offers, languages, defaultOffer, locale, source, privacy, after }: Props) {
   const [state, action, pending] = useActionState<ContactState, FormData>(sendContact, { status: "idle" });
 
+  const pageLanguage = languages.find(([code]) => code === locale)?.[1] ?? "";
+
   if (state.status === "success") {
     return (
       <div className={`glass ${styles.form}`} role="status">
         <p className={`serif ${styles.success}`}>{labels.success}</p>
-        {after}
+        {after[state.fields?.language ?? ""] ?? after[pageLanguage]}
       </div>
     );
   }
@@ -47,7 +49,6 @@ export function ContactForm({ labels, offers, languages, defaultOffer, locale, s
         {errorText(f)}
       </span>
     );
-  const optional = <span className={styles.optional}> · {labels.optional}</span>;
 
   return (
     <form action={action} className={`glass ${styles.form}`} noValidate>
@@ -65,44 +66,48 @@ export function ContactForm({ labels, offers, languages, defaultOffer, locale, s
           {message("email")}
         </label>
       </div>
-      <div className={styles.row}>
-        <label>
-          <span>{labels.company}{optional}</span>
-          <input name="company" autoComplete="organization" defaultValue={v.company} />
-        </label>
-        <label>
-          <span>{labels.country}{optional}</span>
-          <input name="country" autoComplete="country-name" defaultValue={v.country} />
-        </label>
-      </div>
-      <div className={styles.row}>
-        <label>
-          {labels.offer}
-          <select name="offer" defaultValue={v.offer ?? defaultOffer ?? ""}>
-            <option value="">{labels.offerUnsure}</option>
-            {offers.map(([id, name]) => (
-              <option key={id} value={name}>
-                {name}
-              </option>
-            ))}
-          </select>
-        </label>
-        <label>
-          {labels.language}
-          <select name="language" defaultValue={v.language ?? languages.find(([code]) => code === locale)?.[1]}>
-            {languages.map(([code, name]) => (
-              <option key={code} value={name}>
-                {name}
-              </option>
-            ))}
-          </select>
-        </label>
-      </div>
       <label>
         {labels.message}
         <textarea name="message" required rows={5} placeholder={labels.messagePlaceholder} defaultValue={v.message} {...a11y("message")} />
         {message("message")}
       </label>
+      {/* Optional fields stay folded: three fields are enough to write. They are sent either way. */}
+      <details className={styles.more}>
+        <summary>{labels.more}</summary>
+        <div className={styles.row}>
+          <label>
+            {labels.company}
+            <input name="company" autoComplete="organization" defaultValue={v.company} />
+          </label>
+          <label>
+            {labels.country}
+            <input name="country" autoComplete="country-name" defaultValue={v.country} />
+          </label>
+        </div>
+        <div className={styles.row}>
+          <label>
+            {labels.offer}
+            <select name="offer" defaultValue={v.offer ?? defaultOffer ?? ""}>
+              <option value="">{labels.offerUnsure}</option>
+              {offers.map(([id, name]) => (
+                <option key={id} value={name}>
+                  {name}
+                </option>
+              ))}
+            </select>
+          </label>
+          <label>
+            {labels.language}
+            <select name="language" defaultValue={v.language ?? pageLanguage}>
+              {languages.map(([code, name]) => (
+                <option key={code} value={name}>
+                  {name}
+                </option>
+              ))}
+            </select>
+          </label>
+        </div>
+      </details>
       <input className={styles.trap} name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" />
       {state.status === "error" && (
         <p className={styles.error} role="alert">

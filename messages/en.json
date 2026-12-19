@@ -23,7 +23,7 @@
     },
     "privacy": {
       "title": "Privacy policy",
-      "description": "What the DoopDrex contact form collects, how it's used, how long it's kept and your rights. No analytics, no advertising cookies, one language cookie."
+      "description": "What the DoopDrex contact form and call booking collect, how it's used, how long it's kept and your rights. No analytics, no advertising cookies."
     },
     "notFound": {
       "title": "Page not found"
@@ -1809,15 +1809,26 @@
   },
   "contact": {
     "title": "Let's talk about your lost hours.",
-    "lead": "Book a free 30-minute discovery call, with no commitment. Tell us in a few lines what's eating your team's time, and we'll prepare the call around your message.",
+    "lead": "A free 30-minute call, with no commitment. Bring one repetitive task, leave with concrete next steps.",
     "expect": {
-      "title": "What happens next",
+      "title": "How it works.",
       "points": [
-        "We read your message and get back to you within 2 business days to set a time.",
-        "Over a 30-minute video call, we go through the tasks that come back every week for your team.",
-        "You leave with concrete next steps, even if we don't end up working together.",
-        "If a project makes sense, you get a written proposal: scope, fixed price and delivery date, before any commitment.",
-        "Need a non-disclosure agreement before going into detail? We'll sign one on request."
+        {
+          "title": "You pick a time",
+          "text": "The confirmation arrives by email. We'll sign an NDA on request."
+        },
+        {
+          "title": "We talk on a video call",
+          "text": "In English or French, with Haad Moussa, the founder, who would build your tool."
+        },
+        {
+          "title": "You keep the ideas",
+          "text": "They're yours, even if we don't end up working together."
+        },
+        {
+          "title": "You decide whether to go ahead",
+          "text": "If a project makes sense, you get a written proposal: scope, fixed price and delivery date."
+        }
       ]
     },
     "form": {
@@ -1826,9 +1837,9 @@
       "company": "Company",
       "message": "What's eating your team's time",
       "messagePlaceholder": "For example: we retype every order from our web form into a spreadsheet, then into invoicing.",
-      "submit": "Request my discovery call",
+      "submit": "Send my message",
       "sending": "Sending…",
-      "success": "Thank you. Your message has arrived. We'll be in touch within 2 business days to schedule the call.",
+      "success": "Thank you, your message has arrived. We'll reply within 2 business days.",
       "error": "Your message didn't go through. Please check your connection and try again in a moment.",
       "required": "This field is required.",
       "invalidEmail": "This email address doesn't look valid.",
@@ -1836,14 +1847,34 @@
       "offerUnsure": "Not sure yet",
       "country": "Country and time zone",
       "language": "Language for the call",
-      "optional": "optional",
-      "privacy": "We only use your information to reply to your inquiry. See our <link>privacy policy</link>."
+      "privacy": "We only use your information to reply to your inquiry. See our <link>privacy policy</link>.",
+      "more": "Company, country, service, language (optional)"
     },
-    "alternative": "Prefer email? Write to us at <mail>{email}</mail>.",
     "booking": {
-      "title": "Rather pick a time yourself?",
-      "text": "Book a 30-minute call straight from our calendar.",
-      "button": "Pick a time"
+      "title": "Book your call",
+      "button": "Pick a time",
+      "after": "You can also book your call now.",
+      "newTab": "Open in a new tab",
+      "close": "Close the calendar",
+      "loading": "Loading the calendar…",
+      "offerNote": "Service:",
+      "demoNote": "Demo:"
+    },
+    "write": {
+      "title": "Or write to us.",
+      "text": "Can't find a time? Tell us what you need in a few lines. We'll reply within 2 business days."
+    },
+    "visual": {
+      "title": "One task, step by step",
+      "tag": "Example",
+      "steps": [
+        "Web form",
+        "Spreadsheet",
+        "Invoicing"
+      ],
+      "link": "retyped by hand",
+      "noteTitle": "To explore on the call",
+      "note": "Enter the order only once."
     }
   },
   "footer": {
@@ -1888,7 +1919,7 @@
       },
       {
         "title": "What we collect",
-        "text": "We only collect what you enter in the contact form: your name, email address, company name, message, the service you're interested in, your country and time zone, and your preferred language for the call. Some of these fields are optional."
+        "text": "We collect what you enter in the contact form: your name, email address, company name, message, the service you're interested in, your country and time zone, and your preferred language for the call. Some of these fields are optional. If you book a call online, we also receive the details you enter when booking and the time you choose."
       },
       {
         "title": "How we use it",
@@ -1900,7 +1931,7 @@
       },
       {
         "title": "Who receives it",
-        "text": "The form contents reach us by email through three providers: Resend (Plus Five Five, Inc., 2261 Market Street #5039, San Francisco, CA 94114, United States), which sends the message, processed in the United States; ImprovMX Incorporated (United States), which receives and forwards it, passing temporarily through France and possibly delivered from the United States; and Gmail (Google), which hosts our inbox. The site itself is hosted by Vercel Inc. (United States), whose servers carry the form submissions."
+        "text": "The form contents reach us by email through three providers: Resend (Plus Five Five, Inc., 2261 Market Street #5039, San Francisco, CA 94114, United States), which sends the message, processed in the United States; ImprovMX Incorporated (United States), which receives and forwards it, passing temporarily through France and possibly delivered from the United States; and Gmail (Google), which hosts our inbox. The site itself is hosted by Vercel Inc. (United States), whose servers carry the form submissions. Bookings are handled by Cal.com, which receives the details you enter when booking, and the appointment is then saved in Google Calendar."
       },
       {
         "title": "How long we keep it",
@@ -1908,7 +1939,7 @@
       },
       {
         "title": "Cookies and local storage",
-        "text": "This site uses no analytics and no advertising cookies. It sets a single technical cookie that remembers your language. Your light or dark theme choice is stored locally in your browser and never sent to us."
+        "text": "This site uses no analytics and no advertising cookies. It sets a single technical cookie that remembers your language. Your light or dark theme choice is stored locally in your browser and never sent to us. The booking calendar, provided by Cal.com, only loads if you open it. It may then set its own technical cookies."
       },
       {
         "title": "Your rights",

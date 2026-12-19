@@ -23,7 +23,7 @@
     },
     "privacy": {
       "title": "Politique de confidentialité",
-      "description": "Données collectées par le formulaire de contact DoopDrex, usage, durée de conservation et vos droits. Aucune mesure d'audience, aucun cookie publicitaire."
+      "description": "Données collectées par le formulaire de contact et la réservation d'appel DoopDrex, usage, durée de conservation et vos droits. Aucun cookie publicitaire."
     },
     "notFound": {
       "title": "Page introuvable"
@@ -1809,15 +1809,26 @@
   },
   "contact": {
     "title": "Parlons de vos heures perdues.",
-    "lead": "Réservez un appel découverte de 30 minutes, gratuit et sans engagement. Dites-nous en quelques lignes ce qui fait perdre du temps à votre équipe : nous préparerons l'appel à partir de votre message.",
+    "lead": "Un appel gratuit de 30 minutes, sans engagement. Venez avec une tâche répétitive, repartez avec des pistes concrètes.",
     "expect": {
-      "title": "Ce qui se passe ensuite",
+      "title": "Comment ça se passe.",
       "points": [
-        "Nous lisons votre message et revenons vers vous sous 2 jours ouvrés pour fixer un créneau.",
-        "Pendant 30 minutes en visio, nous passons en revue les tâches qui reviennent chaque semaine dans votre équipe.",
-        "Vous repartez avec des pistes concrètes, même si nous ne travaillons pas ensemble.",
-        "Si un projet a du sens, vous recevez une proposition écrite : périmètre, prix fixe et date de livraison, avant tout engagement.",
-        "Besoin d'un accord de confidentialité avant d'entrer dans le détail ? Nous le signons sur demande."
+        {
+          "title": "Vous choisissez un créneau",
+          "text": "La confirmation arrive par e-mail. Accord de confidentialité signé sur demande."
+        },
+        {
+          "title": "Nous échangeons en visio",
+          "text": "En français ou en anglais, avec Haad Moussa, le fondateur, qui construirait votre outil."
+        },
+        {
+          "title": "Vous gardez les pistes",
+          "text": "Elles sont à vous, même si nous ne travaillons pas ensemble."
+        },
+        {
+          "title": "Vous décidez de la suite",
+          "text": "Si un projet a du sens, vous recevez une proposition écrite : périmètre, prix fixe et date de livraison."
+        }
       ]
     },
     "form": {
@@ -1826,9 +1837,9 @@
       "company": "Entreprise",
       "message": "Ce qui fait perdre du temps à votre équipe",
       "messagePlaceholder": "Par exemple : nous recopions chaque commande du formulaire vers un tableur, puis vers la facturation.",
-      "submit": "Demander mon appel découverte",
+      "submit": "Envoyer mon message",
       "sending": "Envoi en cours…",
-      "success": "Merci. Votre message est bien arrivé. Nous revenons vers vous sous 2 jours ouvrés pour fixer l'appel.",
+      "success": "Merci, votre message est bien arrivé. Nous vous répondons sous 2 jours ouvrés.",
       "error": "L'envoi n'a pas abouti. Vérifiez votre connexion, puis réessayez dans un instant.",
       "required": "Ce champ est requis.",
       "invalidEmail": "Cette adresse e-mail ne semble pas valide.",
@@ -1836,14 +1847,34 @@
       "offerUnsure": "Je ne sais pas encore",
       "country": "Pays et fuseau horaire",
       "language": "Langue de l'appel",
-      "optional": "facultatif",
-      "privacy": "Vos informations servent uniquement à répondre à votre demande. Voir notre <link>politique de confidentialité</link>."
+      "privacy": "Vos informations servent uniquement à répondre à votre demande. Voir notre <link>politique de confidentialité</link>.",
+      "more": "Entreprise, pays, offre, langue (facultatif)"
     },
-    "alternative": "Vous préférez l'e-mail ? Écrivez-nous à <mail>{email}</mail>.",
     "booking": {
-      "title": "Vous préférez choisir le créneau vous-même ?",
-      "text": "Réservez directement un appel de 30 minutes dans notre agenda.",
-      "button": "Choisir un créneau"
+      "title": "Réservez votre appel",
+      "button": "Choisir un créneau",
+      "after": "Vous pouvez aussi réserver votre appel.",
+      "newTab": "Ouvrir dans un onglet",
+      "close": "Fermer le calendrier",
+      "loading": "Chargement du calendrier…",
+      "offerNote": "Offre :",
+      "demoNote": "Démo :"
+    },
+    "write": {
+      "title": "Ou écrivez-nous.",
+      "text": "Aucun créneau ne vous convient ? Décrivez votre besoin en quelques lignes. Nous vous répondons sous 2 jours ouvrés."
+    },
+    "visual": {
+      "title": "Une tâche, pas à pas",
+      "tag": "Exemple",
+      "steps": [
+        "Formulaire",
+        "Tableur",
+        "Facturation"
+      ],
+      "link": "recopié à la main",
+      "noteTitle": "À creuser pendant l'appel",
+      "note": "Saisir la commande une seule fois."
     }
   },
   "footer": {
@@ -1888,7 +1919,7 @@
       },
       {
         "title": "Données collectées",
-        "text": "Nous collectons uniquement les données que vous saisissez dans le formulaire de contact : votre nom, votre adresse e-mail, le nom de votre entreprise, votre message, l'offre qui vous intéresse, votre pays et fuseau horaire, et la langue souhaitée pour l'appel. Certains de ces champs sont facultatifs."
+        "text": "Nous collectons les données que vous saisissez dans le formulaire de contact : votre nom, votre adresse e-mail, le nom de votre entreprise, votre message, l'offre qui vous intéresse, votre pays et fuseau horaire, et la langue souhaitée pour l'appel. Certains de ces champs sont facultatifs. Si vous réservez un appel en ligne, nous recevons aussi les informations saisies lors de la réservation et le créneau choisi."
       },
       {
         "title": "Utilisation",
@@ -1900,7 +1931,7 @@
       },
       {
         "title": "Destinataires",
-        "text": "Le contenu du formulaire nous est transmis par e-mail grâce à trois prestataires : Resend (Plus Five Five, Inc., 2261 Market Street #5039, San Francisco, CA 94114, États-Unis), qui envoie le message, avec un traitement aux États-Unis ; ImprovMX Incorporated (États-Unis), qui le reçoit et le transfère, avec un passage temporaire par la France et une livraison possible depuis les États-Unis ; Gmail (Google), qui héberge notre boîte de réception. Le site lui-même est hébergé par Vercel Inc. (États-Unis), par les serveurs duquel transitent les envois du formulaire."
+        "text": "Le contenu du formulaire nous est transmis par e-mail grâce à trois prestataires : Resend (Plus Five Five, Inc., 2261 Market Street #5039, San Francisco, CA 94114, États-Unis), qui envoie le message, avec un traitement aux États-Unis ; ImprovMX Incorporated (États-Unis), qui le reçoit et le transfère, avec un passage temporaire par la France et une livraison possible depuis les États-Unis ; Gmail (Google), qui héberge notre boîte de réception. Le site lui-même est hébergé par Vercel Inc. (États-Unis), par les serveurs duquel transitent les envois du formulaire. Les réservations sont gérées par Cal.com, qui reçoit les informations saisies à cette occasion, puis le rendez-vous est enregistré dans Google Agenda."
       },
       {
         "title": "Durée de conservation",
@@ -1908,7 +1939,7 @@
       },
       {
         "title": "Cookies et stockage local",
-        "text": "Ce site n'utilise aucun outil de mesure d'audience et aucun cookie publicitaire. Il dépose un seul cookie technique, qui mémorise la langue choisie. Le thème clair ou sombre est enregistré localement dans votre navigateur et ne nous est pas transmis."
+        "text": "Ce site n'utilise aucun outil de mesure d'audience et aucun cookie publicitaire. Il dépose un seul cookie technique, qui mémorise la langue choisie. Le thème clair ou sombre est enregistré localement dans votre navigateur et ne nous est pas transmis. Le calendrier de réservation, fourni par Cal.com, n'est chargé que si vous l'ouvrez. Il peut alors déposer ses propres cookies techniques."
       },
       {
         "title": "Vos droits",

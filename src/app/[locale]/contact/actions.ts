@@ -26,7 +26,7 @@ export async function sendContact(_prev: ContactState, form: FormData): Promise<
   };
 
   // Honeypot: real visitors never fill this hidden field.
-  if (get("website")) return { status: "success" };
+  if (get("website")) return { status: "success", fields: { language: fields.language } };
 
   const errors: ContactState["errors"] = {};
   if (!fields.name) errors.name = "required";
@@ -68,5 +68,5 @@ export async function sendContact(_prev: ContactState, form: FormData): Promise<
     console.error("Contact form: Resend answered", res.status, await res.text());
     return { status: "error", fields };
   }
-  return { status: "success" };
+  return { status: "success", fields: { language: fields.language } };
 }

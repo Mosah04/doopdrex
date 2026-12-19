@@ -2,8 +2,9 @@ import type { Metadata } from "next";
 import { useTranslations } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { use } from "react";
+import { BookingDialog } from "@/components/contact/BookingDialog";
+import { CallVisual } from "@/components/contact/CallVisual";
 import { ContactForm } from "@/components/contact/ContactForm";
-import { SectionHead } from "@/components/ui/SectionHead";
 import { site } from "@/config/site";
 import { isOfferId, offerIds, type OfferId } from "@/content/offers";
 import { work, workIds, type WorkId } from "@/content/work";
@@ -11,7 +12,6 @@ import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/routing";
 import { breadcrumb, graph, JsonLd, webPage } from "@/lib/jsonld";
 import { absoluteUrl, pageMetadata } from "@/lib/metadata";
-import detail from "@/styles/detail.module.css";
 import styles from "./contact.module.css";
 
 type Props = {
@@ -20,7 +20,7 @@ type Props = {
 };
 
 /** Language names stay in their own language. */
-const LANGUAGES: [string, string][] = [
+const LANGUAGES: [Locale, string][] = [
   ["fr", "Français"],
   ["en", "English"],
 ];
@@ -41,28 +41,42 @@ export default function ContactPage({ params, searchParams }: Props) {
   const offer: OfferId | undefined = query.offre && isOfferId(query.offre) ? query.offre : demo ? work[demo].offer : undefined;
   const source = demo ? `demo:${demo}` : offer ? `offer:${offer}` : undefined;
 
-  return <Contact locale={locale} offer={offer} source={source} />;
+  return <Contact locale={locale} offer={offer} demo={demo} source={source} />;
 }
 
-function Contact({ locale, offer, source }: { locale: Locale; offer?: OfferId; source?: string }) {
+function Contact({ locale, offer, demo, source }: { locale: Locale; offer?: OfferId; demo?: WorkId; source?: string }) {
   const t = useTranslations("contact");
   const offers = useTranslations("offers.items");
+  const works = useTranslations("work.items");
   const meta = useTranslations("meta.contact");
   const nav = useTranslations("nav");
   const url = absoluteUrl(locale, "/contact");
 
-  const booking = site.bookingUrl && (
-    <div className={styles.booking}>
-      <p className={styles.bookingTitle}>{t("booking.title")}</p>
-      <p>{t("booking.text")}</p>
-      <a className="btn" href={site.bookingUrl} target="_blank" rel="noopener noreferrer">
-        {t("booking.button")}
-      </a>
-    </div>
-  );
+  // Carry the offer or demo the visitor came from into the booking notes, as the form does.
+  const notes = [
+    offer && `${t("booking.offerNote")} ${offers(`${offer}.name`)}`,
+    demo && `${t("booking.demoNote")} ${works(`${demo}.title`)}`,
+  ].filter(Boolean);
+  /** Booking button for the event held in the given language. */
+  const booking = (language: Locale) => {
+    const bookingUrl = new URL(site.bookingUrls[language]);
+    if (notes.length) bookingUrl.searchParams.set("notes", notes.join("\n"));
+    return (
+      <BookingDialog
+        url={bookingUrl.toString()}
+        labels={{
+          button: t("booking.button"),
+          title: t("booking.title"),
+          newTab: t("booking.newTab"),
+          close: t("booking.close"),
+          loading: t("booking.loading"),
+        }}
+      />
+    );
+  };
 
   return (
-    <section className="section page-top">
+    <>
       <JsonLd
         data={graph(
           webPage(url, meta("title"), meta("description"), locale, { type: "ContactPage" }),
@@ -72,61 +86,93 @@ function Contact({ locale, offer, source }: { locale: Locale; offer?: OfferId; s
           ]),
         )}
       />
-      <SectionHead as="h1" title={t("title")} lead={t("lead")} />
-      <div className={styles.grid}>
-        <div>
-          <h2 className={`serif ${styles.h2}`}>{t("expect.title")}</h2>
-          <ol className={detail.points}>
-            {(t.raw("expect.points") as string[]).map((p) => (
-              <li key={p}>{p}</li>
-            ))}
-          </ol>
-          {booking}
-        </div>
-        <div>
-          <ContactForm
-            locale={locale}
-            source={source}
-            defaultOffer={offer && offers(`${offer}.name`)}
-            offers={offerIds.map((id) => [id, offers(`${id}.name`)])}
-            languages={LANGUAGES}
+      <section className={`section page-top ${styles.top}`}>
+        <div className={`${styles.axis} ${styles.hero}`}>
+          <div>
+            <h1 className={`serif ${styles.h1}`}>{t("title")}</h1>
+            <p className={styles.lead}>{t("lead")}</p>
+            <div className={styles.cta}>{booking(locale)}</div>
+          </div>
+          <CallVisual
             labels={{
-              name: t("form.name"),
-              email: t("form.email"),
-              company: t("form.company"),
-              offer: t("form.offer"),
-              offerUnsure: t("form.offerUnsure"),
-              country: t("form.country"),
-              language: t("form.language"),
-              optional: t("form.optional"),
-              message: t("form.message"),
-              messagePlaceholder: t("form.messagePlaceholder"),
-              submit: t("form.submit"),
-              sending: t("form.sending"),
-              success: t("form.success"),
-              error: t("form.error"),
-              required: t("form.required"),
-              invalidEmail: t("form.invalidEmail"),
+              title: t("visual.title"),
+              tag: t("visual.tag"),
+              steps: t.raw("visual.steps") as string[],
+              link: t("visual.link"),
+              noteTitle: t("visual.noteTitle"),
+              note: t("visual.note"),
             }}
-            privacy={t.rich("form.privacy", {
-              link: (chunks) => <Link href="/confidentialite">{chunks}</Link>,
-            })}
-            after={booking}
           />
-          {site.email && (
-            <p className={styles.alt}>
-              {t.rich("alternative", {
-                email: site.email,
-                mail: (chunks) => (
-                  <a className="link" href={`mailto:${site.email}`}>
-                    {chunks}
-                  </a>
-                ),
-              })}
-            </p>
-          )}
         </div>
-      </div>
-    </section>
+      </section>
+
+      <section className="section">
+        <h2 className={`serif ${styles.h2}`}>{t("expect.title")}</h2>
+        <ol className={styles.steps}>
+          {(t.raw("expect.points") as { title: string; text: string }[]).map((p, i) => (
+            <li key={p.title}>
+              <span className={`serif ${styles.num}`} aria-hidden="true">
+                {i + 1}
+              </span>
+              <h3>{p.title}</h3>
+              <p>{p.text}</p>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <section className={`section ${styles.last}`}>
+        <div className={styles.axis}>
+          <div className={styles.aside}>
+            <h2 className={`serif ${styles.h2}`}>{t("write.title")}</h2>
+            <p>{t("write.text")}</p>
+            {site.email && (
+              <a className="link" href={`mailto:${site.email}`}>
+                {site.email}
+              </a>
+            )}
+          </div>
+          <div>
+            <ContactForm
+              locale={locale}
+              source={source}
+              defaultOffer={offer && offers(`${offer}.name`)}
+              offers={offerIds.map((id) => [id, offers(`${id}.name`)])}
+              languages={LANGUAGES}
+              labels={{
+                name: t("form.name"),
+                email: t("form.email"),
+                company: t("form.company"),
+                offer: t("form.offer"),
+                offerUnsure: t("form.offerUnsure"),
+                country: t("form.country"),
+                language: t("form.language"),
+                more: t("form.more"),
+                message: t("form.message"),
+                messagePlaceholder: t("form.messagePlaceholder"),
+                submit: t("form.submit"),
+                sending: t("form.sending"),
+                success: t("form.success"),
+                error: t("form.error"),
+                required: t("form.required"),
+                invalidEmail: t("form.invalidEmail"),
+              }}
+              privacy={t.rich("form.privacy", {
+                link: (chunks) => <Link href="/confidentialite">{chunks}</Link>,
+              })}
+              after={Object.fromEntries(
+                LANGUAGES.map(([code, name]) => [
+                  name,
+                  <div key={code} className={styles.after}>
+                    <p>{t("booking.after")}</p>
+                    {booking(code)}
+                  </div>,
+                ]),
+              )}
+            />
+          </div>
+        </div>
+      </section>
+    </>
   );
 }

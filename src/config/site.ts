@@ -9,8 +9,11 @@ export const site = {
   founder: "Olouwa Shegoun Abdul Haad Moussa",
   /** Public address shown on the contact page. */
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "contact@doopdrex.com",
-  /** Optional scheduling link (Cal.com, Calendly…). When empty, the contact form is the only path. */
-  bookingUrl: process.env.NEXT_PUBLIC_BOOKING_URL ?? "",
+  /** Scheduling page of the discovery call in each language, opened in a panel on the contact page. */
+  bookingUrls: {
+    en: "https://cal.com/doopdrex/discovery-call",
+    fr: "https://cal.com/doopdrex/appel-decouverte",
+  },
   /** Official profiles (LinkedIn, directories…), comma-separated, for structured data. */
   sameAs: (process.env.NEXT_PUBLIC_SAME_AS ?? "").split(",").map((s) => s.trim()).filter(Boolean),
 } as const;

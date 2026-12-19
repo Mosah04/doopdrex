@@ -1,0 +1,21 @@
+/* Same grammar as OfferVisual: one glass frame, a small screen inside. Sizes follow the frame, not the window. */
+.visual { container: call / inline-size; min-width: 0; }
+.frame { display: grid; align-items: center; aspect-ratio: 16 / 9; padding: 6%; border-radius: 28px; font-size: clamp(12px, 2cqi, 23px); }
+.mini { overflow: hidden; border: 1px solid var(--line); border-radius: 16px; background: color-mix(in srgb, var(--bg) 72%, transparent); }
+.top { display: flex; justify-content: space-between; gap: 1em; padding: 1em 1.4em; border-bottom: 1px solid var(--line); font-weight: 500; }
+.top span + span, .hand, .note small { color: var(--muted); font-weight: 400; }
+
+.chain { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 4.5em; padding: 3.4em 1.8em 3.8em; }
+.chain li { position: relative; padding: 1em 0.6em; text-align: center; border: 1px solid var(--line); border-radius: 12px; background: var(--pill); }
+.chain li + li::before { content: ""; position: absolute; right: 100%; top: 50%; width: 4.5em; border-top: 1px dashed var(--violet); }
+.hand { position: absolute; top: calc(100% + 0.7em); left: -2.25em; translate: -50% 0; white-space: nowrap; }
+.note { display: grid; gap: 0.3em; margin: 0 1.4em 1.4em; padding: 1em 1.2em; border-radius: 12px; background: color-mix(in srgb, var(--violet) 10%, transparent); box-shadow: inset 2px 0 0 var(--violet); }
+.hand, .note small { font-size: max(11.5px, 0.85em); }
+
+/* Narrow frame: the chain turns vertical. */
+@container call (max-width: 560px) {
+  .frame { aspect-ratio: auto; padding: 18px; }
+  .chain { grid-template-columns: 1fr; gap: 2.8em; padding: 1.4em; }
+  .chain li + li::before { right: 50%; top: auto; bottom: 100%; width: 0; height: 2.8em; border-top: 0; border-left: 1px dashed var(--violet); }
+  .hand { top: auto; bottom: calc(100% + 0.75em); left: calc(50% + 1em); translate: none; }
+}

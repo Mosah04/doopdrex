@@ -1,5 +1,5 @@
-.form { display: grid; gap: 18px; padding: 34px; border-radius: 28px; }
-.row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.form { container: contact-form / inline-size; display: grid; gap: 26px; padding: 44px; border-radius: 28px; }
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 26px 20px; }
 .form label { display: grid; gap: 8px; font-size: 13px; color: var(--muted); }
 .form input, .form textarea, .form select {
   width: 100%; padding: 13px 16px; border-radius: 14px; font-size: 15px; color: var(--fg);
@@ -12,10 +12,13 @@
   box-shadow: 0 0 0 4px color-mix(in srgb, var(--violet) 15%, transparent);
 }
 .form select { appearance: none; cursor: pointer; background-image: linear-gradient(45deg, transparent 50%, var(--muted) 50%), linear-gradient(-45deg, transparent 50%, var(--muted) 50%); background-position: calc(100% - 20px) 50%, calc(100% - 15px) 50%; background-size: 5px 5px; background-repeat: no-repeat; padding-right: 40px; }
+.form select { font-family: inherit; line-height: 1.6; }
 .form select option { background: var(--bg); color: var(--fg); }
 .form [aria-invalid="true"] { border-color: #e0607e; }
 .fieldError { color: #e0607e; font-size: 12.5px; }
-.optional { color: color-mix(in srgb, var(--muted) 70%, transparent); }
+.more summary { width: fit-content; cursor: pointer; font-size: 14px; color: var(--muted); transition: color 0.5s var(--ease); }
+.more summary:hover { color: var(--fg); }
+.more .row { margin-top: 24px; }
 .submit { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; margin-top: 6px; }
 .privacy { flex: 1 1 220px; font-size: 12.5px; color: var(--muted); }
 .privacy a { text-decoration: underline; text-underline-offset: 2px; }
@@ -23,4 +26,5 @@
 .error { color: #e0607e; font-size: 14px; }
 .success { font-size: clamp(28px, 3vw, 40px); line-height: 1.1; padding: 30px 0; }
 
-@media (max-width: 700px) { .row { grid-template-columns: 1fr; } .form { padding: 22px; } }
+@media (max-width: 700px) { .row { grid-template-columns: 1fr; } .form { padding: 26px 22px; } }
+@container contact-form (max-width: 420px) { .more .row { grid-template-columns: 1fr; } }

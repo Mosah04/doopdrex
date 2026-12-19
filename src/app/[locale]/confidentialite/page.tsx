@@ -10,7 +10,7 @@ type Props = { params: Promise<{ locale: Locale }> };
 type Section = { title: string; text: string };
 
 /** Date shown as "last updated". Change it whenever the text changes. */
-const UPDATED = "2026-12-17";
+const UPDATED = "2026-12-19";
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;

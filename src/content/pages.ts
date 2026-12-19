@@ -23,7 +23,7 @@ export const indexedPages: Page[] = [
   ...guideIds.map((id) => page((l: Locale) => guideHref(id, l), guides[id].updated)),
   page("/glossaire"),
   page("/a-propos"),
-  page("/contact"),
+  page("/contact", "2026-12-19"),
 ];
 
 /** Every page, noindex ones included: used to map a page to its other-language URL. */
